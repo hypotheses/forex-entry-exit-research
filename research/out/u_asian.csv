@@ -1,0 +1,73 @@
+window,filter,stop,target,trades,win_%,avg_bp,t_pooled,pairs+,pairs_t>2,pairs_t<-2,yrs+
+"enter 08-10, exit 12:00",none,no stop,no target,6169,47.0,-1.3,-3.58,0/3,0,2,2/9
+"enter 08-10, exit 12:00",none,no stop,target 1 range,6169,49.8,-1.26,-3.88,0/3,0,2,1/9
+"enter 08-10, exit 12:00",none,stop at mid-range,no target,6169,34.0,-1.53,-5.54,0/3,0,3,0/9
+"enter 08-10, exit 12:00",none,stop at mid-range,target 1 range,6169,36.1,-1.5,-6.15,0/3,0,3,0/9
+"enter 08-10, exit 12:00",none,stop at far side,no target,6169,44.9,-1.01,-3.03,0/3,0,2,2/9
+"enter 08-10, exit 12:00",none,stop at far side,target 1 range,6169,47.6,-1.04,-3.56,0/3,0,2,1/9
+"enter 08-10, exit 12:00",narrow range,no stop,no target,3366,46.7,-1.27,-2.88,0/3,0,1,1/9
+"enter 08-10, exit 12:00",narrow range,no stop,target 1 range,3366,51.1,-1.1,-2.9,0/3,0,1,1/9
+"enter 08-10, exit 12:00",narrow range,stop at mid-range,no target,3366,29.5,-1.78,-5.95,0/3,0,3,0/9
+"enter 08-10, exit 12:00",narrow range,stop at mid-range,target 1 range,3366,32.7,-1.66,-6.53,0/3,0,3,0/9
+"enter 08-10, exit 12:00",narrow range,stop at far side,no target,3366,43.5,-0.82,-2.13,0/3,0,1,3/9
+"enter 08-10, exit 12:00",narrow range,stop at far side,target 1 range,3366,47.8,-0.8,-2.52,0/3,0,1,1/9
+"enter 08-10, exit 12:00",wide range,no stop,no target,2753,47.1,-1.35,-2.39,0/3,0,1,2/9
+"enter 08-10, exit 12:00",wide range,no stop,target 1 range,2753,47.9,-1.46,-2.76,0/3,0,1,1/9
+"enter 08-10, exit 12:00",wide range,stop at mid-range,no target,2753,39.3,-1.24,-2.66,1/3,0,1,1/9
+"enter 08-10, exit 12:00",wide range,stop at mid-range,target 1 range,2753,40.0,-1.3,-3.09,1/3,0,1,1/9
+"enter 08-10, exit 12:00",wide range,stop at far side,no target,2753,46.2,-1.28,-2.41,0/3,0,1,1/9
+"enter 08-10, exit 12:00",wide range,stop at far side,target 1 range,2753,47.0,-1.35,-2.75,0/3,0,1,1/9
+"enter 08-10, exit 12:00",with daily trend,no stop,no target,3459,45.3,-1.9,-4.03,0/3,0,3,0/9
+"enter 08-10, exit 12:00",with daily trend,no stop,target 1 range,3459,48.3,-1.91,-4.63,0/3,0,3,0/9
+"enter 08-10, exit 12:00",with daily trend,stop at mid-range,no target,3459,31.6,-2.24,-6.44,0/3,0,3,0/9
+"enter 08-10, exit 12:00",with daily trend,stop at mid-range,target 1 range,3459,33.7,-2.3,-7.52,0/3,0,3,0/9
+"enter 08-10, exit 12:00",with daily trend,stop at far side,no target,3459,42.6,-1.94,-4.57,0/3,0,3,0/9
+"enter 08-10, exit 12:00",with daily trend,stop at far side,target 1 range,3459,45.5,-1.96,-5.21,0/3,0,3,0/9
+"enter 08-10, exit 17:00",none,no stop,no target,6169,49.1,-0.99,-1.58,0/3,0,1,1/9
+"enter 08-10, exit 17:00",none,no stop,target 1 range,6169,58.3,-1.14,-2.4,0/3,0,1,1/9
+"enter 08-10, exit 17:00",none,stop at mid-range,no target,6169,25.2,-1.05,-2.61,0/3,0,1,1/9
+"enter 08-10, exit 17:00",none,stop at mid-range,target 1 range,6169,32.2,-1.41,-4.97,0/3,0,2,0/9
+"enter 08-10, exit 17:00",none,stop at far side,no target,6169,40.5,-0.23,-0.44,1/3,0,0,3/9
+"enter 08-10, exit 17:00",none,stop at far side,target 1 range,6169,49.3,-0.8,-2.17,0/3,0,1,1/9
+"enter 08-10, exit 17:00",narrow range,no stop,no target,3366,48.8,-1.35,-1.8,0/3,0,0,3/9
+"enter 08-10, exit 17:00",narrow range,no stop,target 1 range,3366,61.9,-0.93,-1.69,0/3,0,0,4/9
+"enter 08-10, exit 17:00",narrow range,stop at mid-range,no target,3366,20.0,-1.5,-3.48,0/3,0,1,0/9
+"enter 08-10, exit 17:00",narrow range,stop at mid-range,target 1 range,3366,29.6,-1.68,-5.95,0/3,0,3,0/9
+"enter 08-10, exit 17:00",narrow range,stop at far side,no target,3366,36.8,-0.29,-0.51,1/3,0,0,3/9
+"enter 08-10, exit 17:00",narrow range,stop at far side,target 1 range,3366,49.1,-0.71,-1.91,0/3,0,0,2/9
+"enter 08-10, exit 17:00",wide range,no stop,no target,2753,49.4,-0.43,-0.45,1/3,0,0,3/9
+"enter 08-10, exit 17:00",wide range,no stop,target 1 range,2753,53.8,-1.26,-1.63,1/3,0,1,2/9
+"enter 08-10, exit 17:00",wide range,stop at mid-range,no target,2753,31.5,-0.51,-0.74,1/3,0,0,3/9
+"enter 08-10, exit 17:00",wide range,stop at mid-range,target 1 range,2753,35.3,-1.11,-2.19,1/3,0,1,1/9
+"enter 08-10, exit 17:00",wide range,stop at far side,no target,2753,45.0,-0.12,-0.13,1/3,0,0,3/9
+"enter 08-10, exit 17:00",wide range,stop at far side,target 1 range,2753,49.3,-0.88,-1.35,1/3,0,1,3/9
+"enter 08-10, exit 17:00",with daily trend,no stop,no target,3459,48.9,-1.69,-2.1,0/3,0,1,1/9
+"enter 08-10, exit 17:00",with daily trend,no stop,target 1 range,3459,58.1,-1.7,-2.77,0/3,0,1,1/9
+"enter 08-10, exit 17:00",with daily trend,stop at mid-range,no target,3459,23.6,-1.68,-3.22,0/3,0,1,1/9
+"enter 08-10, exit 17:00",with daily trend,stop at mid-range,target 1 range,3459,30.4,-2.09,-5.79,0/3,0,2,0/9
+"enter 08-10, exit 17:00",with daily trend,stop at far side,no target,3459,39.6,-1.18,-1.83,0/3,0,1,2/9
+"enter 08-10, exit 17:00",with daily trend,stop at far side,target 1 range,3459,48.1,-1.53,-3.24,0/3,0,1,1/9
+"enter 08-12, exit 17:00",none,no stop,no target,6625,49.1,-0.86,-1.46,1/3,0,1,1/9
+"enter 08-12, exit 17:00",none,no stop,target 1 range,6625,57.8,-1.04,-2.3,0/3,0,1,1/9
+"enter 08-12, exit 17:00",none,stop at mid-range,no target,6625,25.8,-1.04,-2.66,0/3,0,1,1/9
+"enter 08-12, exit 17:00",none,stop at mid-range,target 1 range,6625,32.6,-1.38,-4.95,0/3,0,3,0/9
+"enter 08-12, exit 17:00",none,stop at far side,no target,6625,40.9,-0.14,-0.28,1/3,0,0,3/9
+"enter 08-12, exit 17:00",none,stop at far side,target 1 range,6625,49.3,-0.68,-1.93,0/3,0,1,1/9
+"enter 08-12, exit 17:00",narrow range,no stop,no target,3504,49.2,-1.1,-1.51,0/3,0,0,3/9
+"enter 08-12, exit 17:00",narrow range,no stop,target 1 range,3504,61.9,-0.82,-1.54,0/3,0,0,4/9
+"enter 08-12, exit 17:00",narrow range,stop at mid-range,no target,3504,20.7,-1.31,-3.1,0/3,0,1,0/9
+"enter 08-12, exit 17:00",narrow range,stop at mid-range,target 1 range,3504,30.1,-1.53,-5.52,0/3,0,3,0/9
+"enter 08-12, exit 17:00",narrow range,stop at far side,no target,3504,37.4,-0.01,-0.01,1/3,0,0,4/9
+"enter 08-12, exit 17:00",narrow range,stop at far side,target 1 range,3504,49.5,-0.51,-1.41,0/3,0,0,2/9
+"enter 08-12, exit 17:00",wide range,no stop,no target,3066,49.0,-0.48,-0.53,1/3,0,0,2/9
+"enter 08-12, exit 17:00",wide range,no stop,target 1 range,3066,53.2,-1.16,-1.59,0/3,0,1,2/9
+"enter 08-12, exit 17:00",wide range,stop at mid-range,no target,3066,31.6,-0.75,-1.15,0/3,0,0,1/9
+"enter 08-12, exit 17:00",wide range,stop at mid-range,target 1 range,3066,35.3,-1.23,-2.55,0/3,0,1,0/9
+"enter 08-12, exit 17:00",wide range,stop at far side,no target,3066,44.7,-0.24,-0.3,1/3,0,0,2/9
+"enter 08-12, exit 17:00",wide range,stop at far side,target 1 range,3066,49.0,-0.84,-1.38,0/3,0,1,1/9
+"enter 08-12, exit 17:00",with daily trend,no stop,no target,3991,48.6,-1.73,-2.34,0/3,0,1,1/9
+"enter 08-12, exit 17:00",with daily trend,no stop,target 1 range,3991,57.2,-1.76,-3.13,0/3,0,1,1/9
+"enter 08-12, exit 17:00",with daily trend,stop at mid-range,no target,3991,24.0,-1.89,-3.91,0/3,0,1,0/9
+"enter 08-12, exit 17:00",with daily trend,stop at mid-range,target 1 range,3991,30.3,-2.27,-6.7,0/3,0,2,0/9
+"enter 08-12, exit 17:00",with daily trend,stop at far side,no target,3991,39.7,-1.26,-2.09,1/3,0,1,2/9
+"enter 08-12, exit 17:00",with daily trend,stop at far side,target 1 range,3991,47.8,-1.58,-3.56,0/3,0,1,1/9

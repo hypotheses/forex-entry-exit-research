@@ -1,0 +1,165 @@
+entry,variant,exit,trades,win_%,avg_pips,t_stat,profit_factor,long_avg,short_avg,years_positive
+1 Go with the flow,raw,12 bars,9494,40.4,-1.84,-16.5,0.62,-1.9,-1.77,0/9
+1 Go with the flow,raw,session end,2336,44.2,-2.02,-4.4,0.78,-2.16,-1.92,1/9
+1 Go with the flow,with H1 trend,12 bars,9307,40.6,-1.61,-14.8,0.64,-1.65,-1.58,0/9
+1 Go with the flow,with H1 trend,session end,2335,45.2,-1.82,-4.0,0.8,-2.0,-1.64,1/9
+2 Everyone loves Friday,raw,12 bars,1277,39.7,-1.84,-6.2,0.61,-1.69,-1.98,0/9
+2 Everyone loves Friday,raw,session end,467,48.6,-1.13,-1.2,0.86,-0.45,-1.75,2/9
+2 Everyone loves Friday,with H1 trend,12 bars,762,39.6,-1.57,-4.2,0.66,-1.44,-1.71,2/9
+2 Everyone loves Friday,with H1 trend,session end,414,48.8,-0.13,-0.1,0.98,0.24,-0.49,5/9
+3 Books can be great,raw,12 bars,5766,41.4,-1.65,-11.9,0.63,-1.91,-1.4,0/9
+3 Books can be great,raw,session end,2331,45.7,-1.41,-3.3,0.82,-2.16,-0.69,2/9
+3 Books can be great,with H1 trend,12 bars,4255,41.0,-1.53,-9.4,0.66,-1.92,-1.17,0/9
+3 Books can be great,with H1 trend,session end,2278,45.1,-1.29,-3.3,0.82,-2.22,-0.38,1/9
+4 Breakout with a twist,raw,12 bars,4149,40.4,-1.32,-8.2,0.69,-1.43,-1.18,0/9
+4 Breakout with a twist,raw,session end,1905,44.6,-1.08,-2.5,0.85,-1.3,-0.84,3/9
+4 Breakout with a twist,with H1 trend,12 bars,2707,40.3,-1.31,-6.7,0.69,-1.16,-1.46,0/9
+4 Breakout with a twist,with H1 trend,session end,1627,43.9,-1.01,-2.3,0.85,-1.08,-0.93,2/9
+5 ATR based breakout,raw,12 bars,8130,39.9,-1.43,-12.2,0.68,-1.55,-1.2,0/9
+5 ATR based breakout,raw,session end,2336,45.2,-1.68,-3.7,0.81,-1.91,-1.23,1/9
+5 ATR based breakout,with H1 trend,12 bars,6465,39.6,-1.62,-12.2,0.65,-1.61,-1.64,0/9
+5 ATR based breakout,with H1 trend,session end,2334,45.1,-1.44,-3.4,0.83,-1.83,-1.05,1/9
+6 Percent ranker,raw,12 bars,4707,40.8,-1.55,-10.2,0.66,-1.69,-1.41,0/9
+6 Percent ranker,raw,session end,2197,46.0,-1.3,-3.2,0.83,-2.0,-0.62,0/9
+6 Percent ranker,with H1 trend,12 bars,2668,40.1,-1.79,-8.9,0.62,-1.84,-1.73,0/9
+6 Percent ranker,with H1 trend,session end,1744,42.5,-1.87,-4.4,0.74,-2.34,-1.42,1/9
+7 Intraday breakout,raw,12 bars,1255,45.4,-1.21,-3.6,0.76,-1.41,-1.01,1/9
+7 Intraday breakout,raw,session end,1255,44.4,-0.97,-2.1,0.85,-1.48,-0.46,3/9
+7 Intraday breakout,with H1 trend,12 bars,1206,45.1,-1.26,-3.7,0.75,-1.54,-0.97,1/9
+7 Intraday breakout,with H1 trend,session end,1206,44.3,-0.94,-2.0,0.85,-1.67,-0.21,3/9
+"8 Intraday breakout, expanding range",raw,12 bars,539,46.0,-1.16,-2.1,0.77,-1.9,-0.29,1/9
+"8 Intraday breakout, expanding range",raw,session end,539,41.0,-0.86,-1.2,0.87,-1.38,-0.25,3/9
+"8 Intraday breakout, expanding range",with H1 trend,12 bars,530,45.1,-1.25,-2.3,0.76,-1.87,-0.52,1/9
+"8 Intraday breakout, expanding range",with H1 trend,session end,530,40.9,-0.9,-1.2,0.86,-1.47,-0.23,3/9
+9 Day of week,raw,12 bars,202,41.1,-1.57,-2.0,0.69,-2.35,-0.94,2/9
+9 Day of week,raw,session end,202,44.1,-1.82,-1.3,0.77,-3.98,-0.08,1/9
+9 Day of week,with H1 trend,12 bars,197,40.6,-1.74,-2.2,0.66,-2.35,-1.23,2/9
+9 Day of week,with H1 trend,session end,197,43.1,-2.08,-1.5,0.74,-3.98,-0.48,1/9
+10 Enhanced day of week,raw,12 bars,127,40.9,-1.42,-1.5,0.71,-2.24,-0.6,3/9
+10 Enhanced day of week,raw,session end,127,44.9,-2.33,-1.4,0.72,-5.04,0.34,4/9
+10 Enhanced day of week,with H1 trend,12 bars,123,40.7,-1.55,-1.6,0.69,-2.24,-0.83,3/9
+10 Enhanced day of week,with H1 trend,session end,123,43.9,-2.47,-1.4,0.71,-5.04,0.23,4/9
+11 Not day of week,raw,12 bars,4209,41.8,-1.41,-8.4,0.69,-1.23,-1.6,0/9
+11 Not day of week,raw,session end,1382,45.1,-0.95,-1.8,0.88,-0.64,-1.28,2/9
+11 Not day of week,with H1 trend,12 bars,4057,41.5,-1.51,-8.9,0.67,-1.38,-1.65,0/9
+11 Not day of week,with H1 trend,session end,1342,44.8,-1.21,-2.2,0.84,-1.05,-1.37,2/9
+12 RSI trigger,raw,12 bars,9459,40.9,-1.8,-16.3,0.62,-1.86,-1.75,0/9
+12 RSI trigger,raw,session end,2336,44.3,-2.3,-5.0,0.75,-2.55,-2.09,1/9
+12 RSI trigger,with H1 trend,12 bars,8452,40.9,-1.65,-14.4,0.64,-1.65,-1.66,0/9
+12 RSI trigger,with H1 trend,session end,2335,45.3,-1.73,-3.9,0.8,-1.92,-1.53,1/9
+13 MA cross with a twist,raw,12 bars,2552,40.3,-1.77,-8.9,0.6,-1.81,-1.73,0/9
+13 MA cross with a twist,raw,session end,1775,45.4,-1.42,-3.5,0.79,-1.68,-1.12,1/9
+13 MA cross with a twist,with H1 trend,12 bars,1476,39.9,-1.62,-6.4,0.62,-1.66,-1.57,0/9
+13 MA cross with a twist,with H1 trend,session end,1247,43.5,-1.4,-3.1,0.78,-1.67,-1.14,1/9
+14 Split week 1,raw,12 bars,4069,40.8,-1.85,-10.4,0.62,-2.0,-1.72,0/9
+14 Split week 1,raw,session end,1403,45.5,-1.92,-3.2,0.79,-3.17,-0.68,1/9
+14 Split week 1,with H1 trend,12 bars,2368,40.0,-1.87,-8.1,0.62,-1.93,-1.82,0/9
+14 Split week 1,with H1 trend,session end,1299,43.3,-2.0,-3.6,0.75,-2.84,-1.22,1/9
+15 Split week 2,raw,12 bars,2661,39.0,-1.88,-9.4,0.59,-1.47,-2.26,0/9
+15 Split week 2,raw,session end,933,45.7,-1.89,-2.9,0.77,-1.14,-2.57,1/9
+15 Split week 2,with H1 trend,12 bars,1604,38.1,-1.85,-6.8,0.61,-1.49,-2.21,0/9
+15 Split week 2,with H1 trend,session end,864,45.4,-1.05,-1.7,0.85,-0.67,-1.43,4/9
+16 Serial correlation,raw,12 bars,4159,42.5,-1.39,-8.2,0.69,-1.5,-1.28,0/9
+16 Serial correlation,raw,session end,2336,47.0,-1.1,-2.8,0.85,-1.65,-0.54,0/9
+16 Serial correlation,with H1 trend,12 bars,2990,40.9,-1.41,-7.0,0.69,-1.68,-1.13,0/9
+16 Serial correlation,with H1 trend,session end,2102,44.1,-1.08,-2.8,0.84,-1.67,-0.49,1/9
+17 Back in style,raw,12 bars,1123,40.0,-2.15,-5.8,0.59,-1.72,-2.57,1/9
+17 Back in style,raw,session end,967,44.5,-1.23,-2.0,0.82,-0.68,-1.77,3/9
+17 Back in style,with H1 trend,12 bars,619,43.1,-1.8,-3.8,0.65,-1.4,-2.2,2/9
+17 Back in style,with H1 trend,session end,578,45.3,-0.46,-0.6,0.93,0.25,-1.17,4/9
+18 Where you at?,raw,12 bars,9494,43.4,-1.31,-11.8,0.71,-1.38,-1.25,0/9
+18 Where you at?,raw,session end,2336,47.5,-1.37,-2.9,0.84,-1.45,-1.27,1/9
+18 Where you at?,with H1 trend,12 bars,9133,42.1,-1.41,-13.0,0.68,-1.5,-1.33,0/9
+18 Where you at?,with H1 trend,session end,2335,46.1,-1.25,-2.7,0.86,-1.52,-0.98,2/9
+19 Exponentially better,raw,12 bars,2067,40.2,-1.62,-6.9,0.64,-1.53,-1.73,0/9
+19 Exponentially better,raw,session end,1551,42.7,-2.26,-5.2,0.68,-2.3,-2.2,0/9
+19 Exponentially better,with H1 trend,12 bars,1085,40.0,-1.41,-4.3,0.68,-1.31,-1.52,1/9
+19 Exponentially better,with H1 trend,session end,973,42.2,-1.17,-2.3,0.81,-1.12,-1.21,2/9
+20 Range breakout,raw,12 bars,9262,41.8,-1.57,-13.9,0.66,-1.65,-1.48,0/9
+20 Range breakout,raw,session end,2326,46.4,-1.32,-2.8,0.85,-1.47,-1.13,1/9
+20 Range breakout,with H1 trend,12 bars,6930,41.9,-1.52,-11.5,0.67,-1.49,-1.55,0/9
+20 Range breakout,with H1 trend,session end,2060,46.2,-1.35,-2.9,0.84,-1.25,-1.45,2/9
+21 Asymmetric triple,raw,12 bars,2306,39.9,-1.86,-8.2,0.61,-2.36,-1.47,0/9
+21 Asymmetric triple,raw,session end,1034,44.7,-1.63,-2.5,0.8,-3.73,-0.9,0/9
+21 Asymmetric triple,with H1 trend,12 bars,1355,37.5,-2.28,-7.5,0.56,-3.63,-1.96,0/9
+21 Asymmetric triple,with H1 trend,session end,862,42.7,-2.04,-3.2,0.73,-3.41,-1.58,2/9
+22 Asymmetric again,raw,12 bars,4315,41.0,-1.55,-8.9,0.68,-1.61,-1.42,0/9
+22 Asymmetric again,raw,session end,1548,46.8,-0.88,-1.6,0.89,-1.21,-0.53,3/9
+22 Asymmetric again,with H1 trend,12 bars,3105,40.1,-1.72,-8.4,0.65,-1.6,-1.94,0/9
+22 Asymmetric again,with H1 trend,session end,1240,45.2,-1.44,-2.5,0.82,-1.48,-1.4,3/9
+23 Stochastic cross,raw,12 bars,4632,40.2,-1.78,-11.5,0.62,-1.9,-1.67,0/9
+23 Stochastic cross,raw,session end,2329,43.4,-2.34,-5.7,0.72,-2.87,-1.8,0/9
+23 Stochastic cross,with H1 trend,12 bars,2832,39.4,-1.77,-9.0,0.62,-1.89,-1.67,0/9
+23 Stochastic cross,with H1 trend,session end,2112,42.6,-1.71,-4.4,0.76,-2.33,-1.08,2/9
+25 Classic Bollinger,raw,12 bars,167,44.9,-1.56,-1.6,0.71,-0.83,-2.39,4/9
+25 Classic Bollinger,raw,session end,165,43.0,-1.95,-1.3,0.74,-1.02,-3.05,2/9
+25 Classic Bollinger,with H1 trend,12 bars,79,40.5,-3.5,-2.2,0.51,-1.74,-5.61,3/9
+25 Classic Bollinger,with H1 trend,session end,79,36.7,-2.41,-1.0,0.73,-0.11,-5.16,4/9
+26 Classic Keltner,raw,12 bars,215,39.1,-2.67,-2.7,0.55,-1.95,-3.39,0/9
+26 Classic Keltner,raw,session end,205,44.9,-2.34,-1.5,0.71,-1.16,-3.55,3/9
+26 Classic Keltner,with H1 trend,12 bars,100,39.0,-3.49,-2.4,0.42,-3.54,-3.42,2/9
+26 Classic Keltner,with H1 trend,session end,99,42.4,-1.8,-1.0,0.75,-2.82,-0.47,4/9
+27 Three amigos,raw,12 bars,2283,40.4,-1.75,-8.0,0.61,-1.92,-1.57,0/9
+27 Three amigos,raw,session end,1597,44.5,-2.1,-4.6,0.71,-2.68,-1.48,0/9
+27 Three amigos,with H1 trend,12 bars,850,39.6,-1.79,-5.1,0.6,-2.02,-1.53,1/9
+27 Three amigos,with H1 trend,session end,729,41.3,-2.0,-3.0,0.7,-2.42,-1.52,1/9
+28 Two amigos,raw,12 bars,7153,40.5,-1.69,-13.4,0.64,-1.78,-1.61,0/9
+28 Two amigos,raw,session end,2262,46.5,-1.25,-2.8,0.85,-1.56,-0.95,1/9
+28 Two amigos,with H1 trend,12 bars,4783,40.1,-1.7,-11.0,0.64,-1.6,-1.79,0/9
+28 Two amigos,with H1 trend,session end,2094,43.8,-1.62,-3.7,0.79,-1.79,-1.46,2/9
+29 Pitter patter,raw,12 bars,4172,43.6,-1.19,-7.0,0.73,-1.37,-1.01,0/9
+29 Pitter patter,raw,session end,2219,45.1,-1.35,-3.3,0.82,-1.7,-1.0,2/9
+29 Pitter patter,with H1 trend,12 bars,2541,42.1,-1.31,-5.8,0.71,-1.66,-0.95,1/9
+29 Pitter patter,with H1 trend,session end,1788,44.9,-1.02,-2.5,0.84,-1.5,-0.55,3/9
+30 Pitter patter 2,raw,12 bars,800,43.8,-1.23,-3.3,0.72,-0.94,-1.53,2/9
+30 Pitter patter 2,raw,session end,712,42.8,-1.7,-2.7,0.74,-1.84,-1.56,2/9
+30 Pitter patter 2,with H1 trend,12 bars,423,43.5,-1.15,-2.4,0.73,-1.08,-1.23,1/9
+30 Pitter patter 2,with H1 trend,session end,398,43.2,-1.68,-1.9,0.74,-2.9,-0.54,3/9
+31 Closing pattern only,raw,12 bars,5014,39.8,-1.84,-12.4,0.61,-1.93,-1.76,0/9
+31 Closing pattern only,raw,session end,2298,43.9,-2.29,-5.6,0.72,-2.76,-1.85,0/9
+31 Closing pattern only,with H1 trend,12 bars,3172,39.0,-1.94,-10.3,0.6,-1.92,-1.96,0/9
+31 Closing pattern only,with H1 trend,session end,2000,43.8,-1.37,-3.4,0.81,-1.51,-1.23,3/9
+32 Quick pullback,raw,12 bars,3389,39.1,-1.94,-10.3,0.6,-2.04,-1.85,0/9
+32 Quick pullback,raw,session end,2048,41.5,-2.2,-5.4,0.72,-2.73,-1.69,0/9
+32 Quick pullback,with H1 trend,12 bars,1959,39.8,-1.6,-6.4,0.66,-1.91,-1.32,1/9
+32 Quick pullback,with H1 trend,session end,1497,42.8,-0.88,-2.0,0.87,-1.56,-0.24,3/9
+33 Closing pattern only II,raw,12 bars,2781,42.8,-1.49,-7.4,0.67,-1.79,-1.19,0/9
+33 Closing pattern only II,raw,session end,1892,45.1,-1.88,-4.7,0.73,-2.59,-1.17,0/9
+33 Closing pattern only II,with H1 trend,12 bars,1543,43.1,-1.02,-3.8,0.76,-1.21,-0.85,1/9
+33 Closing pattern only II,with H1 trend,session end,1271,44.1,-0.85,-1.8,0.86,-1.16,-0.52,3/9
+34 Breakdown dead ahead,raw,12 bars,1802,39.2,-1.9,-7.0,0.61,-1.83,-2.04,0/9
+34 Breakdown dead ahead,raw,session end,1394,41.1,-1.74,-3.5,0.76,-1.74,-1.72,1/9
+34 Breakdown dead ahead,with H1 trend,12 bars,930,41.1,-1.39,-3.5,0.71,-1.55,-1.12,2/9
+34 Breakdown dead ahead,with H1 trend,session end,821,41.5,-0.6,-1.0,0.91,-0.66,-0.51,4/9
+35 CCI,raw,12 bars,5329,42.0,-1.53,-10.2,0.67,-1.54,-1.52,0/9
+35 CCI,raw,session end,2303,45.3,-2.14,-5.1,0.74,-2.52,-1.75,0/9
+35 CCI,with H1 trend,12 bars,2559,41.7,-1.55,-7.3,0.65,-1.86,-1.23,0/9
+35 CCI,with H1 trend,session end,1709,44.2,-1.5,-3.4,0.79,-2.11,-0.88,2/9
+36 Big tail bars,raw,12 bars,7,28.6,-0.92,-0.2,0.77,3.13,-6.32,1/4
+36 Big tail bars,raw,session end,7,14.3,-10.01,-1.3,0.12,-14.45,-4.08,1/4
+36 Big tail bars,with H1 trend,12 bars,2,50.0,-0.35,-0.1,0.8,2.85,-3.55,0/1
+36 Big tail bars,with H1 trend,session end,2,0.0,-3.5,-2.8,0.0,-2.25,-4.75,0/1
+"37 New high, consecutive highs",raw,12 bars,5880,39.3,-2.11,-14.9,0.57,-2.17,-2.06,0/9
+"37 New high, consecutive highs",raw,session end,2333,44.4,-2.4,-5.5,0.73,-2.72,-2.11,0/9
+"37 New high, consecutive highs",with H1 trend,12 bars,3507,39.5,-1.92,-10.4,0.61,-1.8,-2.03,0/9
+"37 New high, consecutive highs",with H1 trend,session end,2088,43.3,-1.77,-4.3,0.77,-1.78,-1.76,0/9
+38 Awesome oscillator,raw,12 bars,7332,40.8,-1.89,-15.2,0.6,-2.0,-1.77,0/9
+38 Awesome oscillator,raw,session end,2336,45.6,-1.83,-4.1,0.79,-2.29,-1.38,1/9
+38 Awesome oscillator,with H1 trend,12 bars,5715,40.9,-1.76,-12.4,0.62,-2.0,-1.54,0/9
+38 Awesome oscillator,with H1 trend,session end,2328,45.0,-1.42,-3.4,0.82,-1.98,-0.87,2/9
+39 Second verse,raw,12 bars,1744,40.7,-1.57,-6.1,0.66,-1.55,-1.59,0/9
+39 Second verse,raw,session end,1393,43.4,-1.29,-2.9,0.8,-1.75,-0.81,2/9
+39 Second verse,with H1 trend,12 bars,889,41.7,-1.46,-3.7,0.69,-1.31,-1.61,0/9
+39 Second verse,with H1 trend,session end,721,43.6,-1.18,-1.8,0.83,-1.48,-0.88,2/9
+41 Filtered entry,raw,12 bars,3184,39.0,-1.81,-9.5,0.62,-1.99,-1.64,0/9
+41 Filtered entry,raw,session end,1179,46.1,-1.43,-2.4,0.82,-1.85,-1.03,0/9
+41 Filtered entry,with H1 trend,12 bars,1834,38.9,-1.83,-7.3,0.61,-1.71,-1.94,0/9
+41 Filtered entry,with H1 trend,session end,1040,44.0,-1.3,-2.3,0.82,-1.56,-1.06,2/9
+B1 The Ultimate,raw,12 bars,8411,41.8,-1.45,-12.5,0.68,-1.51,-1.39,0/9
+B1 The Ultimate,raw,session end,2336,48.5,-0.76,-1.7,0.91,-1.05,-0.47,1/9
+B1 The Ultimate,with H1 trend,12 bars,6077,42.1,-1.27,-9.0,0.71,-1.3,-1.24,0/9
+B1 The Ultimate,with H1 trend,session end,2335,45.8,-1.04,-2.4,0.87,-1.44,-0.63,3/9
+"B2 Day of week, with a twist",raw,12 bars,3792,41.9,-1.5,-8.9,0.66,-1.2,-1.81,0/9
+"B2 Day of week, with a twist",raw,session end,933,47.1,-1.39,-2.0,0.84,-0.03,-2.75,1/9
+"B2 Day of week, with a twist",with H1 trend,12 bars,1873,42.6,-1.11,-4.6,0.74,-0.65,-1.59,0/9
+"B2 Day of week, with a twist",with H1 trend,session end,513,47.6,-0.32,-0.4,0.96,1.67,-2.4,3/9

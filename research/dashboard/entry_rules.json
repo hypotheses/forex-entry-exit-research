@@ -1,0 +1,455 @@
+[
+ {
+  "n": "1",
+  "name": "Go with the flow",
+  "tags": [
+   "momentum"
+  ],
+  "long": "C > C[1] and (flat, or open loss > openloss) → buy at market",
+  "short": "C < C[1] and (flat, or open loss > openloss) → sell short at market",
+  "params": "openloss = $1,000 per contract"
+ },
+ {
+  "n": "2",
+  "name": "Everyone loves Friday",
+  "tags": [
+   "calendar",
+   "momentum"
+  ],
+  "long": "Friday and C is the highest close of 25 bars → buy at next open",
+  "short": "Friday and C is the lowest close of 25 bars → sell short at next open",
+  "params": "bbars = 25"
+ },
+ {
+  "n": "3",
+  "name": "Books can be great",
+  "tags": [
+   "countertrend"
+  ],
+  "long": "SMA(5) crosses below SMA(10) and C < SMA(5) → buy at market",
+  "short": "SMA(5) crosses above SMA(10) and C > SMA(5) → sell short at market",
+  "params": "short MA = 5, long MA = 10"
+ },
+ {
+  "n": "4",
+  "name": "Breakout with a twist",
+  "tags": [
+   "breakout"
+  ],
+  "long": "ADX(15) < 20 → buy stop at the highest high of the last 10 bars",
+  "short": "ADX(15) < 20 → sell stop at the lowest low of the last 10 bars",
+  "params": "lookback = 10, ADX length = 15, ADX ceiling = 20"
+ },
+ {
+  "n": "5",
+  "name": "Average true range based breakout",
+  "tags": [
+   "breakout"
+  ],
+  "long": "Buy stop at C + XX × ATR(15)",
+  "short": "Sell stop at C − XX × ATR(15)",
+  "params": "XX = 1, ATR length = 15"
+ },
+ {
+  "n": "6",
+  "name": "Percent ranker",
+  "tags": [
+   "momentum"
+  ],
+  "long": "20 < ADX(14) < 30 and C > 75th percentile of the last 25 closes → buy at market",
+  "short": "20 < ADX(14) < 30 and C < 25th percentile of the last 25 closes → sell short at market",
+  "params": "xbars = 25, ADX band = 20 to 30"
+ },
+ {
+  "n": "7",
+  "name": "Intraday breakout",
+  "tags": [
+   "breakout",
+   "calendar"
+  ],
+  "long": "Time within window, no entry yet today, ADX(10) ≥ 20 → buy stop at yesterday's high + offset",
+  "short": "Same conditions → sell stop at yesterday's low − offset",
+  "params": "window 9:45 to 10:45, offset = 0.1 points, ADX length = 10, threshold = 20"
+ },
+ {
+  "n": "8",
+  "name": "Intraday breakout with expanding range",
+  "tags": [
+   "breakout",
+   "calendar"
+  ],
+  "long": "Entry #7 conditions and (yesterday's high − low) > (range two days ago) → buy stop at yesterday's high + offset",
+  "short": "Same conditions → sell stop at yesterday's low − offset",
+  "params": "Same as Entry #7"
+ },
+ {
+  "n": "9",
+  "name": "Day of week trading",
+  "tags": [
+   "calendar",
+   "breakout"
+  ],
+  "long": "At 9:35 on Wednesday → buy stop at yesterday's high",
+  "short": "At 9:35 on Thursday → sell stop at yesterday's low",
+  "params": "time = 9:35, long day = Wednesday, short day = Thursday"
+ },
+ {
+  "n": "10",
+  "name": "Enhanced day of week trading",
+  "tags": [
+   "calendar",
+   "breakout",
+   "momentum"
+  ],
+  "long": "9:35 on Wednesday and C > C[10] → buy stop at yesterday's high",
+  "short": "9:35 on Thursday and C < C[10] → sell stop at yesterday's low",
+  "params": "xbars = 10"
+ },
+ {
+  "n": "11",
+  "name": "Not day of week trading",
+  "tags": [
+   "calendar",
+   "breakout"
+  ],
+  "long": "Any day except Wednesday → buy stop at yesterday's high",
+  "short": "Any day except Thursday → sell stop at yesterday's low",
+  "params": "excluded days: Wednesday (long), Thursday (short)"
+ },
+ {
+  "n": "12",
+  "name": "RSI trigger",
+  "tags": [
+   "oscillator",
+   "momentum"
+  ],
+  "long": "RSI(5) < 80 and C > SMA(5) → buy at market",
+  "short": "RSI(5) > 20 and C < SMA(5) → sell short at market",
+  "params": "RSI length = 5, threshold = 80 (short side uses 100 − 80), average = 5"
+ },
+ {
+  "n": "13",
+  "name": "Moving average cross, with a twist",
+  "tags": [
+   "momentum"
+  ],
+  "long": "SMA(10) crosses above SMA(20) and C < L[1] + XX → buy at market",
+  "short": "SMA(10) crosses below SMA(20) and C > H[1] − XX → sell short at market",
+  "params": "fast = 10, slow = 20, XX = 3 (in price units of the instrument)"
+ },
+ {
+  "n": "14",
+  "name": "Split week, part 1",
+  "tags": [
+   "calendar",
+   "breakout"
+  ],
+  "long": "Tue, Wed or Thu, and H is the highest high of 15 bars, and C is the highest close of 15 bars, and ATR(14) in dollars < maxl → buy at market",
+  "short": "Same days, L is the lowest low and C the lowest close of 15 bars, same ATR limit → sell short at market",
+  "params": "bbars = 15, maxl = $2,500 per contract (ATR × point value)"
+ },
+ {
+  "n": "15",
+  "name": "Split week, part 2",
+  "tags": [
+   "calendar",
+   "breakout"
+  ],
+  "long": "Fri or Mon, and H is the highest high of 15 bars, and C is the highest close of 15 bars, and ATR(14) in dollars < maxl → buy at market",
+  "short": "Fri or Mon, L is the lowest low and C the lowest close of 15 bars, same ATR limit → sell short at market",
+  "params": "bbars = 15, maxl = $2,500 per contract"
+ },
+ {
+  "n": "16",
+  "name": "Introducing serial correlation",
+  "tags": [
+   "countertrend"
+  ],
+  "long": "(No trades yet, or last trade won and ≥ 5 bars since exit, or last trade lost and ≥ 20 bars since exit) and C is the lowest close of 15 bars → buy at market",
+  "short": "Same gate and C is the highest close of 15 bars → sell short at market",
+  "params": "xbars = 15, wait 5 bars after a win, 20 after a loss"
+ },
+ {
+  "n": "17",
+  "name": "Back in style",
+  "tags": [
+   "pattern"
+  ],
+  "long": "H[3] < L and L < H[1] and H < H[2] and H[1] < H[2] → buy at next open",
+  "short": "L[3] > H and H > L[1] and L > L[2] and L[1] > L[2] → sell short at next open",
+  "params": "None"
+ },
+ {
+  "n": "18",
+  "name": "Where you at?",
+  "tags": [
+   "countertrend",
+   "oscillator"
+  ],
+  "long": "Time outside 16:00 to 23:00 and (C − LL) / (HH − LL) ≤ 1 − thresh → buy at market",
+  "short": "Time outside 16:00 to 23:00 and (C − LL) / (HH − LL) ≥ thresh → sell short at market",
+  "params": "thresh = 0.5, LL = lower of L and L[1], HH = higher of H and H[1]"
+ },
+ {
+  "n": "19",
+  "name": "Exponentially better",
+  "tags": [
+   "momentum",
+   "breakout"
+  ],
+  "long": "EMA(10) crosses above EMA(40) → buy stop at this bar's high",
+  "short": "EMA(10) crosses below EMA(40) → sell stop at this bar's low",
+  "params": "lookbackdays = 10, slow = 4 × fast"
+ },
+ {
+  "n": "20",
+  "name": "Range breakout",
+  "tags": [
+   "breakout",
+   "calendar"
+  ],
+  "long": "Time < 13:00 → buy stop at today's open + xfl × 10-day average range",
+  "short": "Time < 13:00 → sell stop at today's open − xfs × 10-day average range",
+  "params": "xfl = 0.1, xfs = 0.1, average of the last 10 daily ranges, days by calendar date"
+ },
+ {
+  "n": "21",
+  "name": "Asymmetric triple",
+  "tags": [
+   "breakout"
+  ],
+  "long": "Triangular average of daily lows (10) ≥ low 12 bars ago → buy stop at C + ATRmult × ATR(14)",
+  "short": "Always allowed → sell stop at today's low − ATRmult × ATR(14)",
+  "params": "ATRmult = 0, Length1 = 10, Length2 = 12"
+ },
+ {
+  "n": "22",
+  "name": "Asymmetric again",
+  "tags": [
+   "breakout"
+  ],
+  "long": "Today's open ≥ yesterday's close → buy stop at today's open + ATRmult × ATR(14)",
+  "short": "Always allowed → sell stop at today's low − ATRmult × ATR(14)",
+  "params": "ATRmult = 0"
+ },
+ {
+  "n": "23",
+  "name": "Stochastic cross",
+  "tags": [
+   "oscillator"
+  ],
+  "long": "%K crosses over %D → buy at market",
+  "short": "%K crosses under %D → sell short at market",
+  "params": "length = 8, smoothing = 23 and 22"
+ },
+ {
+  "n": "24",
+  "name": "Show me the money (flow)",
+  "tags": [
+   "oscillator",
+   "countertrend"
+  ],
+  "long": "MFI(14) crosses above 20 → buy at market",
+  "short": "MFI(14) crosses below 80 → sell short at market",
+  "params": "length = 14, oversold = 20, overbought = 80"
+ },
+ {
+  "n": "25",
+  "name": "Classic Bollinger Bands",
+  "tags": [
+   "countertrend"
+  ],
+  "long": "C crosses over the lower band and C > C[10] → buy at market",
+  "short": "C crosses under the upper band and C < C[10] → sell short at market",
+  "params": "length = 20, 2 standard deviations, momentum = 10 bars"
+ },
+ {
+  "n": "26",
+  "name": "Classic Keltner Channel",
+  "tags": [
+   "countertrend"
+  ],
+  "long": "C crosses over SMA(20) − 2 × ATR(20) and C > C[10] → buy at market",
+  "short": "C crosses under SMA(20) + 2 × ATR(20) and C < C[10] → sell short at market",
+  "params": "length = 20, 2 ATRs, momentum = 10 bars"
+ },
+ {
+  "n": "27",
+  "name": "Three amigos",
+  "tags": [
+   "oscillator",
+   "momentum"
+  ],
+  "long": "ADX(14) > 25 and RSI(14) < 50 and C < C[20] and C > C[10] → buy at market",
+  "short": "ADX(14) > 25 and RSI(14) > 50 and C > C[20] and C < C[10] → sell short at market",
+  "params": "ADX = 14, RSI = 14, long lookback = 20, short lookback = 10"
+ },
+ {
+  "n": "28",
+  "name": "Two amigos",
+  "tags": [
+   "momentum"
+  ],
+  "long": "ADX(14) > 20 and C > C[20] → buy at market",
+  "short": "ADX(14) > 20 and C < C[20] → sell short at market",
+  "params": "ADX = 14, lookback = 20"
+ },
+ {
+  "n": "29",
+  "name": "Pitter patter pattern",
+  "tags": [
+   "pattern"
+  ],
+  "long": "O[1] > H and O > C[1] and C[1] > L[1] and L[1] > C → buy at market",
+  "short": "O[1] < L and O < C[1] and C[1] < H[1] and H[1] < C → sell short at market",
+  "params": "None"
+ },
+ {
+  "n": "30",
+  "name": "Pitter patter pattern 2",
+  "tags": [
+   "pattern"
+  ],
+  "long": "L[3] > H and H > L[1] and L[1] > L[2] and C > C[1] → buy at market",
+  "short": "H[3] < L and L < H[1] and H[1] < H[2] and C < C[1] → sell short at market",
+  "params": "None"
+ },
+ {
+  "n": "31",
+  "name": "Closing pattern only",
+  "tags": [
+   "pattern"
+  ],
+  "long": "C[1] > C[3] and C > C[2] and C[2] > C[1] → buy at market",
+  "short": "C[1] < C[3] and C < C[2] and C[2] < C[1] → sell short at market",
+  "params": "None"
+ },
+ {
+  "n": "32",
+  "name": "Quick pullback pattern",
+  "tags": [
+   "pattern",
+   "breakout"
+  ],
+  "long": "H[2] > H[1] and L[2] < L[1] and C > H[2] → buy at market",
+  "short": "L[2] < L[1] and H[2] > H[1] and C < L[2] → sell short at market",
+  "params": "None"
+ },
+ {
+  "n": "33",
+  "name": "Closing pattern only II",
+  "tags": [
+   "pattern"
+  ],
+  "long": "C[1] < C[2] and C[2] < C[5] and C[5] < C[3] and C[3] < C[4] → buy at market",
+  "short": "C[1] > C[2] and C[2] > C[5] and C[5] > C[3] and C[3] > C[4] → sell short at market",
+  "params": "None"
+ },
+ {
+  "n": "34",
+  "name": "Breakdown dead ahead",
+  "tags": [
+   "countertrend",
+   "breakout"
+  ],
+  "long": "C < C[10] → buy stop at C + mult × 3-bar average true range",
+  "short": "C > C[10] → sell stop at C − mult × 3-bar average true range",
+  "params": "momen = 10, mult = 2"
+ },
+ {
+  "n": "35",
+  "name": "Commodity Channel Index",
+  "tags": [
+   "oscillator",
+   "countertrend"
+  ],
+  "long": "9-bar average of CCI(14) ≤ −100 → buy at next open",
+  "short": "9-bar average of CCI(14) ≥ 100 → sell short at next open",
+  "params": "CCI length = 14, average = 9"
+ },
+ {
+  "n": "36",
+  "name": "Big tail bars",
+  "tags": [
+   "pattern"
+  ],
+  "long": "Bull tails in the last 10 bars > bear tails, and bull tails > 5 → buy at market",
+  "short": "Bear tails in the last 10 bars > bull tails, and bear tails > 5 → sell short at market",
+  "params": "period = 10, thresh = 5"
+ },
+ {
+  "n": "37",
+  "name": "New high with consecutive highs",
+  "tags": [
+   "momentum",
+   "breakout"
+  ],
+  "long": "C > highest high of the 10 bars before this one, and C > C[1], and C > C[3], and C[1] > C[2] → buy at next open",
+  "short": "C < lowest low of the 10 bars before this one, and C < C[1], and C < C[3], and C[1] < C[2] → sell short at next open",
+  "params": "xbars = 10"
+ },
+ {
+  "n": "38",
+  "name": "Start with an awesome oscillator",
+  "tags": [
+   "oscillator",
+   "countertrend"
+  ],
+  "long": "AO[aback] < AO[bback] and L < L[1] and (C − L) / (H − L) > fatr → buy at market",
+  "short": "AO[aback] > AO[bback] and H > H[1] and (C − L) / (H − L) < 1 − fatr → sell short at market",
+  "params": "aback = 1, bback = 1, v1 = 5, v3 = 2, fatr = 0.5"
+ },
+ {
+  "n": "39",
+  "name": "Second verse, (almost) same as the first",
+  "tags": [
+   "calendar"
+  ],
+  "long": "Month ≤ 6 and C is the highest close of 10 bars and (C − L) / (H − L) < thresh → buy at market",
+  "short": "Month > 6 and C is the lowest close of 10 bars and (C − L) / (H − L) > 1 − thresh → sell short at market",
+  "params": "xbar = 10, thresh = 0.5"
+ },
+ {
+  "n": "40",
+  "name": "It's about time!",
+  "tags": [
+   "calendar",
+   "momentum"
+  ],
+  "long": "Bar just passed 03:00 or 21:30, and C > C[10] → buy limit at the current close",
+  "short": "Bar just passed 09:00, and C < C[10] → sell limit at the current close",
+  "params": "barsback = 10"
+ },
+ {
+  "n": "41",
+  "name": "Filtered entry",
+  "tags": [
+   "momentum",
+   "breakout"
+  ],
+  "long": "Yesterday's range < range two days ago, and C is the highest close of 25 bars → buy at market",
+  "short": "Yesterday's range < range two days ago, and C is the lowest close of 25 bars → sell short at market",
+  "params": "barsback = 25"
+ },
+ {
+  "n": "B1",
+  "name": "Bonus: The Ultimate",
+  "tags": [
+   "oscillator",
+   "countertrend"
+  ],
+  "long": "UltimateOsc(7,14,28) equals its lowest value of the last 10 bars → buy at market",
+  "short": "UltimateOsc(7,14,28) equals its highest value of the last 10 bars → sell short at market",
+  "params": "xbars = 10"
+ },
+ {
+  "n": "B2",
+  "name": "Bonus: Day of week strategy, with a twist",
+  "tags": [
+   "calendar"
+  ],
+  "long": "Equity change over the last 200 bars > −$3,000 → buy at Friday's open",
+  "short": "Same equity check → sell short at Monday's open",
+  "params": "lookback = 200 bars, LossAmt = $3,000"
+ }
+]

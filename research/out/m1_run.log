@@ -1,0 +1,131 @@
+eurusd: 3,367,306 bars, 569,640 in session, median session spread 0.30 pips, median M1 ATR 2.32 pips
+  1 Go with the flow
+  2 Everyone loves Friday
+  3 Books can be great
+  4 Breakout with a twist
+  5 ATR based breakout
+  6 Percent ranker
+  7 Intraday breakout
+  8 Intraday breakout, expanding range
+  9 Day of week
+  10 Enhanced day of week
+  11 Not day of week
+  12 RSI trigger
+  13 MA cross with a twist
+  14 Split week 1
+  15 Split week 2
+  16 Serial correlation
+  17 Back in style
+  18 Where you at?
+  19 Exponentially better
+  20 Range breakout
+  21 Asymmetric triple
+  22 Asymmetric again
+  23 Stochastic cross
+  25 Classic Bollinger
+  26 Classic Keltner
+  27 Three amigos
+  28 Two amigos
+  29 Pitter patter
+  30 Pitter patter 2
+  31 Closing pattern only
+  32 Quick pullback
+  33 Closing pattern only II
+  34 Breakdown dead ahead
+  35 CCI
+  36 Big tail bars
+  37 New high, consecutive highs
+  38 Awesome oscillator
+  39 Second verse
+  41 Filtered entry
+  B1 The Ultimate
+  B2 Day of week, with a twist
+gbpusd: 3,367,125 bars, 569,640 in session, median session spread 0.80 pips, median M1 ATR 3.21 pips
+  1 Go with the flow
+  2 Everyone loves Friday
+  3 Books can be great
+  4 Breakout with a twist
+  5 ATR based breakout
+  6 Percent ranker
+  7 Intraday breakout
+  8 Intraday breakout, expanding range
+  9 Day of week
+  10 Enhanced day of week
+  11 Not day of week
+  12 RSI trigger
+  13 MA cross with a twist
+  14 Split week 1
+  15 Split week 2
+  16 Serial correlation
+  17 Back in style
+  18 Where you at?
+  19 Exponentially better
+  20 Range breakout
+  21 Asymmetric triple
+  22 Asymmetric again
+  23 Stochastic cross
+  25 Classic Bollinger
+  26 Classic Keltner
+  27 Three amigos
+  28 Two amigos
+  29 Pitter patter
+  30 Pitter patter 2
+  31 Closing pattern only
+  32 Quick pullback
+  33 Closing pattern only II
+  34 Breakdown dead ahead
+  35 CCI
+  36 Big tail bars
+  37 New high, consecutive highs
+  38 Awesome oscillator
+  39 Second verse
+  41 Filtered entry
+  B1 The Ultimate
+  B2 Day of week, with a twist
+
+Average across entries with at least 100 trades
+                                              entries  mean_avg_pips  mean_abs_move  mean_trades  entries_positive  t_above_2  t_below_-2
+pair   variant       exit                                                                                                                
+eurusd raw           12 bars (12 min)              40          -1.18            5.2      18400.0                 0          0          38
+                     60 bars (1 hour)              40          -1.04           11.0       5999.0                 2          0          35
+                     session end, no stop          40          -1.03           21.6       1833.0                 5          0          15
+                     session end, 3 ATR stop       40          -1.00           10.7       5486.0                 2          0          37
+       with H1 trend 12 bars (12 min)              40          -1.22            5.1      12871.0                 0          0          38
+                     60 bars (1 hour)              40          -1.28           10.9       4943.0                 2          0          36
+                     session end, no stop          40          -1.46           20.7       1719.0                 2          0          27
+                     session end, 3 ATR stop       40          -1.13           10.5       4509.0                 2          0          37
+gbpusd raw           12 bars (12 min)              40          -1.71            7.0      18495.0                 0          0          38
+                     60 bars (1 hour)              40          -1.65           14.8       6011.0                 2          0          34
+                     session end, no stop          40          -1.59           29.2       1829.0                 5          0          15
+                     session end, 3 ATR stop       40          -1.89           14.2       5779.0                 0          0          35
+       with H1 trend 12 bars (12 min)              40          -1.69            7.0      12998.0                 0          0          38
+                     60 bars (1 hour)              40          -1.37           14.8       4964.0                 2          0          33
+                     session end, no stop          40          -0.39           28.1       1719.0                 9          0           0
+                     session end, 3 ATR stop       40          -1.43           14.2       4672.0                 1          0          32
+
+Rows with at least 100 trades: 640; t > 2: 0; t < -2: 488
+
+Top 20 rows by t-statistic
+  pair                                entry       variant                    exit  trades  win_%  avg_pips  t_stat  profit_factor  long_avg  short_avg years_positive  total_pips
+eurusd              10 Enhanced day of week with H1 trend    session end, no stop     103   57.3      5.02     1.9           1.76      5.57       4.33            7/9       517.0
+eurusd              10 Enhanced day of week           raw session end, 3 ATR stop     113   37.2      4.04     1.9           1.76      3.01       5.21            7/9       457.0
+eurusd              10 Enhanced day of week with H1 trend session end, 3 ATR stop     103   35.9      4.08     1.8           1.76      3.40       4.93            6/9       421.0
+eurusd              10 Enhanced day of week           raw    session end, no stop     113   56.6      4.50     1.8           1.66      4.22       4.81            6/9       508.0
+eurusd                        9 Day of week           raw session end, 3 ATR stop     193   31.1      2.22     1.5           1.36      2.52       1.95            5/9       428.0
+eurusd                        9 Day of week with H1 trend session end, 3 ATR stop     179   30.2      2.28     1.4           1.37      2.93       1.65            6/9       407.0
+gbpusd                               35 CCI           raw    session end, no stop    2336   50.4      1.10     1.2           1.07      1.46       0.73            6/9      2573.0
+eurusd              10 Enhanced day of week with H1 trend        60 bars (1 hour)     103   49.5      1.78     1.1           1.35      2.49       0.90            6/9       183.0
+eurusd                        9 Day of week with H1 trend        60 bars (1 hour)     179   46.9      1.34     1.0           1.23      2.77      -0.04            5/9       240.0
+gbpusd                        9 Day of week           raw    session end, no stop     197   53.3      2.22     1.0           1.22      2.00       2.44            6/9       438.0
+eurusd                        9 Day of week with H1 trend    session end, no stop     179   52.0      1.92     1.0           1.22      2.45       1.41            7/9       343.0
+gbpusd                        9 Day of week with H1 trend    session end, no stop     192   53.1      2.25     1.0           1.23      2.63       1.89            6/9       432.0
+gbpusd                        9 Day of week           raw        60 bars (1 hour)     197   52.3      1.43     0.9           1.20      1.36       1.50            5/9       283.0
+eurusd              10 Enhanced day of week           raw        60 bars (1 hour)     113   49.6      1.34     0.8           1.24      1.57       1.08            6/9       152.0
+gbpusd 8 Intraday breakout, expanding range           raw    session end, no stop     574   47.4      0.95     0.7           1.08      1.99      -0.08            2/9       543.0
+gbpusd                        9 Day of week with H1 trend        60 bars (1 hour)     192   51.0      1.09     0.7           1.15      1.24       0.96            4/9       210.0
+gbpusd 8 Intraday breakout, expanding range with H1 trend    session end, no stop     565   47.3      0.86     0.6           1.08      1.88      -0.12            2/9       488.0
+gbpusd              10 Enhanced day of week           raw    session end, no stop     110   53.6      1.45     0.5           1.13      1.48       1.43            5/9       160.0
+eurusd                        9 Day of week           raw        60 bars (1 hour)     193   46.6      0.76     0.5           1.12      2.06      -0.42            5/9       147.0
+gbpusd                   30 Pitter patter 2 with H1 trend    session end, no stop    1638   49.1      0.43     0.5           1.04      0.69       0.17            4/9       702.0
+
+t > 1 on BOTH pairs with the same variant and exit: 0 of 320

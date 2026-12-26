@@ -1,0 +1,449 @@
+system,trail,pair,trades,avg_bp,t,R
+"1-hour breakout, 4-hour trend",trail 2 ATR,audcad,1201,-8.85,-9.69,-691.5
+"1-hour breakout, 4-hour trend",trail 2 ATR,audchf,1274,-10.4,-8.62,-697.3
+"1-hour breakout, 4-hour trend",trail 2 ATR,audjpy,1202,-0.52,-0.33,22.3
+"1-hour breakout, 4-hour trend",trail 2 ATR,audnzd,1203,-8.71,-13.33,-911.1
+"1-hour breakout, 4-hour trend",trail 2 ATR,audusd,1224,-5.19,-3.82,-315.7
+"1-hour breakout, 4-hour trend",trail 2 ATR,cadchf,1242,-9.04,-8.75,-747.6
+"1-hour breakout, 4-hour trend",trail 2 ATR,cadjpy,1216,-0.65,-0.45,-27.0
+"1-hour breakout, 4-hour trend",trail 2 ATR,chfjpy,1233,-5.78,-6.12,-463.4
+"1-hour breakout, 4-hour trend",trail 2 ATR,euraud,1222,-4.4,-3.73,-349.8
+"1-hour breakout, 4-hour trend",trail 2 ATR,eurcad,1225,-4.07,-4.36,-399.8
+"1-hour breakout, 4-hour trend",trail 2 ATR,eurchf,1223,-5.87,-9.48,-675.4
+"1-hour breakout, 4-hour trend",trail 2 ATR,eurgbp,1205,-5.02,-5.37,-516.4
+"1-hour breakout, 4-hour trend",trail 2 ATR,eurjpy,1210,-2.46,-2.12,-100.0
+"1-hour breakout, 4-hour trend",trail 2 ATR,eurnzd,1199,-6.29,-5.44,-427.4
+"1-hour breakout, 4-hour trend",trail 2 ATR,eurusd,1208,-2.47,-2.65,-180.1
+"1-hour breakout, 4-hour trend",trail 2 ATR,gbpaud,1187,-4.56,-3.57,-336.9
+"1-hour breakout, 4-hour trend",trail 2 ATR,gbpcad,1207,-4.92,-4.23,-373.5
+"1-hour breakout, 4-hour trend",trail 2 ATR,gbpchf,1249,-4.92,-3.98,-415.8
+"1-hour breakout, 4-hour trend",trail 2 ATR,gbpjpy,1222,-0.09,-0.06,33.6
+"1-hour breakout, 4-hour trend",trail 2 ATR,gbpnzd,1246,-9.25,-8.09,-622.2
+"1-hour breakout, 4-hour trend",trail 2 ATR,gbpusd,1194,-1.9,-1.36,-84.1
+"1-hour breakout, 4-hour trend",trail 2 ATR,nzdcad,1269,-10.44,-11.52,-815.5
+"1-hour breakout, 4-hour trend",trail 2 ATR,nzdchf,1277,-14.44,-13.8,-969.0
+"1-hour breakout, 4-hour trend",trail 2 ATR,nzdjpy,1246,-4.79,-3.35,-285.5
+"1-hour breakout, 4-hour trend",trail 2 ATR,nzdusd,1229,-5.75,-4.31,-332.8
+"1-hour breakout, 4-hour trend",trail 2 ATR,usdcad,1218,-3.67,-4.39,-325.0
+"1-hour breakout, 4-hour trend",trail 2 ATR,usdchf,1216,-3.86,-3.87,-324.5
+"1-hour breakout, 4-hour trend",trail 2 ATR,usdjpy,1205,0.98,0.78,45.6
+"1-hour breakout, 4-hour trend",trail 3 ATR,audcad,890,-11.16,-7.43,-615.6
+"1-hour breakout, 4-hour trend",trail 3 ATR,audchf,945,-12.96,-6.11,-636.3
+"1-hour breakout, 4-hour trend",trail 3 ATR,audjpy,911,-3.27,-1.28,-43.4
+"1-hour breakout, 4-hour trend",trail 3 ATR,audnzd,873,-10.08,-8.41,-755.8
+"1-hour breakout, 4-hour trend",trail 3 ATR,audusd,918,-6.96,-3.28,-272.8
+"1-hour breakout, 4-hour trend",trail 3 ATR,cadchf,909,-10.27,-6.3,-619.6
+"1-hour breakout, 4-hour trend",trail 3 ATR,cadjpy,883,-0.23,-0.1,19.7
+"1-hour breakout, 4-hour trend",trail 3 ATR,chfjpy,875,-5.82,-3.44,-322.4
+"1-hour breakout, 4-hour trend",trail 3 ATR,euraud,912,-6.41,-3.33,-346.9
+"1-hour breakout, 4-hour trend",trail 3 ATR,eurcad,930,-5.36,-3.69,-381.6
+"1-hour breakout, 4-hour trend",trail 3 ATR,eurchf,891,-7.3,-6.75,-555.3
+"1-hour breakout, 4-hour trend",trail 3 ATR,eurgbp,905,-6.82,-4.47,-465.7
+"1-hour breakout, 4-hour trend",trail 3 ATR,eurjpy,894,-2.63,-1.35,-62.2
+"1-hour breakout, 4-hour trend",trail 3 ATR,eurnzd,872,-7.64,-3.84,-358.7
+"1-hour breakout, 4-hour trend",trail 3 ATR,eurusd,906,-3.37,-2.2,-143.6
+"1-hour breakout, 4-hour trend",trail 3 ATR,gbpaud,874,-5.75,-2.89,-313.9
+"1-hour breakout, 4-hour trend",trail 3 ATR,gbpcad,871,-5.25,-2.76,-273.0
+"1-hour breakout, 4-hour trend",trail 3 ATR,gbpchf,886,-3.89,-2.0,-226.6
+"1-hour breakout, 4-hour trend",trail 3 ATR,gbpjpy,885,2.61,1.08,135.2
+"1-hour breakout, 4-hour trend",trail 3 ATR,gbpnzd,904,-10.74,-5.78,-516.7
+"1-hour breakout, 4-hour trend",trail 3 ATR,gbpusd,848,-2.61,-1.12,-98.7
+"1-hour breakout, 4-hour trend",trail 3 ATR,nzdcad,916,-11.24,-7.29,-627.0
+"1-hour breakout, 4-hour trend",trail 3 ATR,nzdchf,949,-18.29,-10.46,-938.6
+"1-hour breakout, 4-hour trend",trail 3 ATR,nzdjpy,905,-5.82,-2.46,-210.5
+"1-hour breakout, 4-hour trend",trail 3 ATR,nzdusd,921,-7.58,-3.6,-321.9
+"1-hour breakout, 4-hour trend",trail 3 ATR,usdcad,926,-5.73,-3.97,-411.8
+"1-hour breakout, 4-hour trend",trail 3 ATR,usdchf,889,-3.41,-2.01,-237.8
+"1-hour breakout, 4-hour trend",trail 3 ATR,usdjpy,901,1.3,0.63,36.2
+"1-hour breakout, 4-hour trend",trail 5 ATR,audcad,497,-13.13,-4.01,-345.9
+"1-hour breakout, 4-hour trend",trail 5 ATR,audchf,550,-18.18,-4.25,-423.4
+"1-hour breakout, 4-hour trend",trail 5 ATR,audjpy,531,-2.12,-0.38,73.6
+"1-hour breakout, 4-hour trend",trail 5 ATR,audnzd,470,-9.7,-3.59,-363.2
+"1-hour breakout, 4-hour trend",trail 5 ATR,audusd,541,-11.21,-2.37,-206.7
+"1-hour breakout, 4-hour trend",trail 5 ATR,cadchf,529,-13.49,-3.88,-448.2
+"1-hour breakout, 4-hour trend",trail 5 ATR,cadjpy,536,-1.04,-0.2,1.5
+"1-hour breakout, 4-hour trend",trail 5 ATR,chfjpy,499,-6.91,-1.89,-185.0
+"1-hour breakout, 4-hour trend",trail 5 ATR,euraud,546,-10.92,-2.5,-329.2
+"1-hour breakout, 4-hour trend",trail 5 ATR,eurcad,581,-10.53,-3.51,-442.7
+"1-hour breakout, 4-hour trend",trail 5 ATR,eurchf,488,-9.39,-3.84,-344.0
+"1-hour breakout, 4-hour trend",trail 5 ATR,eurgbp,525,-9.27,-2.82,-373.9
+"1-hour breakout, 4-hour trend",trail 5 ATR,eurjpy,538,-6.62,-1.67,-99.8
+"1-hour breakout, 4-hour trend",trail 5 ATR,eurnzd,524,-12.39,-3.16,-285.0
+"1-hour breakout, 4-hour trend",trail 5 ATR,eurusd,552,-6.37,-2.22,-156.6
+"1-hour breakout, 4-hour trend",trail 5 ATR,gbpaud,503,-7.68,-1.83,-202.5
+"1-hour breakout, 4-hour trend",trail 5 ATR,gbpcad,458,-2.88,-0.72,-76.8
+"1-hour breakout, 4-hour trend",trail 5 ATR,gbpchf,466,-1.97,-0.48,-49.4
+"1-hour breakout, 4-hour trend",trail 5 ATR,gbpjpy,532,3.77,0.72,90.0
+"1-hour breakout, 4-hour trend",trail 5 ATR,gbpnzd,523,-15.59,-4.02,-355.1
+"1-hour breakout, 4-hour trend",trail 5 ATR,gbpusd,499,-5.27,-1.27,-96.9
+"1-hour breakout, 4-hour trend",trail 5 ATR,nzdcad,509,-11.56,-3.1,-334.5
+"1-hour breakout, 4-hour trend",trail 5 ATR,nzdchf,547,-24.73,-6.49,-671.6
+"1-hour breakout, 4-hour trend",trail 5 ATR,nzdjpy,523,-6.23,-1.17,-52.3
+"1-hour breakout, 4-hour trend",trail 5 ATR,nzdusd,523,-7.73,-1.71,-113.7
+"1-hour breakout, 4-hour trend",trail 5 ATR,usdcad,555,-8.01,-2.73,-316.3
+"1-hour breakout, 4-hour trend",trail 5 ATR,usdchf,516,-4.5,-1.35,-152.4
+"1-hour breakout, 4-hour trend",trail 5 ATR,usdjpy,519,4.21,0.91,105.0
+"1-hour breakout, 4-hour trend",trail 8 ATR,audcad,238,-18.9,-2.56,-243.4
+"1-hour breakout, 4-hour trend",trail 8 ATR,audchf,255,-30.38,-3.25,-315.1
+"1-hour breakout, 4-hour trend",trail 8 ATR,audjpy,280,-9.29,-0.85,-11.9
+"1-hour breakout, 4-hour trend",trail 8 ATR,audnzd,234,-18.44,-2.84,-353.6
+"1-hour breakout, 4-hour trend",trail 8 ATR,audusd,260,-17.1,-1.61,-188.1
+"1-hour breakout, 4-hour trend",trail 8 ATR,cadchf,250,-18.38,-2.28,-237.4
+"1-hour breakout, 4-hour trend",trail 8 ATR,cadjpy,287,-11.67,-1.09,-119.5
+"1-hour breakout, 4-hour trend",trail 8 ATR,chfjpy,237,-11.56,-1.43,-146.0
+"1-hour breakout, 4-hour trend",trail 8 ATR,euraud,278,-19.68,-2.18,-267.1
+"1-hour breakout, 4-hour trend",trail 8 ATR,eurcad,282,-19.76,-3.04,-381.7
+"1-hour breakout, 4-hour trend",trail 8 ATR,eurchf,207,-17.82,-2.69,-187.2
+"1-hour breakout, 4-hour trend",trail 8 ATR,eurgbp,270,-19.9,-3.06,-467.0
+"1-hour breakout, 4-hour trend",trail 8 ATR,eurjpy,288,-24.13,-3.04,-287.8
+"1-hour breakout, 4-hour trend",trail 8 ATR,eurnzd,242,-12.64,-1.32,-74.5
+"1-hour breakout, 4-hour trend",trail 8 ATR,eurusd,253,-8.05,-1.16,-178.2
+"1-hour breakout, 4-hour trend",trail 8 ATR,gbpaud,212,-11.07,-1.17,-143.9
+"1-hour breakout, 4-hour trend",trail 8 ATR,gbpcad,215,-8.18,-0.87,-82.4
+"1-hour breakout, 4-hour trend",trail 8 ATR,gbpchf,205,-6.51,-0.6,-13.2
+"1-hour breakout, 4-hour trend",trail 8 ATR,gbpjpy,247,17.13,1.38,206.0
+"1-hour breakout, 4-hour trend",trail 8 ATR,gbpnzd,219,-24.82,-2.73,-234.6
+"1-hour breakout, 4-hour trend",trail 8 ATR,gbpusd,220,-5.59,-0.53,-10.3
+"1-hour breakout, 4-hour trend",trail 8 ATR,nzdcad,237,-11.47,-1.35,-151.2
+"1-hour breakout, 4-hour trend",trail 8 ATR,nzdchf,276,-40.62,-4.9,-530.3
+"1-hour breakout, 4-hour trend",trail 8 ATR,nzdjpy,240,-4.25,-0.33,64.9
+"1-hour breakout, 4-hour trend",trail 8 ATR,nzdusd,235,-4.57,-0.36,-30.7
+"1-hour breakout, 4-hour trend",trail 8 ATR,usdcad,295,-16.51,-2.63,-332.8
+"1-hour breakout, 4-hour trend",trail 8 ATR,usdchf,255,-3.87,-0.56,-83.6
+"1-hour breakout, 4-hour trend",trail 8 ATR,usdjpy,247,7.37,0.75,74.0
+"4-hour breakout, daily trend",trail 2 ATR,audcad,281,-15.84,-5.05,-153.7
+"4-hour breakout, daily trend",trail 2 ATR,audchf,292,-9.98,-2.17,-82.5
+"4-hour breakout, daily trend",trail 2 ATR,audjpy,294,-2.45,-0.38,40.5
+"4-hour breakout, daily trend",trail 2 ATR,audnzd,290,-12.45,-4.71,-155.7
+"4-hour breakout, daily trend",trail 2 ATR,audusd,309,-15.13,-3.53,-94.6
+"4-hour breakout, daily trend",trail 2 ATR,cadchf,277,-13.22,-3.58,-110.7
+"4-hour breakout, daily trend",trail 2 ATR,cadjpy,296,-2.55,-0.43,-14.0
+"4-hour breakout, daily trend",trail 2 ATR,chfjpy,282,-3.02,-0.78,-22.3
+"4-hour breakout, daily trend",trail 2 ATR,euraud,284,-2.94,-0.63,-33.9
+"4-hour breakout, daily trend",trail 2 ATR,eurcad,277,-7.99,-2.2,-82.9
+"4-hour breakout, daily trend",trail 2 ATR,eurchf,270,-8.53,-3.45,-90.5
+"4-hour breakout, daily trend",trail 2 ATR,eurgbp,278,-12.17,-3.86,-144.7
+"4-hour breakout, daily trend",trail 2 ATR,eurjpy,293,0.54,0.13,21.0
+"4-hour breakout, daily trend",trail 2 ATR,eurnzd,292,-4.51,-1.02,-49.8
+"4-hour breakout, daily trend",trail 2 ATR,eurusd,296,-4.36,-1.17,-37.0
+"4-hour breakout, daily trend",trail 2 ATR,gbpaud,302,-5.23,-0.89,-50.3
+"4-hour breakout, daily trend",trail 2 ATR,gbpcad,286,-8.51,-1.97,-69.6
+"4-hour breakout, daily trend",trail 2 ATR,gbpchf,275,-6.15,-1.21,-57.4
+"4-hour breakout, daily trend",trail 2 ATR,gbpjpy,290,-1.74,-0.31,14.0
+"4-hour breakout, daily trend",trail 2 ATR,gbpnzd,291,-12.7,-2.39,-110.8
+"4-hour breakout, daily trend",trail 2 ATR,gbpusd,278,0.37,0.07,21.8
+"4-hour breakout, daily trend",trail 2 ATR,nzdcad,293,-15.89,-4.57,-131.0
+"4-hour breakout, daily trend",trail 2 ATR,nzdchf,262,-9.27,-1.77,-53.0
+"4-hour breakout, daily trend",trail 2 ATR,nzdjpy,284,-6.99,-1.27,-22.8
+"4-hour breakout, daily trend",trail 2 ATR,nzdusd,298,-6.18,-1.24,-29.1
+"4-hour breakout, daily trend",trail 2 ATR,usdcad,283,-6.29,-1.9,-55.5
+"4-hour breakout, daily trend",trail 2 ATR,usdchf,276,-1.45,-0.38,-21.1
+"4-hour breakout, daily trend",trail 2 ATR,usdjpy,300,6.14,1.23,64.3
+"4-hour breakout, daily trend",trail 3 ATR,audcad,207,-20.45,-4.24,-148.6
+"4-hour breakout, daily trend",trail 3 ATR,audchf,215,-16.5,-2.32,-88.1
+"4-hour breakout, daily trend",trail 3 ATR,audjpy,214,-5.93,-0.57,33.0
+"4-hour breakout, daily trend",trail 3 ATR,audnzd,214,-16.81,-3.82,-149.5
+"4-hour breakout, daily trend",trail 3 ATR,audusd,225,-15.27,-2.08,-68.0
+"4-hour breakout, daily trend",trail 3 ATR,cadchf,206,-17.24,-2.79,-92.6
+"4-hour breakout, daily trend",trail 3 ATR,cadjpy,228,-8.42,-0.93,-31.8
+"4-hour breakout, daily trend",trail 3 ATR,chfjpy,207,-6.63,-1.03,-37.8
+"4-hour breakout, daily trend",trail 3 ATR,euraud,223,-7.25,-0.99,-71.1
+"4-hour breakout, daily trend",trail 3 ATR,eurcad,220,-16.38,-3.13,-129.6
+"4-hour breakout, daily trend",trail 3 ATR,eurchf,200,-11.17,-2.69,-96.3
+"4-hour breakout, daily trend",trail 3 ATR,eurgbp,218,-18.69,-3.06,-177.8
+"4-hour breakout, daily trend",trail 3 ATR,eurjpy,223,-8.15,-1.23,-40.0
+"4-hour breakout, daily trend",trail 3 ATR,eurnzd,220,-4.97,-0.71,-40.1
+"4-hour breakout, daily trend",trail 3 ATR,eurusd,232,-9.43,-1.7,-68.6
+"4-hour breakout, daily trend",trail 3 ATR,gbpaud,220,-5.48,-0.64,-34.9
+"4-hour breakout, daily trend",trail 3 ATR,gbpcad,217,-14.56,-2.17,-83.2
+"4-hour breakout, daily trend",trail 3 ATR,gbpchf,203,-5.87,-0.64,-15.2
+"4-hour breakout, daily trend",trail 3 ATR,gbpjpy,207,-1.29,-0.15,21.6
+"4-hour breakout, daily trend",trail 3 ATR,gbpnzd,218,-18.62,-2.28,-118.1
+"4-hour breakout, daily trend",trail 3 ATR,gbpusd,208,-6.05,-0.8,-27.7
+"4-hour breakout, daily trend",trail 3 ATR,nzdcad,211,-19.0,-2.64,-109.1
+"4-hour breakout, daily trend",trail 3 ATR,nzdchf,199,-16.24,-1.96,-62.4
+"4-hour breakout, daily trend",trail 3 ATR,nzdjpy,214,-12.31,-1.3,-40.6
+"4-hour breakout, daily trend",trail 3 ATR,nzdusd,212,-2.63,-0.3,5.7
+"4-hour breakout, daily trend",trail 3 ATR,usdcad,226,-14.95,-2.98,-103.9
+"4-hour breakout, daily trend",trail 3 ATR,usdchf,211,-5.32,-0.89,-45.3
+"4-hour breakout, daily trend",trail 3 ATR,usdjpy,219,4.39,0.57,45.0
+"4-hour breakout, daily trend",trail 5 ATR,audcad,120,-24.93,-2.25,-115.7
+"4-hour breakout, daily trend",trail 5 ATR,audchf,126,-21.86,-1.46,-74.0
+"4-hour breakout, daily trend",trail 5 ATR,audjpy,125,-9.19,-0.41,17.0
+"4-hour breakout, daily trend",trail 5 ATR,audnzd,121,-17.74,-2.02,-86.2
+"4-hour breakout, daily trend",trail 5 ATR,audusd,134,-16.67,-1.09,-56.0
+"4-hour breakout, daily trend",trail 5 ATR,cadchf,136,-39.73,-3.18,-147.2
+"4-hour breakout, daily trend",trail 5 ATR,cadjpy,132,-20.12,-1.04,-43.6
+"4-hour breakout, daily trend",trail 5 ATR,chfjpy,122,-19.11,-1.38,-62.2
+"4-hour breakout, daily trend",trail 5 ATR,euraud,145,-18.55,-1.58,-113.6
+"4-hour breakout, daily trend",trail 5 ATR,eurcad,141,-29.38,-2.86,-170.5
+"4-hour breakout, daily trend",trail 5 ATR,eurchf,121,-21.1,-2.45,-102.3
+"4-hour breakout, daily trend",trail 5 ATR,eurgbp,130,-29.23,-2.55,-175.4
+"4-hour breakout, daily trend",trail 5 ATR,eurjpy,131,-18.14,-1.31,-37.3
+"4-hour breakout, daily trend",trail 5 ATR,eurnzd,134,-16.36,-1.23,-59.3
+"4-hour breakout, daily trend",trail 5 ATR,eurusd,148,-25.25,-2.39,-138.4
+"4-hour breakout, daily trend",trail 5 ATR,gbpaud,132,-12.58,-0.83,-47.7
+"4-hour breakout, daily trend",trail 5 ATR,gbpcad,122,-23.31,-1.8,-72.9
+"4-hour breakout, daily trend",trail 5 ATR,gbpchf,132,-21.55,-1.29,-89.0
+"4-hour breakout, daily trend",trail 5 ATR,gbpjpy,131,-23.39,-1.4,-32.6
+"4-hour breakout, daily trend",trail 5 ATR,gbpnzd,122,-22.09,-1.32,-76.8
+"4-hour breakout, daily trend",trail 5 ATR,gbpusd,113,2.91,0.17,19.2
+"4-hour breakout, daily trend",trail 5 ATR,nzdcad,127,-26.35,-1.97,-85.4
+"4-hour breakout, daily trend",trail 5 ATR,nzdchf,120,-26.52,-1.81,-68.5
+"4-hour breakout, daily trend",trail 5 ATR,nzdjpy,132,-30.87,-1.65,-47.8
+"4-hour breakout, daily trend",trail 5 ATR,nzdusd,144,-21.69,-1.49,-54.3
+"4-hour breakout, daily trend",trail 5 ATR,usdcad,155,-28.09,-3.04,-158.0
+"4-hour breakout, daily trend",trail 5 ATR,usdchf,137,-14.93,-1.36,-78.8
+"4-hour breakout, daily trend",trail 5 ATR,usdjpy,126,5.74,0.34,34.1
+"4-hour breakout, daily trend",trail 8 ATR,audcad,64,-46.98,-2.64,-117.6
+"4-hour breakout, daily trend",trail 8 ATR,audchf,62,-56.93,-1.66,-92.6
+"4-hour breakout, daily trend",trail 8 ATR,audjpy,71,-52.8,-1.24,-36.4
+"4-hour breakout, daily trend",trail 8 ATR,audnzd,60,-25.87,-1.73,-80.2
+"4-hour breakout, daily trend",trail 8 ATR,audusd,74,-60.12,-2.09,-95.2
+"4-hour breakout, daily trend",trail 8 ATR,cadchf,66,-70.38,-2.66,-133.3
+"4-hour breakout, daily trend",trail 8 ATR,cadjpy,84,-95.44,-3.05,-169.4
+"4-hour breakout, daily trend",trail 8 ATR,chfjpy,65,-71.23,-2.42,-106.1
+"4-hour breakout, daily trend",trail 8 ATR,euraud,78,-38.11,-1.72,-113.7
+"4-hour breakout, daily trend",trail 8 ATR,eurcad,74,-65.49,-3.23,-195.1
+"4-hour breakout, daily trend",trail 8 ATR,eurchf,55,-55.17,-2.88,-111.8
+"4-hour breakout, daily trend",trail 8 ATR,eurgbp,72,-72.64,-3.6,-213.1
+"4-hour breakout, daily trend",trail 8 ATR,eurjpy,68,-65.23,-2.08,-87.7
+"4-hour breakout, daily trend",trail 8 ATR,eurnzd,74,-43.54,-1.73,-91.4
+"4-hour breakout, daily trend",trail 8 ATR,eurusd,76,-47.16,-2.15,-145.7
+"4-hour breakout, daily trend",trail 8 ATR,gbpaud,71,-25.05,-0.84,-38.5
+"4-hour breakout, daily trend",trail 8 ATR,gbpcad,64,-56.82,-2.12,-91.1
+"4-hour breakout, daily trend",trail 8 ATR,gbpchf,65,-29.92,-0.84,-58.3
+"4-hour breakout, daily trend",trail 8 ATR,gbpjpy,68,-87.3,-2.13,-92.9
+"4-hour breakout, daily trend",trail 8 ATR,gbpnzd,50,5.79,0.13,35.3
+"4-hour breakout, daily trend",trail 8 ATR,gbpusd,63,-30.08,-0.84,-32.0
+"4-hour breakout, daily trend",trail 8 ATR,nzdcad,70,-60.1,-2.48,-117.5
+"4-hour breakout, daily trend",trail 8 ATR,nzdchf,65,-73.77,-2.44,-116.0
+"4-hour breakout, daily trend",trail 8 ATR,nzdjpy,66,-89.15,-2.45,-83.7
+"4-hour breakout, daily trend",trail 8 ATR,nzdusd,76,-69.65,-2.34,-112.2
+"4-hour breakout, daily trend",trail 8 ATR,usdcad,81,-38.19,-2.0,-110.5
+"4-hour breakout, daily trend",trail 8 ATR,usdchf,80,-36.14,-1.76,-100.3
+"4-hour breakout, daily trend",trail 8 ATR,usdjpy,62,32.97,1.02,94.4
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,audcad,207,-21.63,-7.06,-145.4
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,audchf,186,-5.36,-0.92,-24.7
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,audjpy,207,-4.25,-0.57,18.8
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,audnzd,215,-14.71,-5.01,-139.0
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,audusd,217,-14.75,-2.98,-63.9
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,cadchf,188,-12.99,-2.89,-72.8
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,cadjpy,221,-5.1,-0.74,-25.4
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,chfjpy,204,-6.04,-1.31,-31.9
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,euraud,206,-5.68,-1.01,-35.8
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,eurcad,197,-9.42,-2.17,-64.8
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,eurchf,200,-12.12,-4.21,-105.8
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,eurgbp,197,-13.5,-3.61,-119.9
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,eurjpy,202,0.5,0.09,3.6
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,eurnzd,202,-8.76,-1.69,-54.2
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,eurusd,206,-1.8,-0.4,-21.3
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,gbpaud,200,-2.66,-0.43,-1.5
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,gbpcad,195,-2.21,-0.39,-8.6
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,gbpchf,199,-5.33,-0.89,-21.2
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,gbpjpy,205,0.77,0.12,17.5
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,gbpnzd,197,-13.29,-2.49,-65.4
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,gbpusd,212,-1.76,-0.29,-8.1
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,nzdcad,215,-18.76,-4.77,-117.9
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,nzdchf,187,-13.6,-2.19,-57.5
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,nzdjpy,204,-6.05,-0.91,-15.1
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,nzdusd,216,-7.66,-1.34,-31.7
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,usdcad,197,-4.42,-1.06,-22.8
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,usdchf,200,-3.82,-0.82,-35.7
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,usdjpy,213,8.11,1.34,52.1
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,audcad,158,-30.41,-6.37,-158.7
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,audchf,143,-13.67,-1.62,-39.1
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,audjpy,151,2.8,0.21,38.0
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,audnzd,155,-18.19,-3.56,-115.7
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,audusd,163,-15.63,-1.86,-59.8
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,cadchf,139,-16.04,-2.05,-52.1
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,cadjpy,167,-7.39,-0.67,-21.0
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,chfjpy,149,-8.71,-1.08,-28.9
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,euraud,153,-8.84,-1.13,-36.6
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,eurcad,161,-19.77,-3.11,-106.9
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,eurchf,146,-12.94,-2.47,-78.2
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,eurgbp,153,-16.46,-2.15,-136.9
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,eurjpy,157,-7.63,-0.93,-30.9
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,eurnzd,152,-8.62,-1.1,-36.3
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,eurusd,162,-5.6,-0.84,-38.1
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,gbpaud,147,-1.23,-0.13,1.0
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,gbpcad,154,-10.19,-1.32,-35.6
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,gbpchf,145,-3.69,-0.35,-1.4
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,gbpjpy,147,2.67,0.29,32.5
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,gbpnzd,159,-24.1,-3.24,-101.8
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,gbpusd,157,-5.97,-0.7,-39.4
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,nzdcad,149,-16.71,-1.81,-71.8
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,nzdchf,144,-23.22,-2.34,-68.6
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,nzdjpy,155,-13.01,-1.11,-28.0
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,nzdusd,153,-3.17,-0.31,-5.4
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,usdcad,158,-12.75,-2.0,-52.8
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,usdchf,151,-6.07,-0.84,-39.9
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,usdjpy,162,3.99,0.47,24.9
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,audcad,96,-28.88,-2.58,-100.0
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,audchf,97,-25.61,-1.53,-50.0
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,audjpy,98,7.63,0.29,59.0
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,audnzd,96,-16.62,-1.68,-63.8
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,audusd,112,-27.92,-1.97,-94.6
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,cadchf,102,-36.04,-2.6,-95.3
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,cadjpy,105,-17.33,-0.76,-13.6
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,chfjpy,103,-25.02,-1.74,-73.9
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,euraud,106,-22.45,-1.8,-73.1
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,eurcad,112,-32.49,-2.59,-127.3
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,eurchf,96,-21.98,-2.16,-86.7
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,eurgbp,107,-33.91,-2.77,-195.0
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,eurjpy,105,-15.95,-1.06,-28.0
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,eurnzd,112,-31.37,-2.38,-104.8
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,eurusd,107,-10.97,-0.81,-63.5
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,gbpaud,97,-6.3,-0.44,-24.7
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,gbpcad,95,-17.98,-1.25,-37.3
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,gbpchf,95,-14.9,-0.71,-41.0
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,gbpjpy,96,-3.36,-0.17,24.2
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,gbpnzd,95,-17.94,-1.09,-37.3
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,gbpusd,91,0.87,0.06,18.1
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,nzdcad,101,-29.15,-1.78,-61.1
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,nzdchf,97,-37.51,-2.14,-77.1
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,nzdjpy,109,-36.45,-1.64,-49.9
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,nzdusd,111,-20.98,-1.35,-44.0
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,usdcad,117,-26.43,-2.46,-119.7
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,usdchf,105,-9.4,-0.79,-40.5
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,usdjpy,100,13.19,0.7,55.9
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,audcad,57,-56.38,-2.72,-111.9
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,audchf,64,-62.15,-1.98,-106.2
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,audjpy,68,-49.31,-1.14,-24.0
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,audnzd,60,-40.61,-2.56,-99.2
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,audusd,67,-43.31,-1.57,-73.7
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,cadchf,59,-67.97,-2.68,-123.9
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,cadjpy,74,-61.81,-1.88,-97.4
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,chfjpy,58,-57.77,-1.86,-76.8
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,euraud,70,-56.22,-2.62,-124.9
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,eurcad,63,-61.11,-2.45,-152.1
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,eurchf,59,-59.19,-3.4,-142.1
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,eurgbp,68,-77.11,-3.82,-225.1
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,eurjpy,71,-71.99,-2.63,-106.3
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,eurnzd,65,-47.11,-1.75,-77.5
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,eurusd,67,-31.86,-1.34,-102.6
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,gbpaud,56,-28.1,-1.17,-46.1
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,gbpcad,60,-65.01,-2.5,-111.2
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,gbpchf,49,-32.99,-0.76,-21.6
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,gbpjpy,59,-78.25,-1.73,-66.9
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,gbpnzd,55,-15.69,-0.43,-11.9
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,gbpusd,56,-33.84,-0.97,-37.6
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,nzdcad,61,-58.82,-1.94,-72.7
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,nzdchf,62,-88.05,-2.46,-125.7
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,nzdjpy,66,-88.63,-2.27,-91.7
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,nzdusd,66,-40.49,-1.33,-52.7
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,usdcad,70,-39.7,-1.88,-101.4
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,usdchf,71,-38.09,-1.78,-100.3
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,usdjpy,63,24.36,0.9,44.5
+"4-hour breakout, no trend filter",trail 2 ATR,audcad,508,-13.01,-5.21,-205.4
+"4-hour breakout, no trend filter",trail 2 ATR,audchf,542,-15.72,-4.9,-213.0
+"4-hour breakout, no trend filter",trail 2 ATR,audjpy,535,-2.47,-0.52,47.4
+"4-hour breakout, no trend filter",trail 2 ATR,audnzd,508,-8.67,-3.98,-195.2
+"4-hour breakout, no trend filter",trail 2 ATR,audusd,567,-14.73,-4.43,-164.4
+"4-hour breakout, no trend filter",trail 2 ATR,cadchf,535,-15.09,-5.46,-259.3
+"4-hour breakout, no trend filter",trail 2 ATR,cadjpy,516,2.18,0.52,57.5
+"4-hour breakout, no trend filter",trail 2 ATR,chfjpy,519,-6.15,-2.02,-94.2
+"4-hour breakout, no trend filter",trail 2 ATR,euraud,527,-4.02,-1.16,-56.5
+"4-hour breakout, no trend filter",trail 2 ATR,eurcad,540,-8.1,-3.06,-144.5
+"4-hour breakout, no trend filter",trail 2 ATR,eurchf,484,-6.54,-3.23,-128.0
+"4-hour breakout, no trend filter",trail 2 ATR,eurgbp,514,-6.41,-2.38,-144.7
+"4-hour breakout, no trend filter",trail 2 ATR,eurjpy,543,-1.72,-0.55,-1.5
+"4-hour breakout, no trend filter",trail 2 ATR,eurnzd,530,-7.68,-2.35,-108.0
+"4-hour breakout, no trend filter",trail 2 ATR,eurusd,544,-6.56,-2.59,-111.3
+"4-hour breakout, no trend filter",trail 2 ATR,gbpaud,547,-8.4,-2.12,-137.0
+"4-hour breakout, no trend filter",trail 2 ATR,gbpcad,518,-5.23,-1.43,-116.3
+"4-hour breakout, no trend filter",trail 2 ATR,gbpchf,504,-2.27,-0.63,-49.9
+"4-hour breakout, no trend filter",trail 2 ATR,gbpjpy,533,1.42,0.34,20.2
+"4-hour breakout, no trend filter",trail 2 ATR,gbpnzd,532,-13.76,-3.68,-191.1
+"4-hour breakout, no trend filter",trail 2 ATR,gbpusd,547,-5.0,-1.37,-90.5
+"4-hour breakout, no trend filter",trail 2 ATR,nzdcad,539,-15.66,-5.82,-235.0
+"4-hour breakout, no trend filter",trail 2 ATR,nzdchf,521,-16.7,-4.82,-203.1
+"4-hour breakout, no trend filter",trail 2 ATR,nzdjpy,520,-5.37,-1.25,-22.8
+"4-hour breakout, no trend filter",trail 2 ATR,nzdusd,554,-11.47,-3.24,-110.5
+"4-hour breakout, no trend filter",trail 2 ATR,usdcad,519,-2.87,-1.11,-39.6
+"4-hour breakout, no trend filter",trail 2 ATR,usdchf,507,-2.25,-0.72,-28.7
+"4-hour breakout, no trend filter",trail 2 ATR,usdjpy,548,0.85,0.25,39.0
+"4-hour breakout, no trend filter",trail 3 ATR,audcad,349,-15.88,-3.5,-172.0
+"4-hour breakout, no trend filter",trail 3 ATR,audchf,354,-19.14,-3.4,-165.8
+"4-hour breakout, no trend filter",trail 3 ATR,audjpy,379,-10.03,-1.33,-24.1
+"4-hour breakout, no trend filter",trail 3 ATR,audnzd,344,-12.69,-3.23,-194.1
+"4-hour breakout, no trend filter",trail 3 ATR,audusd,371,-11.67,-1.71,-106.1
+"4-hour breakout, no trend filter",trail 3 ATR,cadchf,365,-18.02,-3.62,-188.4
+"4-hour breakout, no trend filter",trail 3 ATR,cadjpy,375,-0.36,-0.05,30.3
+"4-hour breakout, no trend filter",trail 3 ATR,chfjpy,366,-12.59,-2.53,-138.1
+"4-hour breakout, no trend filter",trail 3 ATR,euraud,327,-6.09,-0.91,-82.8
+"4-hour breakout, no trend filter",trail 3 ATR,eurcad,372,-11.39,-2.59,-135.3
+"4-hour breakout, no trend filter",trail 3 ATR,eurchf,323,-9.61,-2.64,-115.0
+"4-hour breakout, no trend filter",trail 3 ATR,eurgbp,372,-10.69,-2.28,-174.3
+"4-hour breakout, no trend filter",trail 3 ATR,eurjpy,384,-6.62,-1.21,-50.6
+"4-hour breakout, no trend filter",trail 3 ATR,eurnzd,377,-11.04,-2.02,-107.8
+"4-hour breakout, no trend filter",trail 3 ATR,eurusd,395,-11.72,-2.91,-145.9
+"4-hour breakout, no trend filter",trail 3 ATR,gbpaud,363,-9.19,-1.36,-106.4
+"4-hour breakout, no trend filter",trail 3 ATR,gbpcad,366,-9.51,-1.72,-111.6
+"4-hour breakout, no trend filter",trail 3 ATR,gbpchf,341,1.92,0.3,16.2
+"4-hour breakout, no trend filter",trail 3 ATR,gbpjpy,361,4.78,0.65,48.3
+"4-hour breakout, no trend filter",trail 3 ATR,gbpnzd,370,-21.05,-3.56,-209.0
+"4-hour breakout, no trend filter",trail 3 ATR,gbpusd,401,-10.22,-1.8,-112.2
+"4-hour breakout, no trend filter",trail 3 ATR,nzdcad,350,-15.51,-2.83,-145.8
+"4-hour breakout, no trend filter",trail 3 ATR,nzdchf,349,-21.14,-3.61,-180.9
+"4-hour breakout, no trend filter",trail 3 ATR,nzdjpy,358,-5.73,-0.73,1.0
+"4-hour breakout, no trend filter",trail 3 ATR,nzdusd,371,-12.31,-1.79,-70.5
+"4-hour breakout, no trend filter",trail 3 ATR,usdcad,385,-9.19,-2.28,-112.9
+"4-hour breakout, no trend filter",trail 3 ATR,usdchf,356,-4.18,-0.87,-48.6
+"4-hour breakout, no trend filter",trail 3 ATR,usdjpy,377,-1.01,-0.17,-1.2
+"4-hour breakout, no trend filter",trail 5 ATR,audcad,149,-26.27,-2.45,-141.7
+"4-hour breakout, no trend filter",trail 5 ATR,audchf,146,-31.25,-1.96,-104.1
+"4-hour breakout, no trend filter",trail 5 ATR,audjpy,166,-17.23,-0.88,-8.7
+"4-hour breakout, no trend filter",trail 5 ATR,audnzd,145,-17.53,-1.73,-88.9
+"4-hour breakout, no trend filter",trail 5 ATR,audusd,170,-17.28,-0.91,-104.1
+"4-hour breakout, no trend filter",trail 5 ATR,cadchf,151,-23.52,-1.81,-64.5
+"4-hour breakout, no trend filter",trail 5 ATR,cadjpy,142,0.62,0.03,10.0
+"4-hour breakout, no trend filter",trail 5 ATR,chfjpy,153,-16.49,-1.24,-41.7
+"4-hour breakout, no trend filter",trail 5 ATR,euraud,126,-6.09,-0.37,-41.9
+"4-hour breakout, no trend filter",trail 5 ATR,eurcad,177,-22.08,-2.17,-138.2
+"4-hour breakout, no trend filter",trail 5 ATR,eurchf,145,-19.16,-2.19,-75.9
+"4-hour breakout, no trend filter",trail 5 ATR,eurgbp,162,-17.01,-1.54,-145.8
+"4-hour breakout, no trend filter",trail 5 ATR,eurjpy,179,-17.58,-1.36,-68.5
+"4-hour breakout, no trend filter",trail 5 ATR,eurnzd,165,-11.09,-0.85,-37.4
+"4-hour breakout, no trend filter",trail 5 ATR,eurusd,186,-24.86,-2.65,-140.2
+"4-hour breakout, no trend filter",trail 5 ATR,gbpaud,143,-7.24,-0.46,-30.3
+"4-hour breakout, no trend filter",trail 5 ATR,gbpcad,161,-0.17,-0.01,-39.9
+"4-hour breakout, no trend filter",trail 5 ATR,gbpchf,140,20.51,1.16,82.1
+"4-hour breakout, no trend filter",trail 5 ATR,gbpjpy,163,4.9,0.27,47.5
+"4-hour breakout, no trend filter",trail 5 ATR,gbpnzd,163,-34.35,-2.38,-149.0
+"4-hour breakout, no trend filter",trail 5 ATR,gbpusd,154,5.72,0.36,-7.5
+"4-hour breakout, no trend filter",trail 5 ATR,nzdcad,161,-22.93,-1.75,-98.5
+"4-hour breakout, no trend filter",trail 5 ATR,nzdchf,154,-38.15,-2.75,-120.4
+"4-hour breakout, no trend filter",trail 5 ATR,nzdjpy,168,-18.49,-1.02,1.7
+"4-hour breakout, no trend filter",trail 5 ATR,nzdusd,167,-11.06,-0.59,-64.2
+"4-hour breakout, no trend filter",trail 5 ATR,usdcad,162,-6.86,-0.54,-96.8
+"4-hour breakout, no trend filter",trail 5 ATR,usdchf,158,4.14,0.36,18.8
+"4-hour breakout, no trend filter",trail 5 ATR,usdjpy,173,0.79,0.05,-3.3
+"4-hour breakout, no trend filter",trail 8 ATR,audcad,57,-46.78,-1.63,-63.9
+"4-hour breakout, no trend filter",trail 8 ATR,audchf,64,-69.71,-2.18,-115.9
+"4-hour breakout, no trend filter",trail 8 ATR,audjpy,63,-69.63,-1.08,-92.1
+"4-hour breakout, no trend filter",trail 8 ATR,audnzd,70,-44.81,-2.76,-118.5
+"4-hour breakout, no trend filter",trail 8 ATR,audusd,68,-28.46,-0.74,-71.0
+"4-hour breakout, no trend filter",trail 8 ATR,cadchf,51,-39.96,-1.23,-34.2
+"4-hour breakout, no trend filter",trail 8 ATR,cadjpy,56,-23.03,-0.39,-48.9
+"4-hour breakout, no trend filter",trail 8 ATR,chfjpy,69,-65.71,-2.37,-120.6
+"4-hour breakout, no trend filter",trail 8 ATR,euraud,59,-49.76,-1.81,-98.2
+"4-hour breakout, no trend filter",trail 8 ATR,eurcad,51,-30.16,-1.17,-76.2
+"4-hour breakout, no trend filter",trail 8 ATR,eurchf,59,-40.67,-2.0,-74.1
+"4-hour breakout, no trend filter",trail 8 ATR,eurgbp,37,-49.77,-1.14,-49.7
+"4-hour breakout, no trend filter",trail 8 ATR,eurjpy,69,-78.19,-2.46,-109.9
+"4-hour breakout, no trend filter",trail 8 ATR,eurnzd,84,-55.75,-2.32,-103.2
+"4-hour breakout, no trend filter",trail 8 ATR,eurusd,79,-31.7,-1.57,-116.8
+"4-hour breakout, no trend filter",trail 8 ATR,gbpaud,67,-19.47,-0.51,-39.8
+"4-hour breakout, no trend filter",trail 8 ATR,gbpcad,46,-24.34,-0.46,-49.9
+"4-hour breakout, no trend filter",trail 8 ATR,gbpchf,41,-8.12,-0.17,1.6
+"4-hour breakout, no trend filter",trail 8 ATR,gbpjpy,51,-35.74,-0.54,-12.8
+"4-hour breakout, no trend filter",trail 8 ATR,gbpnzd,48,6.9,0.14,24.4
+"4-hour breakout, no trend filter",trail 8 ATR,gbpusd,50,-27.38,-0.63,-63.1
+"4-hour breakout, no trend filter",trail 8 ATR,nzdcad,72,-62.97,-2.07,-103.8
+"4-hour breakout, no trend filter",trail 8 ATR,nzdchf,73,-106.62,-3.68,-174.8
+"4-hour breakout, no trend filter",trail 8 ATR,nzdjpy,88,-95.04,-3.24,-164.1
+"4-hour breakout, no trend filter",trail 8 ATR,nzdusd,64,-3.47,-0.1,-17.9
+"4-hour breakout, no trend filter",trail 8 ATR,usdcad,72,-14.39,-0.62,-59.9
+"4-hour breakout, no trend filter",trail 8 ATR,usdchf,70,-29.52,-1.25,-70.7
+"4-hour breakout, no trend filter",trail 8 ATR,usdjpy,82,-18.55,-0.64,-57.6

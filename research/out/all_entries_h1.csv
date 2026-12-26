@@ -1,0 +1,1149 @@
+pair,session,entry,variant,exit,trades,win_%,avg_pips,t_stat,profit_factor,long_avg,short_avg,years_positive,avg_abs_move,total_pips
+eurusd,overlap,1 Go with the flow,raw,2 bars,4655,44.6,-1.52,-5.2,0.8,-0.98,-1.98,0/9,13.4,-7054.0
+eurusd,overlap,1 Go with the flow,raw,session end,2336,46.2,-1.81,-2.7,0.86,-1.39,-2.14,2/9,23.2,-4225.0
+eurusd,overlap,1 Go with the flow,raw,"session end, 3 ATR stop",2710,44.6,-1.94,-3.4,0.84,-1.55,-2.28,0/9,21.9,-5268.0
+eurusd,all day,1 Go with the flow,raw,4 bars,11208,44.4,-1.56,-7.7,0.8,-1.56,-1.55,0/9,14.2,-17431.0
+eurusd,all day,1 Go with the flow,raw,12 bars,4315,48.1,-1.61,-2.9,0.88,-1.71,-1.49,0/9,26.0,-6931.0
+eurusd,all day,1 Go with the flow,raw,24 bars,2245,48.0,-2.88,-2.7,0.86,-3.05,-2.72,1/9,37.9,-6470.0
+eurusd,all day,1 Go with the flow,raw,"24 bars, 3 ATR stop",2693,45.2,-1.36,-1.5,0.93,-1.42,-1.31,4/9,36.5,-3669.0
+eurusd,overlap,1 Go with the flow,with H4 trend,2 bars,2869,45.1,-1.89,-4.6,0.78,-1.33,-2.39,1/9,15.3,-5415.0
+eurusd,overlap,1 Go with the flow,with H4 trend,session end,2213,46.3,-2.46,-4.0,0.79,-2.07,-2.83,1/9,20.5,-5448.0
+eurusd,overlap,1 Go with the flow,with H4 trend,"session end, 3 ATR stop",2313,45.7,-2.3,-4.0,0.79,-1.54,-3.01,0/9,19.9,-5309.0
+eurusd,all day,1 Go with the flow,with H4 trend,4 bars,9388,44.7,-1.71,-7.8,0.79,-1.49,-1.91,0/9,14.2,-16024.0
+eurusd,all day,1 Go with the flow,with H4 trend,12 bars,4008,46.9,-2.04,-3.6,0.85,-2.68,-1.42,0/9,26.0,-8182.0
+eurusd,all day,1 Go with the flow,with H4 trend,24 bars,2153,46.8,-2.71,-2.5,0.87,-3.21,-2.23,0/9,38.2,-5828.0
+eurusd,all day,1 Go with the flow,with H4 trend,"24 bars, 3 ATR stop",2563,43.2,-2.03,-2.3,0.89,-1.58,-2.48,2/9,36.1,-5215.0
+eurusd,overlap,2 Everyone loves Friday,raw,2 bars,397,44.1,-2.74,-2.5,0.7,-3.24,-2.29,0/9,15.3,-1086.0
+eurusd,overlap,2 Everyone loves Friday,raw,session end,341,46.3,-0.89,-0.6,0.92,-1.23,-0.58,5/9,20.1,-305.0
+eurusd,overlap,2 Everyone loves Friday,raw,"session end, 3 ATR stop",361,45.2,-1.36,-1.0,0.87,-1.19,-1.51,4/9,19.5,-490.0
+eurusd,all day,2 Everyone loves Friday,raw,4 bars,788,47.1,-1.71,-1.8,0.83,-2.3,-1.16,2/9,18.6,-1344.0
+eurusd,all day,2 Everyone loves Friday,raw,12 bars,484,45.2,-4.2,-2.1,0.77,-3.79,-4.59,1/9,31.5,-2033.0
+eurusd,all day,2 Everyone loves Friday,raw,24 bars,440,47.3,-3.21,-1.3,0.85,-2.47,-3.9,4/9,39.2,-1413.0
+eurusd,all day,2 Everyone loves Friday,raw,"24 bars, 3 ATR stop",549,42.8,-4.06,-2.0,0.81,-2.16,-5.81,2/9,37.5,-2229.0
+eurusd,overlap,2 Everyone loves Friday,with H4 trend,2 bars,211,43.6,-4.22,-2.9,0.57,-6.57,-2.4,1/9,15.3,-890.0
+eurusd,overlap,2 Everyone loves Friday,with H4 trend,session end,181,43.1,-3.4,-1.8,0.71,-4.08,-2.85,2/9,19.6,-616.0
+eurusd,overlap,2 Everyone loves Friday,with H4 trend,"session end, 3 ATR stop",182,42.3,-3.36,-1.9,0.7,-3.9,-2.94,2/9,19.1,-612.0
+eurusd,all day,2 Everyone loves Friday,with H4 trend,4 bars,458,46.1,-2.74,-2.1,0.74,-3.64,-2.0,3/9,18.6,-1255.0
+eurusd,all day,2 Everyone loves Friday,with H4 trend,12 bars,318,40.3,-8.01,-3.2,0.61,-8.62,-7.46,1/9,32.8,-2547.0
+eurusd,all day,2 Everyone loves Friday,with H4 trend,24 bars,305,45.9,-6.64,-2.1,0.72,-7.43,-5.95,2/9,41.5,-2025.0
+eurusd,all day,2 Everyone loves Friday,with H4 trend,"24 bars, 3 ATR stop",321,41.4,-5.86,-2.2,0.74,-4.24,-7.24,1/9,38.5,-1880.0
+eurusd,overlap,3 Books can be great,raw,2 bars,791,47.7,-0.77,-1.0,0.91,-1.04,-0.44,2/9,15.5,-607.0
+eurusd,overlap,3 Books can be great,raw,session end,777,48.3,0.05,0.1,1.01,-0.01,0.11,5/9,17.8,35.0
+eurusd,overlap,3 Books can be great,raw,"session end, 3 ATR stop",778,48.1,-0.12,-0.1,0.99,0.01,-0.29,4/9,17.7,-97.0
+eurusd,all day,3 Books can be great,raw,4 bars,4335,46.8,-1.05,-3.2,0.87,-1.44,-0.68,2/9,14.6,-4560.0
+eurusd,all day,3 Books can be great,raw,12 bars,2679,48.0,-0.14,-0.2,0.99,-1.1,0.84,4/9,26.5,-371.0
+eurusd,all day,3 Books can be great,raw,24 bars,1686,48.6,-0.53,-0.4,0.97,-0.72,-0.32,4/9,38.2,-888.0
+eurusd,all day,3 Books can be great,raw,"24 bars, 3 ATR stop",1948,44.1,-1.38,-1.3,0.93,-1.48,-1.28,2/9,36.6,-2689.0
+eurusd,overlap,3 Books can be great,with H4 trend,2 bars,424,48.6,-0.47,-0.4,0.94,-0.23,-0.74,2/9,15.8,-198.0
+eurusd,overlap,3 Books can be great,with H4 trend,session end,423,47.8,-0.22,-0.2,0.98,0.08,-0.56,3/9,17.9,-92.0
+eurusd,overlap,3 Books can be great,with H4 trend,"session end, 3 ATR stop",423,47.8,-0.0,-0.0,1.0,0.47,-0.55,4/9,17.7,-1.0
+eurusd,all day,3 Books can be great,with H4 trend,4 bars,2597,47.0,-0.98,-2.2,0.87,-1.81,-0.19,3/9,14.6,-2552.0
+eurusd,all day,3 Books can be great,with H4 trend,12 bars,2107,47.7,-0.97,-1.2,0.93,-1.8,-0.18,3/9,26.7,-2049.0
+eurusd,all day,3 Books can be great,with H4 trend,24 bars,1440,47.6,0.04,0.0,1.0,-0.25,0.31,5/9,38.2,50.0
+eurusd,all day,3 Books can be great,with H4 trend,"24 bars, 3 ATR stop",1606,43.5,-1.39,-1.2,0.93,-1.56,-1.21,3/9,36.3,-2225.0
+eurusd,overlap,4 Breakout with a twist,raw,2 bars,905,49.5,0.33,0.5,1.04,0.38,0.27,5/9,15.3,297.0
+eurusd,overlap,4 Breakout with a twist,raw,session end,799,51.3,1.03,1.0,1.1,0.92,1.14,7/9,20.8,821.0
+eurusd,overlap,4 Breakout with a twist,raw,"session end, 3 ATR stop",848,49.4,0.28,0.3,1.03,0.16,0.41,3/9,20.3,242.0
+eurusd,all day,4 Breakout with a twist,raw,4 bars,2682,45.1,-0.98,-2.2,0.88,-1.08,-0.86,3/9,15.9,-2630.0
+eurusd,all day,4 Breakout with a twist,raw,12 bars,1490,49.1,-1.4,-1.4,0.91,-1.67,-1.1,0/9,28.8,-2093.0
+eurusd,all day,4 Breakout with a twist,raw,24 bars,1068,48.2,-1.22,-0.8,0.94,-1.35,-1.06,4/9,37.9,-1298.0
+eurusd,all day,4 Breakout with a twist,raw,"24 bars, 3 ATR stop",1350,43.5,-0.18,-0.2,0.99,-0.34,-0.01,5/9,35.0,-247.0
+eurusd,overlap,4 Breakout with a twist,with H4 trend,2 bars,513,47.8,-0.97,-1.0,0.88,-0.5,-1.44,3/9,15.9,-499.0
+eurusd,overlap,4 Breakout with a twist,with H4 trend,session end,472,50.2,-0.98,-0.7,0.91,-0.41,-1.53,2/9,21.3,-463.0
+eurusd,overlap,4 Breakout with a twist,with H4 trend,"session end, 3 ATR stop",483,47.6,-1.96,-1.6,0.83,-1.69,-2.21,2/9,20.4,-945.0
+eurusd,all day,4 Breakout with a twist,with H4 trend,4 bars,1621,46.2,-1.18,-1.9,0.87,-1.42,-0.93,3/9,16.5,-1920.0
+eurusd,all day,4 Breakout with a twist,with H4 trend,12 bars,1083,47.6,-1.17,-0.9,0.93,-0.63,-1.75,3/9,30.5,-1262.0
+eurusd,all day,4 Breakout with a twist,with H4 trend,24 bars,844,50.5,-0.08,-0.0,1.0,0.12,-0.28,3/9,39.4,-65.0
+eurusd,all day,4 Breakout with a twist,with H4 trend,"24 bars, 3 ATR stop",949,42.7,-0.84,-0.6,0.95,-0.86,-0.81,4/9,35.8,-793.0
+eurusd,overlap,5 ATR based breakout,raw,2 bars,2730,45.3,-0.11,-0.3,0.98,-0.35,0.17,4/9,14.0,-305.0
+eurusd,overlap,5 ATR based breakout,raw,session end,2207,46.4,-0.49,-0.8,0.95,-1.04,0.19,3/9,20.6,-1079.0
+eurusd,overlap,5 ATR based breakout,raw,"session end, 3 ATR stop",2354,45.8,-0.54,-0.9,0.95,-1.19,0.24,3/9,19.8,-1279.0
+eurusd,all day,5 ATR based breakout,raw,4 bars,6013,44.8,-1.24,-3.8,0.86,-1.95,-0.43,1/9,17.0,-7463.0
+eurusd,all day,5 ATR based breakout,raw,12 bars,3034,47.1,-2.13,-2.9,0.86,-3.49,-0.5,1/9,29.3,-6457.0
+eurusd,all day,5 ATR based breakout,raw,24 bars,2004,50.4,-0.22,-0.2,0.99,-1.0,0.66,4/9,37.6,-451.0
+eurusd,all day,5 ATR based breakout,raw,"24 bars, 3 ATR stop",2488,44.7,-0.1,-0.1,0.99,-0.61,0.45,4/9,35.3,-255.0
+eurusd,overlap,5 ATR based breakout,with H4 trend,2 bars,1795,46.1,-0.96,-1.8,0.88,-0.81,-1.1,3/9,14.9,-1715.0
+eurusd,overlap,5 ATR based breakout,with H4 trend,session end,1654,44.9,-1.71,-2.4,0.84,-1.46,-1.95,0/9,19.0,-2825.0
+eurusd,overlap,5 ATR based breakout,with H4 trend,"session end, 3 ATR stop",1727,43.9,-1.7,-2.7,0.83,-1.02,-2.38,0/9,18.4,-2941.0
+eurusd,all day,5 ATR based breakout,with H4 trend,4 bars,4226,44.0,-2.13,-5.4,0.79,-2.24,-2.02,0/9,17.8,-9015.0
+eurusd,all day,5 ATR based breakout,with H4 trend,12 bars,2514,46.2,-2.66,-3.3,0.84,-3.21,-2.11,1/9,30.4,-6686.0
+eurusd,all day,5 ATR based breakout,with H4 trend,24 bars,1749,46.9,-2.69,-2.2,0.87,-3.29,-2.11,1/9,37.9,-4703.0
+eurusd,all day,5 ATR based breakout,with H4 trend,"24 bars, 3 ATR stop",2130,42.9,-2.48,-2.6,0.87,-2.0,-2.95,0/9,35.6,-5280.0
+eurusd,overlap,6 Percent ranker,raw,2 bars,1466,46.7,-1.48,-2.6,0.81,-1.12,-1.8,1/9,14.5,-2170.0
+eurusd,overlap,6 Percent ranker,raw,session end,1099,48.0,-2.11,-2.4,0.81,-2.01,-2.2,1/9,19.7,-2322.0
+eurusd,overlap,6 Percent ranker,raw,"session end, 3 ATR stop",1198,47.4,-1.84,-2.5,0.82,-1.82,-1.85,1/9,19.1,-2199.0
+eurusd,all day,6 Percent ranker,raw,4 bars,3786,45.0,-1.19,-3.2,0.85,-1.08,-1.3,0/9,15.1,-4511.0
+eurusd,all day,6 Percent ranker,raw,12 bars,2059,46.0,-2.46,-3.0,0.83,-2.12,-2.8,1/9,25.8,-5065.0
+eurusd,all day,6 Percent ranker,raw,24 bars,1416,49.3,-0.68,-0.5,0.96,0.8,-2.14,4/9,37.0,-963.0
+eurusd,all day,6 Percent ranker,raw,"24 bars, 3 ATR stop",1718,45.3,-1.37,-1.3,0.93,-0.39,-2.33,2/9,35.5,-2353.0
+eurusd,overlap,6 Percent ranker,with H4 trend,2 bars,741,47.2,-1.19,-1.4,0.86,-1.61,-0.85,1/9,15.4,-882.0
+eurusd,overlap,6 Percent ranker,with H4 trend,session end,600,47.8,-1.95,-1.7,0.82,-2.58,-1.41,2/9,20.0,-1170.0
+eurusd,overlap,6 Percent ranker,with H4 trend,"session end, 3 ATR stop",611,47.3,-1.58,-1.5,0.85,-1.44,-1.69,2/9,19.4,-963.0
+eurusd,all day,6 Percent ranker,with H4 trend,4 bars,1993,45.1,-0.97,-2.0,0.88,-1.3,-0.67,3/9,15.0,-1941.0
+eurusd,all day,6 Percent ranker,with H4 trend,12 bars,1214,45.9,-2.3,-2.1,0.84,-1.99,-2.58,2/9,26.5,-2787.0
+eurusd,all day,6 Percent ranker,with H4 trend,24 bars,943,48.4,-0.93,-0.6,0.95,-2.52,0.58,3/9,37.9,-877.0
+eurusd,all day,6 Percent ranker,with H4 trend,"24 bars, 3 ATR stop",1023,43.7,-2.17,-1.5,0.89,-2.49,-1.87,1/9,36.0,-2219.0
+eurusd,overlap,7 Intraday breakout,raw,2 bars,1269,44.3,-2.28,-3.9,0.74,-3.07,-1.57,0/9,15.3,-2891.0
+eurusd,overlap,7 Intraday breakout,raw,session end,1269,44.3,-2.08,-3.5,0.76,-2.77,-1.47,2/9,15.5,-2642.0
+eurusd,overlap,7 Intraday breakout,raw,"session end, 3 ATR stop",1269,43.8,-2.4,-4.1,0.74,-2.79,-2.05,0/9,15.7,-3043.0
+eurusd,all day,7 Intraday breakout,raw,4 bars,1269,46.1,-2.2,-3.0,0.79,-2.27,-2.15,2/9,19.0,-2796.0
+eurusd,all day,7 Intraday breakout,raw,12 bars,1269,46.3,-2.54,-2.9,0.8,-1.8,-3.2,2/9,23.0,-3225.0
+eurusd,all day,7 Intraday breakout,raw,24 bars,838,47.9,-2.96,-1.8,0.85,-3.42,-2.54,1/9,35.6,-2479.0
+eurusd,all day,7 Intraday breakout,raw,"24 bars, 3 ATR stop",937,44.7,-2.71,-2.0,0.85,-4.62,-0.91,2/9,34.4,-2541.0
+eurusd,overlap,7 Intraday breakout,with H4 trend,2 bars,827,44.0,-2.53,-3.4,0.72,-2.12,-2.88,0/9,15.5,-2089.0
+eurusd,overlap,7 Intraday breakout,with H4 trend,session end,827,44.0,-2.24,-3.0,0.75,-1.77,-2.65,0/9,15.7,-1853.0
+eurusd,overlap,7 Intraday breakout,with H4 trend,"session end, 3 ATR stop",827,43.7,-2.46,-3.3,0.73,-1.93,-2.92,0/9,15.9,-2032.0
+eurusd,all day,7 Intraday breakout,with H4 trend,4 bars,827,46.4,-2.47,-2.7,0.78,-1.45,-3.35,2/9,19.7,-2042.0
+eurusd,all day,7 Intraday breakout,with H4 trend,12 bars,827,46.1,-2.64,-2.4,0.8,-0.3,-4.67,3/9,23.8,-2185.0
+eurusd,all day,7 Intraday breakout,with H4 trend,24 bars,594,47.5,-4.81,-2.4,0.77,-4.32,-5.24,2/9,37.1,-2855.0
+eurusd,all day,7 Intraday breakout,with H4 trend,"24 bars, 3 ATR stop",618,44.0,-3.6,-2.1,0.82,-4.1,-3.16,2/9,35.4,-2227.0
+eurusd,overlap,"8 Intraday breakout, expanding range",raw,2 bars,573,46.8,-1.8,-2.0,0.79,-2.45,-1.23,3/9,15.4,-1031.0
+eurusd,overlap,"8 Intraday breakout, expanding range",raw,session end,573,46.4,-1.5,-1.6,0.83,-2.12,-0.95,3/9,15.6,-859.0
+eurusd,overlap,"8 Intraday breakout, expanding range",raw,"session end, 3 ATR stop",573,46.1,-1.77,-1.9,0.8,-2.22,-1.37,2/9,15.8,-1015.0
+eurusd,all day,"8 Intraday breakout, expanding range",raw,4 bars,573,47.8,-1.36,-1.2,0.87,-0.53,-2.1,4/9,19.5,-781.0
+eurusd,all day,"8 Intraday breakout, expanding range",raw,12 bars,573,50.4,-0.4,-0.3,0.97,0.96,-1.6,5/9,23.2,-228.0
+eurusd,all day,"8 Intraday breakout, expanding range",raw,24 bars,475,50.5,-1.2,-0.5,0.94,-0.67,-1.65,5/9,35.7,-570.0
+eurusd,all day,"8 Intraday breakout, expanding range",raw,"24 bars, 3 ATR stop",494,47.2,-1.32,-0.7,0.93,-1.71,-0.99,5/9,34.8,-654.0
+eurusd,overlap,"8 Intraday breakout, expanding range",with H4 trend,2 bars,407,46.2,-1.97,-1.8,0.78,-0.94,-2.82,1/9,15.8,-802.0
+eurusd,overlap,"8 Intraday breakout, expanding range",with H4 trend,session end,407,46.2,-1.55,-1.3,0.83,-0.43,-2.47,2/9,16.2,-629.0
+eurusd,overlap,"8 Intraday breakout, expanding range",with H4 trend,"session end, 3 ATR stop",407,45.9,-1.7,-1.5,0.81,-0.57,-2.63,2/9,16.3,-690.0
+eurusd,all day,"8 Intraday breakout, expanding range",with H4 trend,4 bars,407,47.4,-1.35,-1.0,0.88,1.27,-3.51,5/9,20.3,-549.0
+eurusd,all day,"8 Intraday breakout, expanding range",with H4 trend,12 bars,407,49.1,-1.24,-0.8,0.9,2.07,-3.97,5/9,23.8,-503.0
+eurusd,all day,"8 Intraday breakout, expanding range",with H4 trend,24 bars,353,45.6,-5.2,-2.0,0.75,-3.04,-6.94,2/9,37.0,-1837.0
+eurusd,all day,"8 Intraday breakout, expanding range",with H4 trend,"24 bars, 3 ATR stop",358,43.0,-4.38,-1.9,0.78,-3.88,-4.79,4/9,35.5,-1567.0
+eurusd,overlap,9 Day of week,raw,2 bars,287,48.1,-1.14,-0.9,0.86,-2.52,0.05,2/9,15.3,-328.0
+eurusd,overlap,9 Day of week,raw,session end,287,48.1,-1.1,-0.9,0.87,-2.41,0.03,3/9,15.3,-315.0
+eurusd,overlap,9 Day of week,raw,"session end, 3 ATR stop",287,47.7,-1.12,-0.9,0.86,-2.23,-0.16,4/9,15.2,-321.0
+eurusd,all day,9 Day of week,raw,4 bars,287,49.5,-1.03,-0.7,0.9,-1.89,-0.29,4/9,18.9,-295.0
+eurusd,all day,9 Day of week,raw,12 bars,287,50.5,0.33,0.2,1.03,2.01,-1.12,4/9,24.3,94.0
+eurusd,all day,9 Day of week,raw,24 bars,263,51.0,1.52,0.5,1.08,1.59,1.44,5/9,38.4,399.0
+eurusd,all day,9 Day of week,raw,"24 bars, 3 ATR stop",284,46.5,1.02,0.4,1.06,-2.1,3.77,5/9,37.3,290.0
+eurusd,overlap,9 Day of week,with H4 trend,2 bars,186,46.8,-1.89,-1.2,0.78,-2.56,-1.34,3/9,15.4,-351.0
+eurusd,overlap,9 Day of week,with H4 trend,session end,186,47.3,-1.51,-0.9,0.82,-2.42,-0.78,3/9,15.7,-281.0
+eurusd,overlap,9 Day of week,with H4 trend,"session end, 3 ATR stop",186,46.8,-1.54,-1.0,0.82,-2.14,-1.06,3/9,15.6,-287.0
+eurusd,all day,9 Day of week,with H4 trend,4 bars,186,51.6,-0.6,-0.3,0.94,-0.67,-0.53,5/9,19.8,-111.0
+eurusd,all day,9 Day of week,with H4 trend,12 bars,186,51.1,0.93,0.4,1.08,5.24,-2.53,5/9,25.7,174.0
+eurusd,all day,9 Day of week,with H4 trend,24 bars,185,50.8,0.63,0.2,1.03,6.99,-4.55,4/9,39.3,116.0
+eurusd,all day,9 Day of week,with H4 trend,"24 bars, 3 ATR stop",186,46.2,0.78,0.2,1.04,3.53,-1.44,5/9,37.2,145.0
+eurusd,overlap,10 Enhanced day of week,raw,2 bars,254,48.0,-0.72,-0.5,0.91,-2.62,1.0,5/9,15.5,-184.0
+eurusd,overlap,10 Enhanced day of week,raw,session end,254,48.0,-0.66,-0.5,0.92,-2.48,0.99,3/9,15.4,-169.0
+eurusd,overlap,10 Enhanced day of week,raw,"session end, 3 ATR stop",254,47.6,-0.76,-0.6,0.91,-2.45,0.77,3/9,15.5,-194.0
+eurusd,all day,10 Enhanced day of week,raw,4 bars,254,51.2,-0.43,-0.3,0.96,-1.91,0.92,4/9,19.3,-109.0
+eurusd,all day,10 Enhanced day of week,raw,12 bars,254,51.6,0.9,0.4,1.08,1.76,0.12,6/9,24.5,229.0
+eurusd,all day,10 Enhanced day of week,raw,24 bars,237,50.2,2.29,0.7,1.13,2.35,2.23,5/9,38.4,543.0
+eurusd,all day,10 Enhanced day of week,raw,"24 bars, 3 ATR stop",252,46.4,1.56,0.5,1.09,-1.52,4.4,5/9,37.6,393.0
+eurusd,overlap,10 Enhanced day of week,with H4 trend,2 bars,159,46.5,-1.54,-0.9,0.82,-2.94,-0.28,2/9,15.7,-244.0
+eurusd,overlap,10 Enhanced day of week,with H4 trend,session end,159,47.2,-1.08,-0.6,0.87,-2.75,0.41,4/9,16.0,-172.0
+eurusd,overlap,10 Enhanced day of week,with H4 trend,"session end, 3 ATR stop",159,46.5,-1.25,-0.7,0.86,-2.71,0.06,4/9,16.1,-198.0
+eurusd,all day,10 Enhanced day of week,with H4 trend,4 bars,159,54.7,0.23,0.1,1.02,-0.86,1.2,4/9,20.5,37.0
+eurusd,all day,10 Enhanced day of week,with H4 trend,12 bars,159,51.6,1.18,0.4,1.09,4.14,-1.46,6/9,26.2,188.0
+eurusd,all day,10 Enhanced day of week,with H4 trend,24 bars,159,50.3,1.03,0.2,1.05,7.05,-4.34,5/9,39.8,164.0
+eurusd,all day,10 Enhanced day of week,with H4 trend,"24 bars, 3 ATR stop",159,45.3,0.52,0.1,1.03,3.58,-2.21,5/9,38.0,83.0
+eurusd,overlap,11 Not day of week,raw,2 bars,2205,46.7,-1.27,-3.0,0.83,-1.0,-1.52,1/9,14.0,-2802.0
+eurusd,overlap,11 Not day of week,raw,session end,1392,47.3,-2.67,-3.3,0.79,-2.83,-2.51,1/9,22.1,-3714.0
+eurusd,overlap,11 Not day of week,raw,"session end, 3 ATR stop",1513,44.5,-3.93,-5.4,0.7,-4.37,-3.5,0/9,21.8,-5944.0
+eurusd,all day,11 Not day of week,raw,4 bars,4688,44.7,-1.74,-5.0,0.81,-1.84,-1.64,0/9,16.2,-8170.0
+eurusd,all day,11 Not day of week,raw,12 bars,2404,46.4,-2.91,-3.7,0.81,-3.35,-2.47,0/9,27.6,-6993.0
+eurusd,all day,11 Not day of week,raw,24 bars,1572,49.2,-2.21,-1.7,0.89,-3.07,-1.34,2/9,38.5,-3467.0
+eurusd,all day,11 Not day of week,raw,"24 bars, 3 ATR stop",1876,43.2,-2.49,-2.4,0.87,-2.77,-2.21,1/9,35.9,-4676.0
+eurusd,overlap,11 Not day of week,with H4 trend,2 bars,1450,46.6,-1.64,-3.0,0.79,-1.11,-2.15,1/9,14.3,-2381.0
+eurusd,overlap,11 Not day of week,with H4 trend,session end,935,47.0,-3.63,-3.6,0.72,-3.42,-3.84,1/9,22.2,-3398.0
+eurusd,overlap,11 Not day of week,with H4 trend,"session end, 3 ATR stop",990,44.1,-4.64,-5.1,0.65,-5.21,-4.07,1/9,21.8,-4590.0
+eurusd,all day,11 Not day of week,with H4 trend,4 bars,3196,45.3,-2.14,-5.0,0.77,-2.45,-1.83,0/9,16.2,-6835.0
+eurusd,all day,11 Not day of week,with H4 trend,12 bars,1684,45.7,-3.3,-3.5,0.79,-3.93,-2.66,0/9,27.8,-5552.0
+eurusd,all day,11 Not day of week,with H4 trend,24 bars,1177,46.0,-3.91,-2.5,0.82,-6.39,-1.44,1/9,39.1,-4601.0
+eurusd,all day,11 Not day of week,with H4 trend,"24 bars, 3 ATR stop",1317,41.3,-3.66,-3.0,0.82,-4.69,-2.62,0/9,35.9,-4823.0
+eurusd,overlap,12 RSI trigger,raw,2 bars,3805,44.8,-1.43,-4.4,0.81,-0.89,-1.9,0/9,13.9,-5434.0
+eurusd,overlap,12 RSI trigger,raw,session end,2252,46.1,-1.76,-2.7,0.85,-1.38,-2.07,0/9,22.4,-3959.0
+eurusd,overlap,12 RSI trigger,raw,"session end, 3 ATR stop",2494,44.8,-1.72,-3.0,0.85,-1.28,-2.09,1/9,21.4,-4278.0
+eurusd,all day,12 RSI trigger,raw,4 bars,10524,44.2,-1.86,-9.0,0.77,-1.75,-1.96,0/9,14.1,-19529.0
+eurusd,all day,12 RSI trigger,raw,12 bars,4202,46.8,-2.15,-3.9,0.85,-2.32,-1.98,1/9,26.1,-9039.0
+eurusd,all day,12 RSI trigger,raw,24 bars,2213,49.6,-1.73,-1.6,0.91,-1.54,-1.92,3/9,38.7,-3834.0
+eurusd,all day,12 RSI trigger,raw,"24 bars, 3 ATR stop",2606,44.0,-1.74,-2.0,0.91,-1.74,-1.74,2/9,35.8,-4537.0
+eurusd,overlap,12 RSI trigger,with H4 trend,2 bars,2205,45.4,-1.92,-4.0,0.78,-1.23,-2.53,0/9,15.4,-4235.0
+eurusd,overlap,12 RSI trigger,with H4 trend,session end,1806,45.3,-2.57,-3.8,0.77,-2.37,-2.74,0/9,20.2,-4633.0
+eurusd,overlap,12 RSI trigger,with H4 trend,"session end, 3 ATR stop",1837,44.6,-2.26,-3.7,0.79,-1.59,-2.88,0/9,19.5,-4155.0
+eurusd,all day,12 RSI trigger,with H4 trend,4 bars,7818,44.0,-1.77,-7.5,0.78,-1.67,-1.87,0/9,14.2,-13834.0
+eurusd,all day,12 RSI trigger,with H4 trend,12 bars,3678,47.3,-1.92,-3.2,0.86,-1.82,-2.01,1/9,26.0,-7060.0
+eurusd,all day,12 RSI trigger,with H4 trend,24 bars,2065,48.9,-1.93,-1.7,0.9,-1.33,-2.5,2/9,38.2,-3982.0
+eurusd,all day,12 RSI trigger,with H4 trend,"24 bars, 3 ATR stop",2415,43.1,-2.94,-3.3,0.85,-2.26,-3.59,0/9,35.9,-7091.0
+eurusd,overlap,13 MA cross with a twist,raw,2 bars,91,39.6,-2.94,-1.2,0.7,-3.87,-2.17,3/9,16.5,-267.0
+eurusd,overlap,13 MA cross with a twist,raw,session end,91,40.7,-3.24,-1.1,0.71,-4.68,-2.06,4/9,19.0,-295.0
+eurusd,overlap,13 MA cross with a twist,raw,"session end, 3 ATR stop",91,40.7,-1.98,-0.8,0.8,-1.98,-1.98,4/9,17.7,-180.0
+eurusd,all day,13 MA cross with a twist,raw,4 bars,755,47.0,-1.51,-2.0,0.8,-2.12,-0.85,2/9,13.4,-1137.0
+eurusd,all day,13 MA cross with a twist,raw,12 bars,670,44.9,-3.55,-2.7,0.76,-3.33,-3.77,1/9,25.4,-2377.0
+eurusd,all day,13 MA cross with a twist,raw,24 bars,587,50.8,-0.59,-0.3,0.97,1.19,-2.52,6/9,36.4,-344.0
+eurusd,all day,13 MA cross with a twist,raw,"24 bars, 3 ATR stop",606,44.6,-1.54,-0.9,0.91,-0.59,-2.56,4/9,33.7,-936.0
+eurusd,overlap,13 MA cross with a twist,with H4 trend,2 bars,46,43.5,-3.03,-0.8,0.71,-7.45,1.01,5/9,18.1,-140.0
+eurusd,overlap,13 MA cross with a twist,with H4 trend,session end,46,43.5,-2.22,-0.5,0.8,-6.35,1.56,4/9,19.8,-102.0
+eurusd,overlap,13 MA cross with a twist,with H4 trend,"session end, 3 ATR stop",46,43.5,-0.34,-0.1,0.96,-2.33,1.49,4/9,17.9,-16.0
+eurusd,all day,13 MA cross with a twist,with H4 trend,4 bars,340,47.4,-1.03,-0.9,0.87,-1.64,-0.34,3/9,14.2,-349.0
+eurusd,all day,13 MA cross with a twist,with H4 trend,12 bars,334,45.2,-0.55,-0.3,0.96,-0.14,-1.0,6/9,25.9,-182.0
+eurusd,all day,13 MA cross with a twist,with H4 trend,24 bars,312,50.3,1.13,0.4,1.06,2.49,-0.35,4/9,38.1,354.0
+eurusd,all day,13 MA cross with a twist,with H4 trend,"24 bars, 3 ATR stop",320,44.1,-0.92,-0.4,0.95,0.88,-2.84,4/9,36.4,-296.0
+eurusd,overlap,14 Split week 1,raw,2 bars,1202,45.0,-2.45,-3.8,0.73,-3.51,-1.57,1/9,15.4,-2939.0
+eurusd,overlap,14 Split week 1,raw,session end,1064,46.1,-2.33,-2.7,0.78,-3.56,-1.3,1/9,19.2,-2484.0
+eurusd,overlap,14 Split week 1,raw,"session end, 3 ATR stop",1126,44.8,-2.46,-3.2,0.77,-3.86,-1.27,0/9,18.8,-2765.0
+eurusd,all day,14 Split week 1,raw,4 bars,3109,43.9,-2.37,-5.2,0.76,-2.75,-1.99,1/9,17.0,-7355.0
+eurusd,all day,14 Split week 1,raw,12 bars,1788,47.9,-1.6,-1.6,0.9,-3.32,0.22,2/9,29.8,-2856.0
+eurusd,all day,14 Split week 1,raw,24 bars,1324,49.0,-1.62,-1.1,0.92,-1.89,-1.35,3/9,38.3,-2143.0
+eurusd,all day,14 Split week 1,raw,"24 bars, 3 ATR stop",1653,43.7,-1.32,-1.2,0.93,-3.0,0.32,4/9,36.1,-2174.0
+eurusd,overlap,14 Split week 1,with H4 trend,2 bars,673,44.3,-2.61,-3.0,0.72,-3.03,-2.27,1/9,15.9,-1758.0
+eurusd,overlap,14 Split week 1,with H4 trend,session end,611,45.5,-2.88,-2.6,0.74,-3.4,-2.44,0/9,19.5,-1757.0
+eurusd,overlap,14 Split week 1,with H4 trend,"session end, 3 ATR stop",614,44.8,-3.02,-2.8,0.73,-3.32,-2.77,1/9,19.2,-1855.0
+eurusd,all day,14 Split week 1,with H4 trend,4 bars,1807,43.2,-2.49,-4.0,0.76,-2.3,-2.66,2/9,17.8,-4495.0
+eurusd,all day,14 Split week 1,with H4 trend,12 bars,1217,45.6,-1.96,-1.7,0.87,-2.45,-1.49,4/9,29.2,-2382.0
+eurusd,all day,14 Split week 1,with H4 trend,24 bars,948,48.9,-1.12,-0.7,0.94,-1.76,-0.53,5/9,37.9,-1063.0
+eurusd,all day,14 Split week 1,with H4 trend,"24 bars, 3 ATR stop",1032,42.3,-2.37,-1.7,0.88,-2.87,-1.89,3/9,36.0,-2446.0
+eurusd,overlap,15 Split week 2,raw,2 bars,803,43.1,-2.38,-3.4,0.72,-2.5,-2.26,0/9,14.4,-1910.0
+eurusd,overlap,15 Split week 2,raw,session end,710,44.2,-2.11,-2.3,0.79,-1.67,-2.53,1/9,18.1,-1495.0
+eurusd,overlap,15 Split week 2,raw,"session end, 3 ATR stop",746,43.8,-2.01,-2.3,0.8,-1.32,-2.68,1/9,17.7,-1500.0
+eurusd,all day,15 Split week 2,raw,4 bars,1908,43.8,-1.92,-3.7,0.79,-2.63,-1.17,0/9,16.2,-3671.0
+eurusd,all day,15 Split week 2,raw,12 bars,1164,47.4,-2.53,-2.2,0.84,-2.25,-2.82,3/9,29.0,-2942.0
+eurusd,all day,15 Split week 2,raw,24 bars,904,51.9,-1.11,-0.7,0.94,-0.95,-1.28,2/9,36.5,-1007.0
+eurusd,all day,15 Split week 2,raw,"24 bars, 3 ATR stop",1120,46.0,-1.94,-1.5,0.89,-1.24,-2.65,1/9,34.5,-2168.0
+eurusd,overlap,15 Split week 2,with H4 trend,2 bars,408,41.4,-4.01,-4.2,0.57,-5.65,-2.54,0/9,14.5,-1637.0
+eurusd,overlap,15 Split week 2,with H4 trend,session end,368,43.8,-4.12,-3.3,0.63,-5.09,-3.24,0/9,17.8,-1517.0
+eurusd,overlap,15 Split week 2,with H4 trend,"session end, 3 ATR stop",370,43.2,-3.81,-3.3,0.64,-4.31,-3.37,0/9,17.2,-1411.0
+eurusd,all day,15 Split week 2,with H4 trend,4 bars,1075,43.7,-2.59,-3.7,0.73,-3.02,-2.16,2/9,16.2,-2785.0
+eurusd,all day,15 Split week 2,with H4 trend,12 bars,757,44.4,-3.71,-2.6,0.77,-3.62,-3.8,3/9,28.4,-2809.0
+eurusd,all day,15 Split week 2,with H4 trend,24 bars,635,50.2,-1.83,-1.0,0.9,-1.17,-2.47,2/9,36.4,-1160.0
+eurusd,all day,15 Split week 2,with H4 trend,"24 bars, 3 ATR stop",679,45.1,-2.24,-1.3,0.88,-1.12,-3.37,3/9,34.5,-1518.0
+eurusd,overlap,16 Serial correlation,raw,2 bars,1931,49.2,-0.21,-0.4,0.97,-0.37,-0.02,4/9,15.7,-402.0
+eurusd,overlap,16 Serial correlation,raw,session end,1931,49.0,-0.53,-0.9,0.95,-0.86,-0.16,3/9,19.0,-1025.0
+eurusd,overlap,16 Serial correlation,raw,"session end, 3 ATR stop",1931,48.7,-0.62,-1.0,0.94,-0.83,-0.37,4/9,19.0,-1190.0
+eurusd,all day,16 Serial correlation,raw,4 bars,2775,49.3,-0.56,-1.3,0.93,-1.01,-0.11,4/9,15.9,-1545.0
+eurusd,all day,16 Serial correlation,raw,12 bars,1964,49.3,-0.15,-0.2,0.99,-0.31,0.0,4/9,27.7,-294.0
+eurusd,all day,16 Serial correlation,raw,24 bars,1397,49.7,1.07,0.8,1.06,0.71,1.43,5/9,38.8,1494.0
+eurusd,all day,16 Serial correlation,raw,"24 bars, 3 ATR stop",1578,42.8,-1.25,-1.1,0.93,-1.83,-0.66,4/9,35.4,-1970.0
+eurusd,overlap,16 Serial correlation,with H4 trend,2 bars,999,47.0,-1.33,-1.9,0.84,-1.7,-0.95,1/9,15.5,-1329.0
+eurusd,overlap,16 Serial correlation,with H4 trend,session end,999,47.7,-1.63,-1.9,0.84,-2.27,-0.98,3/9,18.7,-1630.0
+eurusd,overlap,16 Serial correlation,with H4 trend,"session end, 3 ATR stop",999,47.3,-1.6,-1.9,0.84,-1.96,-1.23,2/9,18.5,-1598.0
+eurusd,all day,16 Serial correlation,with H4 trend,4 bars,1812,49.1,-1.05,-1.8,0.88,-2.21,0.06,3/9,16.0,-1894.0
+eurusd,all day,16 Serial correlation,with H4 trend,12 bars,1425,47.5,-0.63,-0.6,0.96,-0.83,-0.44,3/9,28.3,-904.0
+eurusd,all day,16 Serial correlation,with H4 trend,24 bars,1104,47.0,-1.26,-0.8,0.94,-0.84,-1.66,4/9,38.8,-1387.0
+eurusd,all day,16 Serial correlation,with H4 trend,"24 bars, 3 ATR stop",1236,42.6,-1.36,-1.0,0.93,-1.34,-1.37,4/9,37.2,-1677.0
+eurusd,overlap,17 Back in style,raw,2 bars,86,46.5,0.15,0.1,1.02,1.53,-1.96,5/9,14.0,13.0
+eurusd,overlap,17 Back in style,raw,session end,85,49.4,-1.72,-0.6,0.82,-0.01,-4.28,3/9,17.0,-146.0
+eurusd,overlap,17 Back in style,raw,"session end, 3 ATR stop",86,50.0,-1.05,-0.4,0.88,1.09,-4.32,4/9,16.4,-90.0
+eurusd,all day,17 Back in style,raw,4 bars,902,44.3,-1.88,-2.9,0.76,-1.76,-2.0,1/9,13.5,-1695.0
+eurusd,all day,17 Back in style,raw,12 bars,805,45.0,-3.35,-2.7,0.77,-3.57,-3.13,2/9,25.9,-2697.0
+eurusd,all day,17 Back in style,raw,24 bars,696,50.6,-1.86,-1.0,0.91,-0.6,-3.2,4/9,37.8,-1295.0
+eurusd,all day,17 Back in style,raw,"24 bars, 3 ATR stop",746,46.6,-1.06,-0.6,0.94,-0.36,-1.81,5/9,36.5,-789.0
+eurusd,overlap,17 Back in style,with H4 trend,2 bars,48,39.6,0.71,0.2,1.09,1.08,0.2,3/8,15.6,34.0
+eurusd,overlap,17 Back in style,with H4 trend,session end,48,45.8,-0.76,-0.2,0.92,0.11,-1.97,3/8,18.5,-36.0
+eurusd,overlap,17 Back in style,with H4 trend,"session end, 3 ATR stop",48,45.8,0.06,0.0,1.01,1.56,-2.04,3/8,17.7,3.0
+eurusd,all day,17 Back in style,with H4 trend,4 bars,446,45.3,-1.26,-1.4,0.83,-1.08,-1.43,2/9,13.7,-561.0
+eurusd,all day,17 Back in style,with H4 trend,12 bars,421,46.3,-3.56,-1.9,0.77,-4.46,-2.72,1/9,27.7,-1500.0
+eurusd,all day,17 Back in style,with H4 trend,24 bars,384,47.9,-2.9,-1.1,0.86,-1.85,-3.92,3/9,39.6,-1114.0
+eurusd,all day,17 Back in style,with H4 trend,"24 bars, 3 ATR stop",399,43.1,-2.53,-1.1,0.87,-1.61,-3.45,4/9,37.4,-1009.0
+eurusd,overlap,18 Where you at?,raw,2 bars,4672,48.2,-0.83,-2.9,0.88,-0.37,-1.37,2/9,13.3,-3881.0
+eurusd,overlap,18 Where you at?,raw,session end,2336,49.8,-0.29,-0.4,0.98,0.0,-0.66,4/9,23.2,-683.0
+eurusd,overlap,18 Where you at?,raw,"session end, 3 ATR stop",2658,48.5,-0.32,-0.6,0.97,-0.18,-0.49,4/9,22.0,-853.0
+eurusd,all day,18 Where you at?,raw,4 bars,11224,46.0,-1.12,-5.5,0.85,-1.29,-0.95,0/9,14.2,-12559.0
+eurusd,all day,18 Where you at?,raw,12 bars,4317,48.4,-0.47,-0.9,0.96,-0.61,-0.32,3/9,25.8,-2016.0
+eurusd,all day,18 Where you at?,raw,24 bars,2245,47.7,-1.79,-1.7,0.91,-2.22,-1.36,3/9,38.2,-4014.0
+eurusd,all day,18 Where you at?,raw,"24 bars, 3 ATR stop",2734,43.9,-1.86,-2.2,0.9,-2.11,-1.62,3/9,36.1,-5084.0
+eurusd,overlap,18 Where you at?,with H4 trend,2 bars,2624,47.3,-1.56,-3.8,0.81,-1.25,-1.88,1/9,14.8,-4081.0
+eurusd,overlap,18 Where you at?,with H4 trend,session end,2092,47.7,-1.71,-2.8,0.84,-1.59,-1.83,0/9,20.0,-3576.0
+eurusd,overlap,18 Where you at?,with H4 trend,"session end, 3 ATR stop",2289,46.9,-1.69,-3.1,0.84,-1.37,-2.0,0/9,19.4,-3865.0
+eurusd,all day,18 Where you at?,with H4 trend,4 bars,8984,46.5,-1.47,-6.7,0.81,-1.51,-1.44,0/9,14.0,-13229.0
+eurusd,all day,18 Where you at?,with H4 trend,12 bars,3935,47.8,-1.54,-2.7,0.89,-1.76,-1.33,0/9,25.8,-6056.0
+eurusd,all day,18 Where you at?,with H4 trend,24 bars,2139,48.1,-1.96,-1.8,0.9,-2.24,-1.69,1/9,38.7,-4195.0
+eurusd,all day,18 Where you at?,with H4 trend,"24 bars, 3 ATR stop",2572,43.9,-1.91,-2.1,0.9,-2.26,-1.58,1/9,36.0,-4917.0
+eurusd,overlap,19 Exponentially better,raw,2 bars,273,39.6,-2.4,-2.1,0.71,-3.5,-1.46,3/9,14.2,-655.0
+eurusd,overlap,19 Exponentially better,raw,session end,272,41.2,-2.03,-1.5,0.78,-3.02,-1.17,3/9,16.3,-552.0
+eurusd,overlap,19 Exponentially better,raw,"session end, 3 ATR stop",276,41.3,-2.05,-1.6,0.78,-2.65,-1.53,3/9,16.2,-565.0
+eurusd,all day,19 Exponentially better,raw,4 bars,939,42.9,-2.04,-2.8,0.77,-3.26,-0.71,2/9,15.6,-1912.0
+eurusd,all day,19 Exponentially better,raw,12 bars,823,47.0,-1.06,-0.8,0.92,-1.02,-1.1,3/9,25.7,-871.0
+eurusd,all day,19 Exponentially better,raw,24 bars,696,50.0,-1.08,-0.6,0.94,-0.24,-2.0,4/9,37.7,-752.0
+eurusd,all day,19 Exponentially better,raw,"24 bars, 3 ATR stop",800,45.1,-0.94,-0.6,0.95,0.51,-2.44,3/9,34.9,-753.0
+eurusd,overlap,19 Exponentially better,with H4 trend,2 bars,115,40.0,-3.15,-1.8,0.64,-5.76,-0.76,3/9,14.0,-362.0
+eurusd,overlap,19 Exponentially better,with H4 trend,session end,115,40.9,-3.5,-1.7,0.65,-6.04,-1.18,4/9,16.6,-403.0
+eurusd,overlap,19 Exponentially better,with H4 trend,"session end, 3 ATR stop",115,40.9,-3.5,-1.7,0.65,-6.3,-0.93,3/9,16.6,-403.0
+eurusd,all day,19 Exponentially better,with H4 trend,4 bars,411,40.6,-2.81,-2.5,0.7,-4.84,-0.71,2/9,15.5,-1155.0
+eurusd,all day,19 Exponentially better,with H4 trend,12 bars,389,47.8,-2.56,-1.3,0.83,-1.51,-3.58,2/9,26.9,-997.0
+eurusd,all day,19 Exponentially better,with H4 trend,24 bars,365,49.3,-1.13,-0.4,0.94,-2.66,0.34,4/9,36.2,-413.0
+eurusd,all day,19 Exponentially better,with H4 trend,"24 bars, 3 ATR stop",385,43.1,-1.73,-0.8,0.91,-3.32,-0.13,4/9,35.5,-665.0
+eurusd,overlap,20 Range breakout,raw,2 bars,4608,46.9,-0.8,-2.8,0.89,-0.39,-1.23,2/9,13.2,-3702.0
+eurusd,overlap,20 Range breakout,raw,session end,2326,49.2,-1.09,-1.6,0.91,-0.68,-1.52,1/9,23.1,-2546.0
+eurusd,overlap,20 Range breakout,raw,"session end, 3 ATR stop",2671,47.4,-0.99,-1.8,0.91,-0.56,-1.44,2/9,21.7,-2655.0
+eurusd,all day,20 Range breakout,raw,4 bars,6907,46.7,-1.48,-5.1,0.84,-1.79,-1.11,0/9,17.4,-10200.0
+eurusd,all day,20 Range breakout,raw,12 bars,2332,47.0,-3.64,-4.0,0.8,-5.16,-1.54,0/9,33.2,-8490.0
+eurusd,all day,20 Range breakout,raw,24 bars,2153,48.9,-1.97,-1.8,0.9,-2.08,-1.83,2/9,37.4,-4236.0
+eurusd,all day,20 Range breakout,raw,"24 bars, 3 ATR stop",2687,44.3,-1.04,-1.2,0.94,-0.92,-1.17,2/9,35.8,-2789.0
+eurusd,overlap,20 Range breakout,with H4 trend,2 bars,2724,45.2,-1.74,-4.4,0.78,-1.44,-2.04,0/9,14.0,-4732.0
+eurusd,overlap,20 Range breakout,with H4 trend,session end,1639,46.7,-2.63,-3.4,0.79,-2.71,-2.55,1/9,22.5,-4311.0
+eurusd,overlap,20 Range breakout,with H4 trend,"session end, 3 ATR stop",1743,44.4,-3.06,-4.5,0.75,-2.31,-3.81,0/9,21.6,-5334.0
+eurusd,all day,20 Range breakout,with H4 trend,4 bars,4336,46.7,-1.89,-4.8,0.81,-2.41,-1.33,1/9,18.3,-8180.0
+eurusd,all day,20 Range breakout,with H4 trend,12 bars,1996,47.4,-2.79,-2.8,0.85,-4.18,-1.29,2/9,33.2,-5576.0
+eurusd,all day,20 Range breakout,with H4 trend,24 bars,1759,48.2,-2.0,-1.7,0.9,-2.71,-1.25,3/9,37.9,-3517.0
+eurusd,all day,20 Range breakout,with H4 trend,"24 bars, 3 ATR stop",2023,42.0,-2.84,-2.9,0.85,-2.36,-3.33,0/9,35.2,-5738.0
+eurusd,overlap,21 Asymmetric triple,raw,2 bars,1524,48.8,-0.73,-1.3,0.91,-3.08,-0.09,4/9,15.2,-1107.0
+eurusd,overlap,21 Asymmetric triple,raw,session end,1362,48.5,-0.73,-0.9,0.93,-3.29,0.07,3/9,19.9,-991.0
+eurusd,overlap,21 Asymmetric triple,raw,"session end, 3 ATR stop",1423,45.3,-2.48,-3.5,0.78,-3.82,-2.09,1/9,19.9,-3529.0
+eurusd,all day,21 Asymmetric triple,raw,4 bars,6515,44.8,-1.63,-6.3,0.8,-1.82,-1.48,0/9,14.3,-10606.0
+eurusd,all day,21 Asymmetric triple,raw,12 bars,3432,48.4,-1.31,-2.2,0.9,-1.97,-0.59,2/9,25.9,-4497.0
+eurusd,all day,21 Asymmetric triple,raw,24 bars,2008,48.2,-1.31,-1.2,0.93,-1.12,-1.52,3/9,38.1,-2630.0
+eurusd,all day,21 Asymmetric triple,raw,"24 bars, 3 ATR stop",2412,43.4,-1.73,-1.9,0.91,-1.77,-1.7,1/9,35.8,-4174.0
+eurusd,overlap,21 Asymmetric triple,with H4 trend,2 bars,839,46.5,-2.53,-3.5,0.71,-4.44,-2.07,0/9,14.9,-2125.0
+eurusd,overlap,21 Asymmetric triple,with H4 trend,session end,757,47.0,-2.85,-2.9,0.74,-4.45,-2.41,0/9,19.3,-2156.0
+eurusd,overlap,21 Asymmetric triple,with H4 trend,"session end, 3 ATR stop",778,44.0,-4.16,-4.5,0.65,-5.06,-3.93,0/9,19.5,-3240.0
+eurusd,all day,21 Asymmetric triple,with H4 trend,4 bars,4216,44.3,-1.73,-5.4,0.79,-1.52,-1.87,0/9,14.3,-7290.0
+eurusd,all day,21 Asymmetric triple,with H4 trend,12 bars,2554,46.6,-2.51,-3.5,0.83,-2.53,-2.5,0/9,26.7,-6419.0
+eurusd,all day,21 Asymmetric triple,with H4 trend,24 bars,1702,47.5,-1.92,-1.6,0.9,-1.74,-2.08,2/9,37.6,-3271.0
+eurusd,all day,21 Asymmetric triple,with H4 trend,"24 bars, 3 ATR stop",1966,41.1,-3.44,-3.6,0.82,-3.08,-3.76,1/9,35.2,-6767.0
+eurusd,overlap,22 Asymmetric again,raw,2 bars,2489,48.7,0.24,0.6,1.03,0.66,-0.3,3/9,14.0,588.0
+eurusd,overlap,22 Asymmetric again,raw,session end,1658,49.8,0.44,0.6,1.04,1.27,-0.28,6/9,21.6,732.0
+eurusd,overlap,22 Asymmetric again,raw,"session end, 3 ATR stop",1801,47.7,-0.54,-0.8,0.95,0.78,-1.66,4/9,20.9,-964.0
+eurusd,all day,22 Asymmetric again,raw,4 bars,7363,45.9,-1.15,-4.7,0.85,-1.28,-1.0,0/9,14.1,-8440.0
+eurusd,all day,22 Asymmetric again,raw,12 bars,3424,49.0,-1.18,-1.9,0.91,-1.03,-1.32,2/9,26.0,-4046.0
+eurusd,all day,22 Asymmetric again,raw,24 bars,1951,50.7,-0.43,-0.4,0.98,-0.66,-0.25,4/9,38.2,-831.0
+eurusd,all day,22 Asymmetric again,raw,"24 bars, 3 ATR stop",2330,44.6,-1.51,-1.6,0.92,-1.12,-1.8,3/9,36.0,-3516.0
+eurusd,overlap,22 Asymmetric again,with H4 trend,2 bars,1450,47.5,-0.93,-1.7,0.88,0.06,-2.07,2/9,14.5,-1355.0
+eurusd,overlap,22 Asymmetric again,with H4 trend,session end,1045,48.1,-1.26,-1.3,0.89,0.07,-2.27,2/9,21.7,-1316.0
+eurusd,overlap,22 Asymmetric again,with H4 trend,"session end, 3 ATR stop",1092,45.2,-2.21,-2.5,0.81,-0.02,-3.91,2/9,21.2,-2409.0
+eurusd,all day,22 Asymmetric again,with H4 trend,4 bars,4702,44.6,-1.52,-4.8,0.81,-1.16,-1.85,0/9,14.3,-7158.0
+eurusd,all day,22 Asymmetric again,with H4 trend,12 bars,2428,47.7,-1.33,-1.8,0.9,-0.22,-2.12,2/9,26.3,-3230.0
+eurusd,all day,22 Asymmetric again,with H4 trend,24 bars,1468,49.3,-1.3,-1.0,0.93,0.51,-2.41,1/9,37.2,-1906.0
+eurusd,all day,22 Asymmetric again,with H4 trend,"24 bars, 3 ATR stop",1710,42.3,-2.49,-2.3,0.87,-0.9,-3.5,1/9,36.0,-4255.0
+eurusd,overlap,23 Stochastic cross,raw,2 bars,514,49.8,-1.08,-1.2,0.86,-1.7,-0.55,3/9,14.2,-554.0
+eurusd,overlap,23 Stochastic cross,raw,session end,504,48.4,-1.56,-1.5,0.83,-2.34,-0.89,4/9,16.4,-784.0
+eurusd,overlap,23 Stochastic cross,raw,"session end, 3 ATR stop",508,48.0,-1.38,-1.4,0.84,-1.91,-0.93,2/9,16.1,-702.0
+eurusd,all day,23 Stochastic cross,raw,4 bars,2683,43.8,-1.92,-4.6,0.77,-2.16,-1.68,0/9,14.7,-5154.0
+eurusd,all day,23 Stochastic cross,raw,12 bars,2223,46.8,-2.48,-3.3,0.83,-3.26,-1.72,1/9,26.7,-5522.0
+eurusd,all day,23 Stochastic cross,raw,24 bars,1538,48.1,-2.36,-1.8,0.88,-3.1,-1.65,2/9,37.9,-3635.0
+eurusd,all day,23 Stochastic cross,raw,"24 bars, 3 ATR stop",1760,43.4,-2.36,-2.2,0.87,-3.29,-1.46,2/9,35.3,-4156.0
+eurusd,overlap,23 Stochastic cross,with H4 trend,2 bars,231,49.8,-1.3,-1.0,0.83,-3.43,0.71,4/9,14.0,-299.0
+eurusd,overlap,23 Stochastic cross,with H4 trend,session end,229,48.5,-1.59,-1.0,0.83,-3.97,0.68,3/9,16.6,-365.0
+eurusd,overlap,23 Stochastic cross,with H4 trend,"session end, 3 ATR stop",230,47.8,-1.18,-0.8,0.86,-2.32,-0.11,4/9,15.9,-272.0
+eurusd,all day,23 Stochastic cross,with H4 trend,4 bars,1394,43.8,-1.82,-3.0,0.79,-2.51,-1.15,0/9,15.3,-2538.0
+eurusd,all day,23 Stochastic cross,with H4 trend,12 bars,1277,46.0,-2.49,-2.3,0.84,-3.57,-1.43,0/9,27.8,-3175.0
+eurusd,all day,23 Stochastic cross,with H4 trend,24 bars,1109,47.4,-2.5,-1.6,0.88,-4.21,-0.81,3/9,37.9,-2768.0
+eurusd,all day,23 Stochastic cross,with H4 trend,"24 bars, 3 ATR stop",1202,43.4,-2.41,-1.9,0.87,-4.06,-0.79,2/9,34.8,-2891.0
+eurusd,overlap,25 Classic Bollinger,raw,2 bars,93,45.2,-2.04,-0.8,0.79,-1.49,-2.48,5/9,17.3,-189.0
+eurusd,overlap,25 Classic Bollinger,raw,session end,93,40.9,-2.38,-0.7,0.79,-2.01,-2.69,5/9,20.6,-222.0
+eurusd,overlap,25 Classic Bollinger,raw,"session end, 3 ATR stop",94,40.4,-0.63,-0.2,0.94,0.42,-1.47,5/9,18.6,-59.0
+eurusd,all day,25 Classic Bollinger,raw,4 bars,148,39.9,-4.4,-1.2,0.71,-5.6,-3.33,3/9,25.4,-651.0
+eurusd,all day,25 Classic Bollinger,raw,12 bars,144,41.0,-5.52,-1.4,0.67,-6.43,-4.67,3/9,28.2,-794.0
+eurusd,all day,25 Classic Bollinger,raw,24 bars,141,43.3,-7.25,-1.4,0.7,-6.83,-7.65,4/9,40.3,-1023.0
+eurusd,all day,25 Classic Bollinger,raw,"24 bars, 3 ATR stop",145,37.2,-6.38,-1.5,0.71,-6.29,-6.46,2/9,36.7,-925.0
+eurusd,overlap,25 Classic Bollinger,with H4 trend,2 bars,50,40.0,-2.57,-0.7,0.76,-2.59,-2.56,5/9,18.4,-129.0
+eurusd,overlap,25 Classic Bollinger,with H4 trend,session end,50,38.0,-3.22,-0.7,0.75,-5.23,-1.76,5/9,21.9,-161.0
+eurusd,overlap,25 Classic Bollinger,with H4 trend,"session end, 3 ATR stop",50,38.0,-1.38,-0.3,0.87,-1.8,-1.08,5/9,20.1,-69.0
+eurusd,all day,25 Classic Bollinger,with H4 trend,4 bars,74,32.4,-8.2,-2.0,0.5,-10.86,-5.94,2/9,24.1,-607.0
+eurusd,all day,25 Classic Bollinger,with H4 trend,12 bars,72,31.9,-11.27,-2.6,0.41,-16.81,-6.31,1/9,26.8,-811.0
+eurusd,all day,25 Classic Bollinger,with H4 trend,24 bars,72,47.2,-5.53,-1.0,0.72,-6.3,-4.84,3/9,34.4,-398.0
+eurusd,all day,25 Classic Bollinger,with H4 trend,"24 bars, 3 ATR stop",74,37.8,-8.75,-1.9,0.59,-8.88,-8.63,2/9,33.3,-647.0
+eurusd,overlap,26 Classic Keltner,raw,2 bars,31,48.4,6.36,1.1,1.72,16.84,-2.26,7/8,23.9,197.0
+eurusd,overlap,26 Classic Keltner,raw,session end,31,41.9,4.66,0.7,1.46,15.57,-4.33,6/8,25.0,144.0
+eurusd,overlap,26 Classic Keltner,raw,"session end, 3 ATR stop",31,41.9,5.64,0.9,1.61,15.57,-2.53,7/8,24.0,175.0
+eurusd,all day,26 Classic Keltner,raw,4 bars,173,52.0,0.73,0.3,1.08,1.19,0.3,4/9,18.4,127.0
+eurusd,all day,26 Classic Keltner,raw,12 bars,172,50.0,-2.98,-0.8,0.83,-4.14,-1.87,4/9,31.3,-512.0
+eurusd,all day,26 Classic Keltner,raw,24 bars,163,50.9,-0.33,-0.1,0.98,1.05,-1.6,5/9,39.8,-54.0
+eurusd,all day,26 Classic Keltner,raw,"24 bars, 3 ATR stop",167,45.5,-0.77,-0.2,0.96,-0.88,-0.67,4/9,38.5,-128.0
+eurusd,overlap,26 Classic Keltner,with H4 trend,2 bars,16,43.8,7.83,0.9,1.84,16.81,-3.71,5/8,26.3,125.0
+eurusd,overlap,26 Classic Keltner,with H4 trend,session end,16,37.5,2.6,0.2,1.2,15.39,-13.84,4/8,28.5,42.0
+eurusd,overlap,26 Classic Keltner,with H4 trend,"session end, 3 ATR stop",16,37.5,4.51,0.5,1.41,15.39,-9.47,4/8,26.6,72.0
+eurusd,all day,26 Classic Keltner,with H4 trend,4 bars,45,55.6,1.05,0.3,1.13,3.3,-1.53,5/9,17.5,47.0
+eurusd,all day,26 Classic Keltner,with H4 trend,12 bars,45,46.7,-3.58,-0.6,0.77,-2.9,-4.37,4/9,27.8,-161.0
+eurusd,all day,26 Classic Keltner,with H4 trend,24 bars,45,51.1,2.38,0.3,1.13,11.66,-8.23,3/9,38.3,107.0
+eurusd,all day,26 Classic Keltner,with H4 trend,"24 bars, 3 ATR stop",45,44.4,0.62,0.1,1.03,11.91,-12.28,3/9,37.4,28.0
+eurusd,overlap,27 Three amigos,raw,2 bars,241,45.6,-0.55,-0.4,0.93,-1.48,0.31,3/9,15.4,-133.0
+eurusd,overlap,27 Three amigos,raw,session end,228,47.8,-0.52,-0.3,0.95,-0.89,-0.19,6/9,20.4,-120.0
+eurusd,overlap,27 Three amigos,raw,"session end, 3 ATR stop",230,47.4,-1.22,-0.7,0.89,-1.94,-0.57,5/9,20.7,-281.0
+eurusd,all day,27 Three amigos,raw,4 bars,1796,46.8,-1.75,-3.8,0.77,-2.38,-1.03,1/9,13.6,-3135.0
+eurusd,all day,27 Three amigos,raw,12 bars,1217,48.9,-1.81,-1.7,0.87,-2.72,-0.82,3/9,26.5,-2209.0
+eurusd,all day,27 Three amigos,raw,24 bars,967,49.6,-0.55,-0.3,0.97,0.29,-1.49,4/9,37.0,-532.0
+eurusd,all day,27 Three amigos,raw,"24 bars, 3 ATR stop",1081,45.4,0.07,0.0,1.0,-0.37,0.55,4/9,35.2,72.0
+eurusd,overlap,27 Three amigos,with H4 trend,2 bars,46,26.1,-6.17,-2.6,0.37,-9.44,-2.6,1/9,13.1,-284.0
+eurusd,overlap,27 Three amigos,with H4 trend,session end,42,35.7,-5.61,-1.8,0.5,-5.96,-5.3,4/9,16.5,-236.0
+eurusd,overlap,27 Three amigos,with H4 trend,"session end, 3 ATR stop",42,35.7,-6.07,-1.9,0.48,-4.88,-7.15,4/9,16.9,-255.0
+eurusd,all day,27 Three amigos,with H4 trend,4 bars,395,47.1,-1.08,-1.2,0.85,-1.12,-1.03,3/9,12.9,-425.0
+eurusd,all day,27 Three amigos,with H4 trend,12 bars,308,45.5,-3.72,-1.9,0.74,-4.11,-3.31,2/9,25.3,-1146.0
+eurusd,all day,27 Three amigos,with H4 trend,24 bars,288,44.4,-4.23,-1.5,0.79,-4.21,-4.26,3/9,35.3,-1220.0
+eurusd,all day,27 Three amigos,with H4 trend,"24 bars, 3 ATR stop",304,39.8,-4.94,-2.1,0.74,-1.97,-8.0,1/9,33.1,-1502.0
+eurusd,overlap,28 Two amigos,raw,2 bars,3258,46.3,-1.29,-3.7,0.83,-1.06,-1.51,1/9,13.5,-4204.0
+eurusd,overlap,28 Two amigos,raw,session end,1783,48.2,-2.33,-3.1,0.81,-2.53,-2.14,2/9,21.8,-4150.0
+eurusd,overlap,28 Two amigos,raw,"session end, 3 ATR stop",2004,47.0,-2.05,-3.3,0.82,-2.19,-1.91,1/9,20.8,-4105.0
+eurusd,all day,28 Two amigos,raw,4 bars,8061,43.9,-1.53,-6.3,0.81,-1.67,-1.39,0/9,14.3,-12303.0
+eurusd,all day,28 Two amigos,raw,12 bars,3359,46.6,-1.88,-3.1,0.86,-2.04,-1.73,1/9,25.4,-6319.0
+eurusd,all day,28 Two amigos,raw,24 bars,1865,47.9,-2.37,-2.0,0.88,-3.05,-1.72,3/9,37.7,-4421.0
+eurusd,all day,28 Two amigos,raw,"24 bars, 3 ATR stop",2214,45.3,-1.79,-1.9,0.91,-2.2,-1.39,1/9,36.1,-3960.0
+eurusd,overlap,28 Two amigos,with H4 trend,2 bars,1932,45.4,-1.66,-3.5,0.79,-1.36,-1.94,1/9,14.2,-3210.0
+eurusd,overlap,28 Two amigos,with H4 trend,session end,1251,47.2,-2.71,-3.2,0.77,-2.86,-2.56,0/9,21.2,-3388.0
+eurusd,overlap,28 Two amigos,with H4 trend,"session end, 3 ATR stop",1297,46.0,-2.34,-3.1,0.79,-1.91,-2.75,1/9,20.4,-3039.0
+eurusd,all day,28 Two amigos,with H4 trend,4 bars,5490,43.6,-1.86,-6.3,0.78,-2.13,-1.6,0/9,14.7,-10194.0
+eurusd,all day,28 Two amigos,with H4 trend,12 bars,2509,46.8,-1.91,-2.6,0.87,-2.65,-1.22,2/9,26.6,-4782.0
+eurusd,all day,28 Two amigos,with H4 trend,24 bars,1511,48.3,-1.99,-1.6,0.9,-2.84,-1.2,2/9,37.1,-3007.0
+eurusd,all day,28 Two amigos,with H4 trend,"24 bars, 3 ATR stop",1670,43.7,-2.78,-2.5,0.86,-3.09,-2.49,2/9,35.9,-4642.0
+eurusd,overlap,29 Pitter patter,raw,2 bars,695,48.5,-1.06,-1.3,0.86,-0.64,-1.73,3/9,14.7,-740.0
+eurusd,overlap,29 Pitter patter,raw,session end,677,47.7,-1.07,-1.1,0.88,-0.25,-2.34,4/9,17.3,-722.0
+eurusd,overlap,29 Pitter patter,raw,"session end, 3 ATR stop",684,47.2,-0.96,-1.0,0.89,-0.35,-1.91,4/9,17.1,-654.0
+eurusd,all day,29 Pitter patter,raw,4 bars,3020,48.3,-0.87,-2.2,0.89,-0.89,-0.84,1/9,14.6,-2618.0
+eurusd,all day,29 Pitter patter,raw,12 bars,2105,47.0,-0.83,-1.0,0.94,-0.16,-1.58,3/9,26.7,-1751.0
+eurusd,all day,29 Pitter patter,raw,24 bars,1442,48.5,-0.05,-0.0,1.0,0.4,-0.57,4/9,37.3,-73.0
+eurusd,all day,29 Pitter patter,raw,"24 bars, 3 ATR stop",1671,43.9,-2.57,-2.4,0.87,-2.43,-2.71,2/9,36.3,-4287.0
+eurusd,overlap,29 Pitter patter,with H4 trend,2 bars,335,46.9,-1.89,-1.8,0.76,-2.25,-1.31,3/9,13.8,-634.0
+eurusd,overlap,29 Pitter patter,with H4 trend,session end,332,43.7,-2.87,-2.2,0.7,-2.63,-3.25,3/9,16.2,-952.0
+eurusd,overlap,29 Pitter patter,with H4 trend,"session end, 3 ATR stop",336,42.9,-2.82,-2.3,0.7,-2.82,-2.82,4/9,16.0,-947.0
+eurusd,all day,29 Pitter patter,with H4 trend,4 bars,1578,47.9,-1.51,-2.8,0.81,-1.32,-1.72,2/9,14.2,-2385.0
+eurusd,all day,29 Pitter patter,with H4 trend,12 bars,1288,46.1,-2.04,-2.0,0.85,-1.73,-2.38,1/9,25.7,-2628.0
+eurusd,all day,29 Pitter patter,with H4 trend,24 bars,1003,48.2,-2.06,-1.3,0.9,-1.97,-2.14,2/9,38.2,-2062.0
+eurusd,all day,29 Pitter patter,with H4 trend,"24 bars, 3 ATR stop",1137,43.3,-2.83,-2.1,0.86,-3.81,-1.77,3/9,36.6,-3222.0
+eurusd,overlap,30 Pitter patter 2,raw,2 bars,68,48.5,-1.01,-0.3,0.89,2.18,-4.02,3/9,17.6,-69.0
+eurusd,overlap,30 Pitter patter 2,raw,session end,68,50.0,1.77,0.6,1.2,3.62,0.02,4/9,19.8,120.0
+eurusd,overlap,30 Pitter patter 2,raw,"session end, 3 ATR stop",68,50.0,2.32,0.8,1.27,4.84,-0.06,4/9,19.3,158.0
+eurusd,all day,30 Pitter patter 2,raw,4 bars,589,46.3,-1.27,-1.5,0.83,-2.15,-0.35,3/9,13.6,-749.0
+eurusd,all day,30 Pitter patter 2,raw,12 bars,547,51.0,1.07,0.7,1.09,-0.89,3.11,4/9,26.0,587.0
+eurusd,all day,30 Pitter patter 2,raw,24 bars,497,50.7,3.01,1.3,1.17,2.31,3.71,5/9,37.8,1493.0
+eurusd,all day,30 Pitter patter 2,raw,"24 bars, 3 ATR stop",513,45.2,0.26,0.1,1.01,0.46,0.05,5/9,37.0,131.0
+eurusd,overlap,30 Pitter patter 2,with H4 trend,2 bars,27,37.0,-2.89,-0.6,0.71,1.54,-8.42,3/8,17.0,-78.0
+eurusd,overlap,30 Pitter patter 2,with H4 trend,session end,27,33.3,-3.42,-0.7,0.69,1.17,-9.16,3/8,18.1,-92.0
+eurusd,overlap,30 Pitter patter 2,with H4 trend,"session end, 3 ATR stop",27,33.3,-1.93,-0.5,0.79,3.85,-9.16,3/8,16.6,-52.0
+eurusd,all day,30 Pitter patter 2,with H4 trend,4 bars,283,45.9,-1.3,-1.2,0.82,-2.11,-0.49,3/9,13.2,-369.0
+eurusd,all day,30 Pitter patter 2,with H4 trend,12 bars,271,51.3,1.08,0.5,1.09,-1.16,3.41,4/9,24.9,294.0
+eurusd,all day,30 Pitter patter 2,with H4 trend,24 bars,262,48.9,0.67,0.2,1.04,-0.93,2.29,4/9,37.2,175.0
+eurusd,all day,30 Pitter patter 2,with H4 trend,"24 bars, 3 ATR stop",267,44.9,-1.11,-0.4,0.94,-1.25,-0.98,4/9,35.1,-297.0
+eurusd,overlap,31 Closing pattern only,raw,2 bars,762,45.7,-1.66,-2.3,0.8,-1.11,-2.18,2/9,14.6,-1263.0
+eurusd,overlap,31 Closing pattern only,raw,session end,749,44.9,-2.11,-2.4,0.78,-1.58,-2.6,2/9,17.1,-1579.0
+eurusd,overlap,31 Closing pattern only,raw,"session end, 3 ATR stop",752,44.0,-2.35,-2.8,0.76,-1.73,-2.92,2/9,17.0,-1764.0
+eurusd,all day,31 Closing pattern only,raw,4 bars,3641,44.0,-2.16,-6.0,0.75,-1.72,-2.65,0/9,14.8,-7875.0
+eurusd,all day,31 Closing pattern only,raw,12 bars,2396,45.1,-2.9,-3.9,0.8,-2.42,-3.42,0/9,26.3,-6957.0
+eurusd,all day,31 Closing pattern only,raw,24 bars,1579,49.8,-0.07,-0.1,1.0,-0.27,0.15,3/9,37.4,-109.0
+eurusd,all day,31 Closing pattern only,raw,"24 bars, 3 ATR stop",1844,44.6,-1.79,-1.8,0.9,-1.86,-1.71,3/9,35.2,-3303.0
+eurusd,overlap,31 Closing pattern only,with H4 trend,2 bars,386,45.9,-1.83,-1.8,0.78,-1.12,-2.5,2/9,14.7,-706.0
+eurusd,overlap,31 Closing pattern only,with H4 trend,session end,384,44.3,-2.92,-2.4,0.71,-2.73,-3.11,1/9,16.9,-1123.0
+eurusd,overlap,31 Closing pattern only,with H4 trend,"session end, 3 ATR stop",384,43.8,-3.11,-2.6,0.69,-2.11,-4.05,1/9,16.8,-1193.0
+eurusd,all day,31 Closing pattern only,with H4 trend,4 bars,1928,43.9,-2.49,-4.9,0.72,-1.77,-3.24,0/9,15.0,-4801.0
+eurusd,all day,31 Closing pattern only,with H4 trend,12 bars,1507,44.3,-3.78,-4.0,0.75,-3.14,-4.43,1/9,26.5,-5691.0
+eurusd,all day,31 Closing pattern only,with H4 trend,24 bars,1146,48.6,-2.63,-1.8,0.87,-3.01,-2.25,1/9,37.9,-3016.0
+eurusd,all day,31 Closing pattern only,with H4 trend,"24 bars, 3 ATR stop",1275,42.4,-4.59,-3.7,0.77,-3.57,-5.6,0/9,36.0,-5856.0
+eurusd,overlap,32 Quick pullback,raw,2 bars,452,40.5,-3.46,-3.6,0.63,-3.23,-3.65,0/9,15.1,-1566.0
+eurusd,overlap,32 Quick pullback,raw,session end,439,41.9,-3.87,-3.3,0.65,-3.89,-3.85,1/9,18.1,-1698.0
+eurusd,overlap,32 Quick pullback,raw,"session end, 3 ATR stop",443,41.3,-3.68,-3.4,0.66,-3.53,-3.82,1/9,17.6,-1632.0
+eurusd,all day,32 Quick pullback,raw,4 bars,2210,43.1,-2.71,-5.9,0.69,-2.5,-2.91,0/9,14.8,-5994.0
+eurusd,all day,32 Quick pullback,raw,12 bars,1675,46.6,-3.33,-3.8,0.77,-3.65,-3.02,0/9,26.1,-5585.0
+eurusd,all day,32 Quick pullback,raw,24 bars,1231,47.9,-2.44,-1.7,0.88,-2.01,-2.85,2/9,37.5,-3008.0
+eurusd,all day,32 Quick pullback,raw,"24 bars, 3 ATR stop",1390,41.8,-3.87,-3.3,0.8,-2.73,-4.94,1/9,35.6,-5374.0
+eurusd,overlap,32 Quick pullback,with H4 trend,2 bars,240,39.2,-4.2,-3.2,0.56,-4.84,-3.72,0/9,14.6,-1007.0
+eurusd,overlap,32 Quick pullback,with H4 trend,session end,236,42.8,-4.23,-2.7,0.62,-5.68,-3.15,1/9,17.9,-999.0
+eurusd,overlap,32 Quick pullback,with H4 trend,"session end, 3 ATR stop",236,42.8,-3.47,-2.3,0.66,-4.18,-2.94,2/9,17.2,-819.0
+eurusd,all day,32 Quick pullback,with H4 trend,4 bars,1188,43.2,-2.95,-5.0,0.66,-2.39,-3.47,0/9,14.5,-3508.0
+eurusd,all day,32 Quick pullback,with H4 trend,12 bars,1015,45.3,-3.82,-3.4,0.74,-4.15,-3.51,0/9,26.1,-3876.0
+eurusd,all day,32 Quick pullback,with H4 trend,24 bars,833,46.0,-5.38,-3.0,0.76,-7.21,-3.73,1/9,38.8,-4482.0
+eurusd,all day,32 Quick pullback,with H4 trend,"24 bars, 3 ATR stop",894,41.8,-4.25,-3.0,0.78,-4.76,-3.79,1/9,34.9,-3796.0
+eurusd,overlap,33 Closing pattern only II,raw,2 bars,316,51.6,-0.33,-0.3,0.95,-0.53,-0.09,4/9,14.0,-106.0
+eurusd,overlap,33 Closing pattern only II,raw,session end,314,50.0,-0.9,-0.7,0.89,-1.86,0.34,5/9,15.8,-283.0
+eurusd,overlap,33 Closing pattern only II,raw,"session end, 3 ATR stop",314,49.4,-1.31,-1.1,0.85,-2.12,-0.27,4/9,16.0,-411.0
+eurusd,all day,33 Closing pattern only II,raw,4 bars,1665,44.4,-1.23,-2.3,0.84,-0.25,-2.18,3/9,14.4,-2048.0
+eurusd,all day,33 Closing pattern only II,raw,12 bars,1340,49.6,-0.72,-0.7,0.95,-0.47,-0.96,5/9,25.9,-959.0
+eurusd,all day,33 Closing pattern only II,raw,24 bars,1051,48.6,-1.03,-0.7,0.95,-2.63,0.61,3/9,37.8,-1085.0
+eurusd,all day,33 Closing pattern only II,raw,"24 bars, 3 ATR stop",1159,44.1,-2.62,-2.0,0.87,-3.86,-1.43,2/9,36.2,-3040.0
+eurusd,overlap,33 Closing pattern only II,with H4 trend,2 bars,145,50.3,-0.05,-0.0,0.99,-2.06,2.57,4/9,15.8,-7.0
+eurusd,overlap,33 Closing pattern only II,with H4 trend,session end,145,50.3,-0.38,-0.2,0.96,-3.09,3.15,5/9,17.5,-55.0
+eurusd,overlap,33 Closing pattern only II,with H4 trend,"session end, 3 ATR stop",145,49.7,-0.72,-0.4,0.92,-2.95,2.18,4/9,17.5,-105.0
+eurusd,all day,33 Closing pattern only II,with H4 trend,4 bars,872,45.8,-0.89,-1.2,0.88,0.8,-2.39,1/9,14.2,-777.0
+eurusd,all day,33 Closing pattern only II,with H4 trend,12 bars,777,49.3,-0.76,-0.6,0.94,-0.91,-0.64,5/9,25.6,-594.0
+eurusd,all day,33 Closing pattern only II,with H4 trend,24 bars,666,47.9,-0.9,-0.5,0.95,-2.11,0.21,2/9,37.9,-601.0
+eurusd,all day,33 Closing pattern only II,with H4 trend,"24 bars, 3 ATR stop",711,43.5,-2.0,-1.2,0.9,-3.56,-0.63,2/9,36.3,-1422.0
+eurusd,overlap,34 Breakdown dead ahead,raw,2 bars,345,49.0,0.71,0.4,1.07,-0.54,2.51,6/9,20.7,244.0
+eurusd,overlap,34 Breakdown dead ahead,raw,session end,345,44.9,-1.66,-0.8,0.88,-2.27,-0.77,3/9,26.1,-572.0
+eurusd,overlap,34 Breakdown dead ahead,raw,"session end, 3 ATR stop",345,34.2,-8.94,-4.8,0.5,-8.7,-9.28,0/9,26.3,-3084.0
+eurusd,all day,34 Breakdown dead ahead,raw,4 bars,1504,45.3,-0.35,-0.5,0.96,-1.04,0.44,3/9,18.1,-532.0
+eurusd,all day,34 Breakdown dead ahead,raw,12 bars,1248,49.1,-0.14,-0.1,0.99,-1.97,1.93,6/9,30.6,-180.0
+eurusd,all day,34 Breakdown dead ahead,raw,24 bars,973,49.1,-1.21,-0.7,0.94,-3.8,1.63,3/9,38.5,-1177.0
+eurusd,all day,34 Breakdown dead ahead,raw,"24 bars, 3 ATR stop",1102,38.7,-4.7,-3.7,0.76,-7.25,-1.88,0/9,34.7,-5185.0
+eurusd,overlap,34 Breakdown dead ahead,with H4 trend,2 bars,155,50.3,-0.56,-0.2,0.95,1.2,-3.08,4/9,21.5,-87.0
+eurusd,overlap,34 Breakdown dead ahead,with H4 trend,session end,155,44.5,-2.73,-0.8,0.82,-0.24,-6.28,4/9,27.8,-424.0
+eurusd,overlap,34 Breakdown dead ahead,with H4 trend,"session end, 3 ATR stop",155,35.5,-9.89,-3.5,0.46,-8.86,-11.35,0/9,26.5,-1532.0
+eurusd,all day,34 Breakdown dead ahead,with H4 trend,4 bars,734,43.9,-1.53,-1.4,0.85,-1.57,-1.47,3/9,18.6,-1121.0
+eurusd,all day,34 Breakdown dead ahead,with H4 trend,12 bars,694,47.1,-1.22,-0.7,0.93,-1.74,-0.64,5/9,32.4,-848.0
+eurusd,all day,34 Breakdown dead ahead,with H4 trend,24 bars,582,50.7,-1.19,-0.6,0.94,-0.87,-1.54,3/9,38.7,-690.0
+eurusd,all day,34 Breakdown dead ahead,with H4 trend,"24 bars, 3 ATR stop",647,39.7,-5.15,-3.0,0.74,-6.48,-3.64,1/9,34.7,-3332.0
+eurusd,overlap,35 CCI,raw,2 bars,1908,45.5,-1.47,-3.2,0.8,-1.11,-1.82,1/9,13.5,-2803.0
+eurusd,overlap,35 CCI,raw,session end,1267,45.9,-1.0,-1.2,0.9,-0.39,-1.6,3/9,19.7,-1264.0
+eurusd,overlap,35 CCI,raw,"session end, 3 ATR stop",1386,45.5,-1.01,-1.4,0.9,-0.54,-1.47,3/9,19.3,-1399.0
+eurusd,all day,35 CCI,raw,4 bars,4279,46.4,-1.01,-3.0,0.87,-0.4,-1.62,2/9,14.5,-4334.0
+eurusd,all day,35 CCI,raw,12 bars,2440,47.6,-0.71,-1.0,0.95,0.17,-1.57,2/9,25.7,-1732.0
+eurusd,all day,35 CCI,raw,24 bars,1681,47.8,-1.06,-0.9,0.94,-0.94,-1.17,3/9,37.1,-1776.0
+eurusd,all day,35 CCI,raw,"24 bars, 3 ATR stop",2090,43.9,-2.08,-2.1,0.89,-2.23,-1.93,2/9,35.5,-4339.0
+eurusd,overlap,35 CCI,with H4 trend,2 bars,787,45.2,-1.4,-1.9,0.81,-0.21,-2.48,2/9,13.4,-1099.0
+eurusd,overlap,35 CCI,with H4 trend,session end,545,46.1,-1.35,-1.0,0.87,0.5,-3.02,2/9,19.0,-736.0
+eurusd,overlap,35 CCI,with H4 trend,"session end, 3 ATR stop",596,45.6,-1.32,-1.1,0.87,0.4,-2.84,2/9,18.3,-789.0
+eurusd,all day,35 CCI,with H4 trend,4 bars,1796,47.2,-0.96,-1.8,0.87,0.43,-2.3,2/9,14.3,-1719.0
+eurusd,all day,35 CCI,with H4 trend,12 bars,1114,47.0,-0.92,-0.9,0.93,0.54,-2.37,4/9,24.8,-1028.0
+eurusd,all day,35 CCI,with H4 trend,24 bars,927,49.0,-1.1,-0.7,0.94,-0.24,-1.95,3/9,36.1,-1018.0
+eurusd,all day,35 CCI,with H4 trend,"24 bars, 3 ATR stop",1111,45.3,-1.93,-1.5,0.89,-0.68,-3.12,3/9,34.7,-2141.0
+eurusd,overlap,36 Big tail bars,raw,2 bars,1,,,,,,,,,
+eurusd,overlap,36 Big tail bars,raw,session end,1,,,,,,,,,
+eurusd,overlap,36 Big tail bars,raw,"session end, 3 ATR stop",1,,,,,,,,,
+eurusd,all day,36 Big tail bars,raw,4 bars,2,100.0,31.2,12.5,inf,33.7,28.7,2/2,31.9,62.0
+eurusd,all day,36 Big tail bars,raw,12 bars,2,50.0,21.05,0.7,6.26,50.1,-8.0,1/2,29.0,42.0
+eurusd,all day,36 Big tail bars,raw,24 bars,2,100.0,5.0,1.4,inf,1.5,8.5,2/2,5.7,10.0
+eurusd,all day,36 Big tail bars,raw,"24 bars, 3 ATR stop",2,100.0,5.0,1.4,inf,1.5,8.5,2/2,5.7,10.0
+eurusd,overlap,36 Big tail bars,with H4 trend,2 bars,1,,,,,,,,,
+eurusd,overlap,36 Big tail bars,with H4 trend,session end,1,,,,,,,,,
+eurusd,overlap,36 Big tail bars,with H4 trend,"session end, 3 ATR stop",1,,,,,,,,,
+eurusd,all day,36 Big tail bars,with H4 trend,4 bars,2,100.0,31.2,12.5,inf,33.7,28.7,2/2,31.9,62.0
+eurusd,all day,36 Big tail bars,with H4 trend,12 bars,2,50.0,21.05,0.7,6.26,50.1,-8.0,1/2,29.0,42.0
+eurusd,all day,36 Big tail bars,with H4 trend,24 bars,2,100.0,5.0,1.4,inf,1.5,8.5,2/2,5.7,10.0
+eurusd,all day,36 Big tail bars,with H4 trend,"24 bars, 3 ATR stop",2,100.0,5.0,1.4,inf,1.5,8.5,2/2,5.7,10.0
+eurusd,overlap,"37 New high, consecutive highs",raw,2 bars,1329,43.9,-2.37,-4.0,0.73,-2.77,-2.04,0/9,15.1,-3154.0
+eurusd,overlap,"37 New high, consecutive highs",raw,session end,1241,43.9,-2.19,-2.9,0.79,-2.38,-2.02,0/9,18.2,-2713.0
+eurusd,overlap,"37 New high, consecutive highs",raw,"session end, 3 ATR stop",1276,43.7,-1.93,-2.8,0.8,-2.2,-1.71,0/9,17.8,-2468.0
+eurusd,all day,"37 New high, consecutive highs",raw,4 bars,4161,43.7,-1.86,-4.9,0.79,-2.18,-1.54,0/9,16.2,-7728.0
+eurusd,all day,"37 New high, consecutive highs",raw,12 bars,2612,48.7,-1.38,-1.8,0.91,-1.67,-1.08,2/9,28.4,-3604.0
+eurusd,all day,"37 New high, consecutive highs",raw,24 bars,1709,49.8,-1.15,-0.9,0.94,-1.64,-0.66,2/9,38.1,-1965.0
+eurusd,all day,"37 New high, consecutive highs",raw,"24 bars, 3 ATR stop",2126,44.8,-0.48,-0.5,0.97,-1.11,0.15,4/9,35.9,-1024.0
+eurusd,overlap,"37 New high, consecutive highs",with H4 trend,2 bars,712,43.8,-2.95,-3.6,0.68,-3.6,-2.39,0/9,15.1,-2098.0
+eurusd,overlap,"37 New high, consecutive highs",with H4 trend,session end,675,44.0,-3.07,-3.1,0.71,-2.97,-3.14,0/9,18.1,-2069.0
+eurusd,overlap,"37 New high, consecutive highs",with H4 trend,"session end, 3 ATR stop",677,43.6,-2.93,-3.1,0.72,-2.95,-2.92,1/9,17.8,-1986.0
+eurusd,all day,"37 New high, consecutive highs",with H4 trend,4 bars,2346,44.2,-1.91,-3.8,0.79,-2.53,-1.3,1/9,16.6,-4488.0
+eurusd,all day,"37 New high, consecutive highs",with H4 trend,12 bars,1710,46.8,-2.0,-2.1,0.87,-2.31,-1.7,2/9,28.6,-3422.0
+eurusd,all day,"37 New high, consecutive highs",with H4 trend,24 bars,1267,49.6,-0.26,-0.2,0.99,-1.01,0.46,5/9,37.1,-335.0
+eurusd,all day,"37 New high, consecutive highs",with H4 trend,"24 bars, 3 ATR stop",1394,43.7,-1.44,-1.2,0.92,-1.23,-1.65,1/9,35.4,-2013.0
+eurusd,overlap,38 Awesome oscillator,raw,2 bars,1600,44.7,-1.8,-3.2,0.79,-1.44,-2.13,1/9,15.4,-2875.0
+eurusd,overlap,38 Awesome oscillator,raw,session end,1484,45.7,-2.06,-2.9,0.8,-1.89,-2.22,1/9,18.3,-3052.0
+eurusd,overlap,38 Awesome oscillator,raw,"session end, 3 ATR stop",1513,45.4,-1.65,-2.5,0.83,-1.57,-1.73,0/9,17.9,-2500.0
+eurusd,all day,38 Awesome oscillator,raw,4 bars,6275,45.1,-1.33,-4.8,0.83,-1.34,-1.31,1/9,14.4,-8323.0
+eurusd,all day,38 Awesome oscillator,raw,12 bars,3312,48.4,-1.6,-2.5,0.89,-1.51,-1.7,2/9,26.3,-5308.0
+eurusd,all day,38 Awesome oscillator,raw,24 bars,1935,48.3,-0.7,-0.6,0.96,-1.02,-0.38,5/9,38.3,-1353.0
+eurusd,all day,38 Awesome oscillator,raw,"24 bars, 3 ATR stop",2302,42.9,-1.68,-1.8,0.91,-1.75,-1.61,2/9,35.3,-3861.0
+eurusd,overlap,38 Awesome oscillator,with H4 trend,2 bars,907,46.0,-1.69,-2.3,0.8,-1.01,-2.31,0/9,14.9,-1535.0
+eurusd,overlap,38 Awesome oscillator,with H4 trend,session end,880,46.6,-1.76,-2.0,0.81,-1.45,-2.05,1/9,17.2,-1552.0
+eurusd,overlap,38 Awesome oscillator,with H4 trend,"session end, 3 ATR stop",895,46.3,-1.7,-2.0,0.82,-1.14,-2.21,2/9,17.0,-1519.0
+eurusd,all day,38 Awesome oscillator,with H4 trend,4 bars,3999,44.4,-1.9,-5.5,0.77,-1.49,-2.3,0/9,14.5,-7600.0
+eurusd,all day,38 Awesome oscillator,with H4 trend,12 bars,2619,46.0,-2.24,-3.1,0.84,-2.12,-2.36,2/9,26.4,-5867.0
+eurusd,all day,38 Awesome oscillator,with H4 trend,24 bars,1665,47.0,-2.73,-2.2,0.87,-3.33,-2.15,1/9,38.5,-4550.0
+eurusd,all day,38 Awesome oscillator,with H4 trend,"24 bars, 3 ATR stop",1986,41.2,-3.26,-3.2,0.83,-3.25,-3.27,0/9,35.8,-6474.0
+eurusd,overlap,39 Second verse,raw,2 bars,217,44.7,-2.09,-1.7,0.73,-2.12,-2.05,2/9,13.5,-453.0
+eurusd,overlap,39 Second verse,raw,session end,215,43.7,-1.99,-1.4,0.77,-2.43,-1.61,3/9,14.9,-427.0
+eurusd,overlap,39 Second verse,raw,"session end, 3 ATR stop",215,42.8,-2.29,-1.7,0.73,-2.25,-2.33,2/9,14.9,-493.0
+eurusd,all day,39 Second verse,raw,4 bars,965,44.2,-2.37,-3.3,0.73,-3.59,-1.03,1/9,15.1,-2288.0
+eurusd,all day,39 Second verse,raw,12 bars,859,45.5,-3.54,-2.8,0.77,-5.21,-1.72,3/9,26.7,-3043.0
+eurusd,all day,39 Second verse,raw,24 bars,713,47.7,-3.53,-1.9,0.82,-5.19,-1.76,3/9,36.7,-2519.0
+eurusd,all day,39 Second verse,raw,"24 bars, 3 ATR stop",741,42.6,-3.76,-2.4,0.8,-3.99,-3.5,2/9,34.6,-2783.0
+eurusd,overlap,39 Second verse,with H4 trend,2 bars,96,41.7,-3.42,-1.7,0.62,-2.14,-4.3,3/9,14.3,-328.0
+eurusd,overlap,39 Second verse,with H4 trend,session end,96,44.8,-2.26,-1.0,0.74,-0.13,-3.72,3/9,15.3,-217.0
+eurusd,overlap,39 Second verse,with H4 trend,"session end, 3 ATR stop",96,43.8,-2.26,-1.1,0.74,0.77,-4.33,3/9,14.9,-217.0
+eurusd,all day,39 Second verse,with H4 trend,4 bars,464,44.6,-2.25,-2.3,0.74,-3.84,-0.56,1/9,15.2,-1046.0
+eurusd,all day,39 Second verse,with H4 trend,12 bars,413,44.3,-4.05,-2.3,0.73,-4.59,-3.47,2/9,26.2,-1673.0
+eurusd,all day,39 Second verse,with H4 trend,24 bars,355,48.2,-2.79,-1.1,0.86,-2.33,-3.25,5/9,37.3,-989.0
+eurusd,all day,39 Second verse,with H4 trend,"24 bars, 3 ATR stop",366,42.6,-3.01,-1.4,0.84,-1.57,-4.47,3/9,35.0,-1103.0
+eurusd,overlap,41 Filtered entry,raw,2 bars,958,44.2,-2.4,-3.5,0.72,-2.66,-2.18,0/9,14.8,-2301.0
+eurusd,overlap,41 Filtered entry,raw,session end,841,42.9,-2.51,-2.8,0.76,-2.59,-2.43,2/9,18.5,-2108.0
+eurusd,overlap,41 Filtered entry,raw,"session end, 3 ATR stop",878,42.4,-2.58,-3.1,0.75,-2.71,-2.47,0/9,18.2,-2266.0
+eurusd,all day,41 Filtered entry,raw,4 bars,2537,44.5,-1.6,-3.5,0.82,-2.02,-1.17,1/9,16.0,-4057.0
+eurusd,all day,41 Filtered entry,raw,12 bars,1534,46.2,-1.87,-2.0,0.87,-2.04,-1.7,2/9,26.5,-2874.0
+eurusd,all day,41 Filtered entry,raw,24 bars,1095,47.9,-0.69,-0.5,0.96,-1.61,0.31,4/9,37.3,-756.0
+eurusd,all day,41 Filtered entry,raw,"24 bars, 3 ATR stop",1431,42.6,-2.4,-2.1,0.87,-3.21,-1.57,3/9,35.3,-3428.0
+eurusd,overlap,41 Filtered entry,with H4 trend,2 bars,553,42.9,-3.17,-3.4,0.66,-2.76,-3.5,2/9,15.6,-1751.0
+eurusd,overlap,41 Filtered entry,with H4 trend,session end,491,41.8,-3.98,-3.3,0.66,-3.34,-4.51,0/9,19.2,-1953.0
+eurusd,overlap,41 Filtered entry,with H4 trend,"session end, 3 ATR stop",492,41.3,-3.71,-3.3,0.67,-2.8,-4.47,0/9,18.7,-1826.0
+eurusd,all day,41 Filtered entry,with H4 trend,4 bars,1484,43.9,-2.14,-3.3,0.77,-2.55,-1.72,2/9,16.6,-3178.0
+eurusd,all day,41 Filtered entry,with H4 trend,12 bars,988,45.2,-2.9,-2.5,0.81,-2.86,-2.95,2/9,27.4,-2870.0
+eurusd,all day,41 Filtered entry,with H4 trend,24 bars,805,47.7,-1.17,-0.7,0.94,-3.34,1.09,4/9,38.2,-939.0
+eurusd,all day,41 Filtered entry,with H4 trend,"24 bars, 3 ATR stop",849,43.2,-1.8,-1.2,0.91,-3.66,0.06,3/9,36.2,-1531.0
+eurusd,overlap,B1 The Ultimate,raw,2 bars,1951,50.0,-0.47,-0.9,0.94,-0.32,-0.65,5/9,15.2,-917.0
+eurusd,overlap,B1 The Ultimate,raw,session end,1726,49.3,-0.58,-0.9,0.94,-0.34,-0.88,4/9,19.0,-1007.0
+eurusd,overlap,B1 The Ultimate,raw,"session end, 3 ATR stop",1822,48.5,-0.55,-0.9,0.94,-0.37,-0.78,3/9,18.7,-1008.0
+eurusd,all day,B1 The Ultimate,raw,4 bars,7665,46.5,-0.78,-3.2,0.9,-0.75,-0.81,1/9,14.1,-5964.0
+eurusd,all day,B1 The Ultimate,raw,12 bars,3688,49.2,0.44,0.8,1.03,0.59,0.29,6/9,26.1,1637.0
+eurusd,all day,B1 The Ultimate,raw,24 bars,2058,52.1,2.64,2.4,1.15,1.71,3.54,8/9,38.1,5433.0
+eurusd,all day,B1 The Ultimate,raw,"24 bars, 3 ATR stop",2487,46.2,-0.06,-0.1,1.0,-0.63,0.53,4/9,36.1,-138.0
+eurusd,overlap,B1 The Ultimate,with H4 trend,2 bars,969,50.4,-1.05,-1.5,0.87,-0.84,-1.29,2/9,15.3,-1015.0
+eurusd,overlap,B1 The Ultimate,with H4 trend,session end,891,49.8,-1.17,-1.2,0.88,-0.55,-1.91,2/9,18.7,-1047.0
+eurusd,overlap,B1 The Ultimate,with H4 trend,"session end, 3 ATR stop",934,48.7,-1.11,-1.2,0.89,-0.58,-1.74,3/9,18.3,-1033.0
+eurusd,all day,B1 The Ultimate,with H4 trend,4 bars,4501,46.7,-0.91,-2.9,0.88,-1.09,-0.74,1/9,13.9,-4100.0
+eurusd,all day,B1 The Ultimate,with H4 trend,12 bars,2813,49.0,-0.21,-0.3,0.98,-0.14,-0.27,3/9,26.4,-590.0
+eurusd,all day,B1 The Ultimate,with H4 trend,24 bars,1789,48.7,-1.16,-1.0,0.94,-2.31,-0.05,3/9,38.2,-2067.0
+eurusd,all day,B1 The Ultimate,with H4 trend,"24 bars, 3 ATR stop",2150,44.6,-1.51,-1.6,0.92,-2.07,-0.96,2/9,36.0,-3245.0
+eurusd,overlap,"B2 Day of week, with a twist",raw,2 bars,1866,45.7,-1.62,-3.7,0.78,-0.94,-2.29,0/9,13.0,-3018.0
+eurusd,overlap,"B2 Day of week, with a twist",raw,session end,933,46.0,-1.13,-1.1,0.9,0.35,-2.61,2/9,22.4,-1053.0
+eurusd,overlap,"B2 Day of week, with a twist",raw,"session end, 3 ATR stop",1059,45.6,-1.15,-1.3,0.9,0.17,-2.57,3/9,21.3,-1214.0
+eurusd,all day,"B2 Day of week, with a twist",raw,4 bars,4204,44.8,-1.94,-6.2,0.76,-2.11,-1.81,0/9,14.0,-8169.0
+eurusd,all day,"B2 Day of week, with a twist",raw,12 bars,1869,48.5,-3.09,-3.8,0.78,-2.15,-4.02,2/9,25.2,-5769.0
+eurusd,all day,"B2 Day of week, with a twist",raw,24 bars,936,48.0,-3.03,-2.0,0.84,-3.0,-3.06,3/9,35.9,-2835.0
+eurusd,all day,"B2 Day of week, with a twist",raw,"24 bars, 3 ATR stop",1359,44.7,-2.55,-2.2,0.86,-2.68,-2.39,4/9,34.4,-3459.0
+eurusd,overlap,"B2 Day of week, with a twist",with H4 trend,2 bars,930,43.4,-3.02,-4.9,0.62,-2.87,-3.17,0/9,13.0,-2812.0
+eurusd,overlap,"B2 Day of week, with a twist",with H4 trend,session end,470,44.0,-4.32,-3.2,0.67,-4.51,-4.13,0/9,21.7,-2029.0
+eurusd,overlap,"B2 Day of week, with a twist",with H4 trend,"session end, 3 ATR stop",544,43.4,-3.59,-3.2,0.7,-3.32,-3.88,0/9,20.0,-1955.0
+eurusd,all day,"B2 Day of week, with a twist",with H4 trend,4 bars,2116,45.3,-2.04,-4.6,0.75,-2.78,-1.45,1/9,14.1,-4308.0
+eurusd,all day,"B2 Day of week, with a twist",with H4 trend,12 bars,968,47.5,-3.27,-3.0,0.77,-4.39,-2.21,2/9,24.8,-3169.0
+eurusd,all day,"B2 Day of week, with a twist",with H4 trend,24 bars,528,44.7,-6.05,-2.9,0.72,-7.88,-4.26,2/9,37.0,-3195.0
+eurusd,all day,"B2 Day of week, with a twist",with H4 trend,"24 bars, 3 ATR stop",750,42.1,-4.26,-2.8,0.78,-5.39,-2.98,1/9,34.5,-3195.0
+gbpusd,overlap,1 Go with the flow,raw,2 bars,4663,45.2,-1.71,-4.4,0.83,-1.56,-1.84,1/9,18.1,-7958.0
+gbpusd,overlap,1 Go with the flow,raw,session end,2336,47.9,-1.3,-1.4,0.92,-0.77,-1.79,2/9,31.5,-3037.0
+gbpusd,overlap,1 Go with the flow,raw,"session end, 3 ATR stop",2612,46.8,-1.46,-1.8,0.91,-0.86,-2.03,3/9,30.1,-3825.0
+gbpusd,all day,1 Go with the flow,raw,4 bars,11209,44.6,-2.47,-8.0,0.78,-2.62,-2.32,0/9,20.3,-27697.0
+gbpusd,all day,1 Go with the flow,raw,12 bars,4315,47.2,-3.55,-4.4,0.83,-4.05,-3.03,0/9,37.1,-15300.0
+gbpusd,all day,1 Go with the flow,raw,24 bars,2245,48.5,-2.41,-1.4,0.92,-2.97,-1.84,4/9,54.9,-5411.0
+gbpusd,all day,1 Go with the flow,raw,"24 bars, 3 ATR stop",2734,44.1,-1.86,-1.4,0.93,-2.33,-1.39,5/9,52.3,-5076.0
+gbpusd,overlap,1 Go with the flow,with H4 trend,2 bars,2874,46.2,-1.37,-2.5,0.88,-1.06,-1.66,0/9,20.6,-3930.0
+gbpusd,overlap,1 Go with the flow,with H4 trend,session end,2207,49.4,-0.41,-0.5,0.97,-0.23,-0.58,2/9,28.0,-902.0
+gbpusd,overlap,1 Go with the flow,with H4 trend,"session end, 3 ATR stop",2274,49.0,-0.42,-0.5,0.97,0.05,-0.88,2/9,27.5,-959.0
+gbpusd,all day,1 Go with the flow,with H4 trend,4 bars,9425,43.5,-2.7,-8.4,0.77,-2.91,-2.5,0/9,20.5,-25434.0
+gbpusd,all day,1 Go with the flow,with H4 trend,12 bars,4012,47.5,-2.0,-2.3,0.9,-2.63,-1.38,1/9,37.3,-8020.0
+gbpusd,all day,1 Go with the flow,with H4 trend,24 bars,2154,48.4,-1.87,-1.1,0.93,-2.51,-1.23,2/9,54.3,-4017.0
+gbpusd,all day,1 Go with the flow,with H4 trend,"24 bars, 3 ATR stop",2556,44.6,-1.23,-0.9,0.95,-1.86,-0.6,2/9,51.9,-3133.0
+gbpusd,overlap,2 Everyone loves Friday,raw,2 bars,375,46.9,0.37,0.2,1.03,-0.79,1.39,5/9,23.6,140.0
+gbpusd,overlap,2 Everyone loves Friday,raw,session end,328,48.8,1.27,0.6,1.1,0.67,1.81,6/9,27.9,416.0
+gbpusd,overlap,2 Everyone loves Friday,raw,"session end, 3 ATR stop",337,48.4,1.51,0.7,1.12,0.88,2.08,6/9,27.0,509.0
+gbpusd,all day,2 Everyone loves Friday,raw,4 bars,808,45.4,-2.05,-1.4,0.86,-3.44,-0.87,2/9,27.1,-1657.0
+gbpusd,all day,2 Everyone loves Friday,raw,12 bars,500,51.6,1.27,0.5,1.06,-2.43,4.51,7/9,42.8,636.0
+gbpusd,all day,2 Everyone loves Friday,raw,24 bars,446,51.3,2.76,0.8,1.1,-0.01,5.19,4/9,55.4,1232.0
+gbpusd,all day,2 Everyone loves Friday,raw,"24 bars, 3 ATR stop",555,45.0,-0.42,-0.1,0.98,-3.17,2.09,4/9,51.5,-232.0
+gbpusd,overlap,2 Everyone loves Friday,with H4 trend,2 bars,221,46.6,0.74,0.3,1.07,0.7,0.78,5/9,23.1,163.0
+gbpusd,overlap,2 Everyone loves Friday,with H4 trend,session end,187,49.2,2.67,0.9,1.21,3.97,1.44,5/9,27.6,500.0
+gbpusd,overlap,2 Everyone loves Friday,with H4 trend,"session end, 3 ATR stop",188,48.9,2.93,1.1,1.24,3.82,2.07,5/9,27.0,550.0
+gbpusd,all day,2 Everyone loves Friday,with H4 trend,4 bars,490,45.3,-2.28,-1.1,0.85,-3.59,-1.1,3/9,27.3,-1118.0
+gbpusd,all day,2 Everyone loves Friday,with H4 trend,12 bars,335,49.0,0.43,0.1,1.02,-1.99,2.68,5/9,43.6,143.0
+gbpusd,all day,2 Everyone loves Friday,with H4 trend,24 bars,310,49.7,0.91,0.2,1.03,-2.44,4.05,4/9,55.7,282.0
+gbpusd,all day,2 Everyone loves Friday,with H4 trend,"24 bars, 3 ATR stop",329,43.8,-1.07,-0.3,0.96,-5.01,2.7,5/9,52.6,-353.0
+gbpusd,overlap,3 Books can be great,raw,2 bars,762,46.9,-0.86,-0.8,0.92,1.41,-3.08,2/9,21.1,-659.0
+gbpusd,overlap,3 Books can be great,raw,session end,755,48.3,-0.3,-0.3,0.97,2.15,-2.72,4/9,23.1,-224.0
+gbpusd,overlap,3 Books can be great,raw,"session end, 3 ATR stop",757,47.8,-1.18,-1.0,0.9,1.78,-4.12,3/9,23.6,-895.0
+gbpusd,all day,3 Books can be great,raw,4 bars,4360,44.5,-2.42,-4.8,0.78,-3.21,-1.62,0/9,19.8,-10547.0
+gbpusd,all day,3 Books can be great,raw,12 bars,2689,46.4,-3.16,-3.0,0.84,-3.8,-2.52,3/9,37.0,-8508.0
+gbpusd,all day,3 Books can be great,raw,24 bars,1697,47.5,-3.85,-2.1,0.86,-6.02,-1.66,4/9,52.9,-6532.0
+gbpusd,all day,3 Books can be great,raw,"24 bars, 3 ATR stop",1958,40.9,-6.55,-4.5,0.77,-7.06,-6.04,0/9,50.2,-12829.0
+gbpusd,overlap,3 Books can be great,with H4 trend,2 bars,426,46.7,0.25,0.2,1.02,0.84,-0.34,5/9,20.6,106.0
+gbpusd,overlap,3 Books can be great,with H4 trend,session end,426,49.8,1.06,0.7,1.1,1.25,0.87,6/9,22.4,452.0
+gbpusd,overlap,3 Books can be great,with H4 trend,"session end, 3 ATR stop",427,49.2,0.28,0.2,1.02,0.87,-0.32,7/9,22.8,118.0
+gbpusd,all day,3 Books can be great,with H4 trend,4 bars,2568,43.9,-3.08,-4.3,0.73,-4.14,-2.03,0/9,19.9,-7902.0
+gbpusd,all day,3 Books can be great,with H4 trend,12 bars,2093,47.5,-2.38,-2.0,0.88,-2.73,-2.01,2/9,37.4,-4973.0
+gbpusd,all day,3 Books can be great,with H4 trend,24 bars,1452,49.1,-1.96,-1.0,0.93,-3.07,-0.83,4/9,53.4,-2839.0
+gbpusd,all day,3 Books can be great,with H4 trend,"24 bars, 3 ATR stop",1587,42.5,-4.57,-2.9,0.83,-4.88,-4.25,1/9,50.6,-7249.0
+gbpusd,overlap,4 Breakout with a twist,raw,2 bars,843,46.7,1.16,1.2,1.12,2.3,-0.02,6/9,20.0,974.0
+gbpusd,overlap,4 Breakout with a twist,raw,session end,745,47.8,-0.18,-0.1,0.99,1.52,-1.89,6/9,27.2,-131.0
+gbpusd,overlap,4 Breakout with a twist,raw,"session end, 3 ATR stop",779,47.0,-0.1,-0.1,0.99,1.63,-1.9,5/9,26.8,-75.0
+gbpusd,all day,4 Breakout with a twist,raw,4 bars,2719,46.1,-1.23,-2.0,0.9,-1.65,-0.72,2/9,22.1,-3332.0
+gbpusd,all day,4 Breakout with a twist,raw,12 bars,1497,47.8,-0.69,-0.5,0.97,-1.25,-0.03,4/9,39.9,-1032.0
+gbpusd,all day,4 Breakout with a twist,raw,24 bars,1060,51.0,-0.59,-0.3,0.98,-1.15,0.11,4/9,54.2,-628.0
+gbpusd,all day,4 Breakout with a twist,raw,"24 bars, 3 ATR stop",1346,44.0,-0.67,-0.4,0.97,-0.51,-0.85,4/9,50.6,-895.0
+gbpusd,overlap,4 Breakout with a twist,with H4 trend,2 bars,456,48.0,1.16,0.8,1.11,2.99,-0.88,5/9,21.5,528.0
+gbpusd,overlap,4 Breakout with a twist,with H4 trend,session end,423,48.0,0.43,0.2,1.03,4.62,-4.06,5/9,27.8,184.0
+gbpusd,overlap,4 Breakout with a twist,with H4 trend,"session end, 3 ATR stop",429,46.6,-0.36,-0.2,0.97,3.23,-4.2,5/9,27.7,-152.0
+gbpusd,all day,4 Breakout with a twist,with H4 trend,4 bars,1582,45.1,-1.75,-2.1,0.86,-2.36,-1.08,1/9,23.1,-2776.0
+gbpusd,all day,4 Breakout with a twist,with H4 trend,12 bars,1067,47.6,-1.87,-1.1,0.91,-3.75,0.16,3/9,40.7,-1995.0
+gbpusd,all day,4 Breakout with a twist,with H4 trend,24 bars,833,48.9,-2.22,-0.9,0.92,-2.35,-2.08,4/9,55.2,-1850.0
+gbpusd,all day,4 Breakout with a twist,with H4 trend,"24 bars, 3 ATR stop",932,42.9,-1.0,-0.5,0.96,0.4,-2.38,5/9,50.8,-930.0
+gbpusd,overlap,5 ATR based breakout,raw,2 bars,2675,44.8,-0.59,-1.1,0.94,-1.13,0.06,3/9,19.1,-1566.0
+gbpusd,overlap,5 ATR based breakout,raw,session end,2189,46.7,-0.94,-1.1,0.93,-1.48,-0.28,4/9,27.2,-2052.0
+gbpusd,overlap,5 ATR based breakout,raw,"session end, 3 ATR stop",2281,46.0,-0.91,-1.2,0.93,-1.43,-0.28,4/9,26.5,-2075.0
+gbpusd,all day,5 ATR based breakout,raw,4 bars,6019,45.8,-1.33,-2.8,0.9,-2.35,-0.09,2/9,24.6,-8022.0
+gbpusd,all day,5 ATR based breakout,raw,12 bars,3070,48.1,-0.98,-0.9,0.95,-2.2,0.54,3/9,41.0,-3009.0
+gbpusd,all day,5 ATR based breakout,raw,24 bars,2018,48.4,0.45,0.3,1.02,-1.84,3.33,5/9,54.3,907.0
+gbpusd,all day,5 ATR based breakout,raw,"24 bars, 3 ATR stop",2492,43.3,-1.02,-0.8,0.96,-3.39,1.87,2/9,49.8,-2544.0
+gbpusd,overlap,5 ATR based breakout,with H4 trend,2 bars,1762,45.4,-1.11,-1.7,0.89,-1.23,-0.98,1/9,19.8,-1950.0
+gbpusd,overlap,5 ATR based breakout,with H4 trend,session end,1657,46.6,-0.68,-0.8,0.95,-0.41,-0.97,3/9,25.3,-1130.0
+gbpusd,overlap,5 ATR based breakout,with H4 trend,"session end, 3 ATR stop",1692,45.9,-0.7,-0.8,0.94,-0.12,-1.33,3/9,24.7,-1193.0
+gbpusd,all day,5 ATR based breakout,with H4 trend,4 bars,4381,45.4,-2.66,-4.8,0.81,-2.97,-2.32,1/9,25.0,-11641.0
+gbpusd,all day,5 ATR based breakout,with H4 trend,12 bars,2572,47.2,-2.97,-2.5,0.87,-4.04,-1.86,3/9,42.6,-7634.0
+gbpusd,all day,5 ATR based breakout,with H4 trend,24 bars,1777,47.6,-2.89,-1.6,0.9,-4.68,-1.1,2/9,54.5,-5136.0
+gbpusd,all day,5 ATR based breakout,with H4 trend,"24 bars, 3 ATR stop",2139,42.1,-1.79,-1.2,0.93,-2.78,-0.77,2/9,51.6,-3836.0
+gbpusd,overlap,6 Percent ranker,raw,2 bars,1533,46.3,-1.52,-2.2,0.85,-1.93,-1.13,2/9,19.3,-2330.0
+gbpusd,overlap,6 Percent ranker,raw,session end,1128,47.5,-0.8,-0.7,0.94,-1.29,-0.31,3/9,27.5,-899.0
+gbpusd,overlap,6 Percent ranker,raw,"session end, 3 ATR stop",1183,47.3,-0.49,-0.5,0.96,-0.75,-0.24,5/9,26.8,-584.0
+gbpusd,all day,6 Percent ranker,raw,4 bars,3814,43.7,-3.16,-5.2,0.75,-3.13,-3.19,0/9,21.6,-12061.0
+gbpusd,all day,6 Percent ranker,raw,12 bars,2075,48.4,-2.14,-1.7,0.89,-1.92,-2.37,0/9,37.1,-4441.0
+gbpusd,all day,6 Percent ranker,raw,24 bars,1405,49.2,-3.11,-1.5,0.89,-4.06,-2.1,2/9,55.4,-4364.0
+gbpusd,all day,6 Percent ranker,raw,"24 bars, 3 ATR stop",1701,45.1,-2.17,-1.4,0.92,-1.5,-2.82,5/9,50.8,-3688.0
+gbpusd,overlap,6 Percent ranker,with H4 trend,2 bars,796,46.9,-1.64,-1.7,0.85,-0.84,-2.38,2/9,19.6,-1305.0
+gbpusd,overlap,6 Percent ranker,with H4 trend,session end,629,47.5,-0.76,-0.5,0.94,0.5,-2.03,4/9,26.2,-475.0
+gbpusd,overlap,6 Percent ranker,with H4 trend,"session end, 3 ATR stop",635,47.2,-0.73,-0.5,0.95,0.48,-1.93,4/9,26.0,-461.0
+gbpusd,all day,6 Percent ranker,with H4 trend,4 bars,2087,44.0,-2.96,-3.2,0.76,-2.93,-3.0,0/9,21.6,-6184.0
+gbpusd,all day,6 Percent ranker,with H4 trend,12 bars,1281,47.3,-3.45,-2.0,0.83,-2.78,-4.11,2/9,37.4,-4413.0
+gbpusd,all day,6 Percent ranker,with H4 trend,24 bars,971,49.5,-3.24,-1.2,0.89,-5.38,-1.15,2/9,56.6,-3151.0
+gbpusd,all day,6 Percent ranker,with H4 trend,"24 bars, 3 ATR stop",1040,45.6,-1.34,-0.7,0.95,-0.29,-2.34,3/9,50.3,-1388.0
+gbpusd,overlap,7 Intraday breakout,raw,2 bars,1269,45.4,-1.64,-2.0,0.86,-1.48,-1.78,2/9,21.1,-2076.0
+gbpusd,overlap,7 Intraday breakout,raw,session end,1269,46.0,-1.19,-1.4,0.89,-1.3,-1.08,4/9,21.4,-1508.0
+gbpusd,overlap,7 Intraday breakout,raw,"session end, 3 ATR stop",1269,45.5,-1.72,-2.0,0.85,-1.78,-1.67,2/9,21.7,-2188.0
+gbpusd,all day,7 Intraday breakout,raw,4 bars,1269,46.1,-2.63,-2.6,0.81,-2.35,-2.9,3/9,25.3,-3338.0
+gbpusd,all day,7 Intraday breakout,raw,12 bars,1269,45.8,-3.15,-2.3,0.82,-3.45,-2.87,3/9,32.5,-4002.0
+gbpusd,all day,7 Intraday breakout,raw,24 bars,835,49.6,-3.66,-1.3,0.88,-4.06,-3.27,3/9,54.9,-3054.0
+gbpusd,all day,7 Intraday breakout,raw,"24 bars, 3 ATR stop",945,45.7,-1.72,-0.8,0.94,-1.65,-1.79,3/9,51.5,-1625.0
+gbpusd,overlap,7 Intraday breakout,with H4 trend,2 bars,831,46.9,-1.25,-1.2,0.89,-0.14,-2.3,5/9,21.3,-1042.0
+gbpusd,overlap,7 Intraday breakout,with H4 trend,session end,831,47.7,-0.71,-0.7,0.94,0.2,-1.56,5/9,21.6,-587.0
+gbpusd,overlap,7 Intraday breakout,with H4 trend,"session end, 3 ATR stop",831,47.1,-1.15,-1.1,0.9,0.02,-2.25,3/9,21.9,-956.0
+gbpusd,all day,7 Intraday breakout,with H4 trend,4 bars,831,48.0,-1.74,-1.4,0.87,-0.28,-3.12,4/9,25.4,-1448.0
+gbpusd,all day,7 Intraday breakout,with H4 trend,12 bars,831,48.1,-1.53,-0.9,0.91,-1.13,-1.92,4/9,32.2,-1275.0
+gbpusd,all day,7 Intraday breakout,with H4 trend,24 bars,604,49.0,-3.31,-1.0,0.89,-2.09,-4.43,2/9,55.4,-2001.0
+gbpusd,all day,7 Intraday breakout,with H4 trend,"24 bars, 3 ATR stop",624,46.5,0.77,0.3,1.03,4.61,-2.63,3/9,51.0,481.0
+gbpusd,overlap,"8 Intraday breakout, expanding range",raw,2 bars,539,46.9,-0.88,-0.7,0.92,0.69,-2.34,4/9,21.5,-475.0
+gbpusd,overlap,"8 Intraday breakout, expanding range",raw,session end,539,47.3,-0.08,-0.1,0.99,0.92,-1.02,4/9,22.1,-45.0
+gbpusd,overlap,"8 Intraday breakout, expanding range",raw,"session end, 3 ATR stop",539,46.8,-0.83,-0.6,0.93,0.01,-1.61,3/9,22.7,-446.0
+gbpusd,all day,"8 Intraday breakout, expanding range",raw,4 bars,539,44.2,-1.84,-1.2,0.86,0.53,-4.04,3/9,24.3,-989.0
+gbpusd,all day,"8 Intraday breakout, expanding range",raw,12 bars,539,47.3,0.56,0.3,1.04,3.38,-2.07,3/9,32.0,301.0
+gbpusd,all day,"8 Intraday breakout, expanding range",raw,24 bars,447,44.1,-3.03,-0.8,0.89,-3.74,-2.35,2/9,54.2,-1355.0
+gbpusd,all day,"8 Intraday breakout, expanding range",raw,"24 bars, 3 ATR stop",468,43.2,-2.9,-0.9,0.89,-3.74,-2.09,1/9,51.6,-1358.0
+gbpusd,overlap,"8 Intraday breakout, expanding range",with H4 trend,2 bars,394,47.5,-1.28,-0.9,0.89,0.81,-3.24,3/9,21.8,-503.0
+gbpusd,overlap,"8 Intraday breakout, expanding range",with H4 trend,session end,394,48.0,-0.38,-0.2,0.97,1.0,-1.68,3/9,22.5,-150.0
+gbpusd,overlap,"8 Intraday breakout, expanding range",with H4 trend,"session end, 3 ATR stop",394,47.7,-0.65,-0.4,0.94,0.55,-1.77,3/9,22.7,-254.0
+gbpusd,all day,"8 Intraday breakout, expanding range",with H4 trend,4 bars,394,44.9,-1.54,-0.9,0.88,0.81,-3.75,3/9,25.0,-607.0
+gbpusd,all day,"8 Intraday breakout, expanding range",with H4 trend,12 bars,394,48.7,-0.36,-0.1,0.98,1.25,-1.87,3/9,32.0,-141.0
+gbpusd,all day,"8 Intraday breakout, expanding range",with H4 trend,24 bars,346,43.9,-4.4,-1.1,0.85,-6.83,-2.13,2/9,53.7,-1523.0
+gbpusd,all day,"8 Intraday breakout, expanding range",with H4 trend,"24 bars, 3 ATR stop",349,43.0,-2.38,-0.7,0.91,-4.47,-0.42,2/9,50.5,-831.0
+gbpusd,overlap,9 Day of week,raw,2 bars,290,47.2,-0.51,-0.3,0.95,-1.8,0.77,5/9,19.3,-147.0
+gbpusd,overlap,9 Day of week,raw,session end,290,47.2,-0.57,-0.4,0.94,-1.74,0.59,5/9,19.2,-165.0
+gbpusd,overlap,9 Day of week,raw,"session end, 3 ATR stop",290,46.9,-1.08,-0.7,0.9,-2.66,0.49,4/9,19.5,-312.0
+gbpusd,all day,9 Day of week,raw,4 bars,290,47.6,-2.64,-1.3,0.81,-4.54,-0.77,4/9,25.1,-767.0
+gbpusd,all day,9 Day of week,raw,12 bars,290,45.9,-2.47,-0.9,0.86,-4.01,-0.95,3/9,33.2,-717.0
+gbpusd,all day,9 Day of week,raw,24 bars,261,51.0,-0.07,-0.0,1.0,-1.11,1.21,5/9,51.8,-17.0
+gbpusd,all day,9 Day of week,raw,"24 bars, 3 ATR stop",289,48.4,0.19,0.1,1.01,-2.5,2.87,4/9,50.4,56.0
+gbpusd,overlap,9 Day of week,with H4 trend,2 bars,196,49.5,0.24,0.1,1.03,-0.81,1.22,5/9,19.1,46.0
+gbpusd,overlap,9 Day of week,with H4 trend,session end,196,49.5,0.05,0.0,1.01,-0.79,0.85,4/9,18.8,10.0
+gbpusd,overlap,9 Day of week,with H4 trend,"session end, 3 ATR stop",196,49.5,0.08,0.0,1.01,-0.83,0.94,4/9,18.8,16.0
+gbpusd,all day,9 Day of week,with H4 trend,4 bars,196,50.5,-1.0,-0.4,0.92,-1.42,-0.6,4/9,24.1,-195.0
+gbpusd,all day,9 Day of week,with H4 trend,12 bars,196,50.5,0.54,0.2,1.04,0.52,0.56,4/9,31.3,107.0
+gbpusd,all day,9 Day of week,with H4 trend,24 bars,192,52.1,3.25,0.7,1.14,3.72,2.8,5/9,49.8,625.0
+gbpusd,all day,9 Day of week,with H4 trend,"24 bars, 3 ATR stop",196,50.5,3.14,0.7,1.13,2.73,3.52,6/9,49.7,615.0
+gbpusd,overlap,10 Enhanced day of week,raw,2 bars,257,49.0,-0.08,-0.1,0.99,-3.01,2.74,5/9,19.6,-21.0
+gbpusd,overlap,10 Enhanced day of week,raw,session end,257,49.0,-0.1,-0.1,0.99,-2.85,2.54,5/9,19.5,-27.0
+gbpusd,overlap,10 Enhanced day of week,raw,"session end, 3 ATR stop",257,49.0,-0.22,-0.1,0.98,-2.97,2.43,5/9,19.6,-56.0
+gbpusd,all day,10 Enhanced day of week,raw,4 bars,257,49.8,-1.66,-0.8,0.88,-5.24,1.79,5/9,25.6,-426.0
+gbpusd,all day,10 Enhanced day of week,raw,12 bars,257,47.5,-1.19,-0.4,0.93,-3.78,1.31,3/9,33.6,-305.0
+gbpusd,all day,10 Enhanced day of week,raw,24 bars,237,50.6,-0.76,-0.2,0.97,-3.43,2.26,6/9,51.6,-181.0
+gbpusd,all day,10 Enhanced day of week,raw,"24 bars, 3 ATR stop",257,49.0,0.71,0.2,1.03,-2.79,4.07,4/9,49.5,181.0
+gbpusd,overlap,10 Enhanced day of week,with H4 trend,2 bars,174,51.1,0.82,0.4,1.09,-1.82,3.28,5/9,19.5,143.0
+gbpusd,overlap,10 Enhanced day of week,with H4 trend,session end,174,51.1,0.69,0.4,1.07,-1.64,2.86,4/9,19.1,119.0
+gbpusd,overlap,10 Enhanced day of week,with H4 trend,"session end, 3 ATR stop",174,51.1,0.72,0.4,1.08,-1.68,2.96,4/9,19.1,125.0
+gbpusd,all day,10 Enhanced day of week,with H4 trend,4 bars,174,53.4,0.74,0.3,1.06,-0.92,2.29,4/9,24.9,129.0
+gbpusd,all day,10 Enhanced day of week,with H4 trend,12 bars,174,52.9,2.59,0.8,1.18,2.07,3.08,5/9,31.9,450.0
+gbpusd,all day,10 Enhanced day of week,with H4 trend,24 bars,172,52.3,2.85,0.6,1.12,3.9,1.85,5/9,50.6,490.0
+gbpusd,all day,10 Enhanced day of week,with H4 trend,"24 bars, 3 ATR stop",174,51.1,3.76,0.8,1.16,3.4,4.1,5/9,49.6,654.0
+gbpusd,overlap,11 Not day of week,raw,2 bars,2148,45.0,-1.39,-2.3,0.86,-1.44,-1.34,3/9,18.9,-2984.0
+gbpusd,overlap,11 Not day of week,raw,session end,1332,47.6,-0.6,-0.5,0.96,-0.93,-0.26,5/9,29.9,-802.0
+gbpusd,overlap,11 Not day of week,raw,"session end, 3 ATR stop",1403,46.2,-1.66,-1.5,0.89,-1.66,-1.66,3/9,29.6,-2326.0
+gbpusd,all day,11 Not day of week,raw,4 bars,4669,44.1,-1.76,-3.5,0.85,-1.84,-1.67,1/9,22.3,-8205.0
+gbpusd,all day,11 Not day of week,raw,12 bars,2392,46.9,-2.28,-1.9,0.89,-3.45,-1.04,2/9,38.6,-5444.0
+gbpusd,all day,11 Not day of week,raw,24 bars,1541,50.3,-1.45,-0.7,0.95,-4.11,1.34,3/9,56.3,-2235.0
+gbpusd,all day,11 Not day of week,raw,"24 bars, 3 ATR stop",1833,42.9,-2.47,-1.6,0.91,-3.0,-1.93,2/9,51.1,-4534.0
+gbpusd,overlap,11 Not day of week,with H4 trend,2 bars,1427,44.5,-1.53,-2.0,0.85,-0.94,-2.15,4/9,19.0,-2186.0
+gbpusd,overlap,11 Not day of week,with H4 trend,session end,889,47.8,-0.61,-0.4,0.96,0.03,-1.31,4/9,30.1,-545.0
+gbpusd,overlap,11 Not day of week,with H4 trend,"session end, 3 ATR stop",927,46.1,-1.75,-1.3,0.89,-0.46,-3.15,3/9,29.9,-1622.0
+gbpusd,all day,11 Not day of week,with H4 trend,4 bars,3153,44.8,-1.79,-2.8,0.85,-2.39,-1.18,2/9,22.5,-5658.0
+gbpusd,all day,11 Not day of week,with H4 trend,12 bars,1656,47.4,-2.55,-1.7,0.88,-4.71,-0.29,2/9,38.3,-4224.0
+gbpusd,all day,11 Not day of week,with H4 trend,24 bars,1135,50.0,-2.29,-0.9,0.92,-5.87,1.44,3/9,56.5,-2595.0
+gbpusd,all day,11 Not day of week,with H4 trend,"24 bars, 3 ATR stop",1263,43.5,-2.37,-1.3,0.91,-3.95,-0.75,3/9,51.5,-2999.0
+gbpusd,overlap,12 RSI trigger,raw,2 bars,3766,45.1,-1.28,-2.9,0.87,-1.16,-1.39,0/9,18.6,-4820.0
+gbpusd,overlap,12 RSI trigger,raw,session end,2221,46.9,-0.42,-0.5,0.97,0.48,-1.27,4/9,30.2,-937.0
+gbpusd,overlap,12 RSI trigger,raw,"session end, 3 ATR stop",2385,46.3,-0.61,-0.8,0.96,0.35,-1.53,3/9,29.4,-1466.0
+gbpusd,all day,12 RSI trigger,raw,4 bars,10529,44.2,-2.14,-6.8,0.81,-2.24,-2.04,1/9,19.9,-22528.0
+gbpusd,all day,12 RSI trigger,raw,12 bars,4192,46.8,-3.21,-3.9,0.84,-3.37,-3.05,1/9,36.5,-13462.0
+gbpusd,all day,12 RSI trigger,raw,24 bars,2213,48.7,-0.17,-0.1,0.99,-0.75,0.41,4/9,54.0,-383.0
+gbpusd,all day,12 RSI trigger,raw,"24 bars, 3 ATR stop",2593,44.0,-0.63,-0.5,0.98,-1.58,0.29,3/9,52.2,-1639.0
+gbpusd,overlap,12 RSI trigger,with H4 trend,2 bars,2192,45.9,-1.25,-2.1,0.88,-1.1,-1.4,2/9,20.1,-2741.0
+gbpusd,overlap,12 RSI trigger,with H4 trend,session end,1794,47.5,-0.41,-0.5,0.97,0.69,-1.48,3/9,26.7,-736.0
+gbpusd,overlap,12 RSI trigger,with H4 trend,"session end, 3 ATR stop",1814,47.2,-0.43,-0.5,0.97,0.73,-1.56,4/9,26.5,-786.0
+gbpusd,all day,12 RSI trigger,with H4 trend,4 bars,7770,43.7,-2.2,-6.4,0.8,-1.86,-2.53,0/9,20.2,-17079.0
+gbpusd,all day,12 RSI trigger,with H4 trend,12 bars,3684,46.9,-2.25,-2.6,0.89,-2.17,-2.33,1/9,37.2,-8298.0
+gbpusd,all day,12 RSI trigger,with H4 trend,24 bars,2054,47.3,-3.88,-2.3,0.87,-4.95,-2.85,1/9,54.1,-7963.0
+gbpusd,all day,12 RSI trigger,with H4 trend,"24 bars, 3 ATR stop",2378,43.6,-1.93,-1.5,0.93,-2.76,-1.12,1/9,50.9,-4590.0
+gbpusd,overlap,13 MA cross with a twist,raw,2 bars,83,53.0,2.98,1.0,1.33,3.69,2.25,7/9,21.1,247.0
+gbpusd,overlap,13 MA cross with a twist,raw,session end,83,53.0,2.42,0.6,1.21,1.68,3.18,7/9,25.1,201.0
+gbpusd,overlap,13 MA cross with a twist,raw,"session end, 3 ATR stop",83,53.0,2.91,0.8,1.27,3.01,2.82,7/9,24.6,242.0
+gbpusd,all day,13 MA cross with a twist,raw,4 bars,653,42.9,-2.16,-2.0,0.8,-1.32,-2.98,3/9,18.9,-1408.0
+gbpusd,all day,13 MA cross with a twist,raw,12 bars,579,47.8,0.74,0.3,1.04,3.26,-1.91,5/9,36.7,431.0
+gbpusd,all day,13 MA cross with a twist,raw,24 bars,516,53.5,5.46,1.6,1.23,8.59,2.19,7/9,54.0,2819.0
+gbpusd,all day,13 MA cross with a twist,raw,"24 bars, 3 ATR stop",546,46.3,2.01,0.7,1.08,4.49,-0.45,6/9,50.3,1099.0
+gbpusd,overlap,13 MA cross with a twist,with H4 trend,2 bars,46,50.0,2.79,0.7,1.33,4.73,1.16,6/9,19.5,128.0
+gbpusd,overlap,13 MA cross with a twist,with H4 trend,session end,46,47.8,1.68,0.4,1.18,5.73,-1.73,4/9,20.8,77.0
+gbpusd,overlap,13 MA cross with a twist,with H4 trend,"session end, 3 ATR stop",46,47.8,1.39,0.3,1.14,5.1,-1.73,4/9,21.1,64.0
+gbpusd,all day,13 MA cross with a twist,with H4 trend,4 bars,305,42.0,-3.17,-1.9,0.72,1.63,-7.14,2/9,19.7,-968.0
+gbpusd,all day,13 MA cross with a twist,with H4 trend,12 bars,299,47.8,-0.89,-0.3,0.95,9.28,-9.26,4/9,36.1,-265.0
+gbpusd,all day,13 MA cross with a twist,with H4 trend,24 bars,282,49.3,-2.7,-0.7,0.9,6.55,-10.39,4/9,51.5,-762.0
+gbpusd,all day,13 MA cross with a twist,with H4 trend,"24 bars, 3 ATR stop",288,43.8,-2.24,-0.6,0.91,3.27,-6.84,2/9,48.4,-646.0
+gbpusd,overlap,14 Split week 1,raw,2 bars,1148,47.5,-1.34,-1.5,0.88,-1.36,-1.31,2/9,21.3,-1536.0
+gbpusd,overlap,14 Split week 1,raw,session end,996,48.6,-0.51,-0.4,0.96,0.51,-1.51,3/9,26.8,-512.0
+gbpusd,overlap,14 Split week 1,raw,"session end, 3 ATR stop",1026,48.0,-0.93,-0.8,0.93,-0.05,-1.8,4/9,26.8,-956.0
+gbpusd,all day,14 Split week 1,raw,4 bars,3096,45.0,-2.8,-4.3,0.79,-2.09,-3.51,0/9,23.9,-8672.0
+gbpusd,all day,14 Split week 1,raw,12 bars,1779,48.0,-0.83,-0.6,0.96,0.41,-2.01,3/9,43.4,-1479.0
+gbpusd,all day,14 Split week 1,raw,24 bars,1316,48.9,-3.13,-1.3,0.9,-3.39,-2.87,3/9,56.9,-4116.0
+gbpusd,all day,14 Split week 1,raw,"24 bars, 3 ATR stop",1664,43.9,-0.82,-0.5,0.97,-1.18,-0.47,3/9,52.5,-1371.0
+gbpusd,overlap,14 Split week 1,with H4 trend,2 bars,641,48.5,-1.0,-0.8,0.91,-0.04,-1.94,5/9,22.2,-640.0
+gbpusd,overlap,14 Split week 1,with H4 trend,session end,564,48.6,0.14,0.1,1.01,2.16,-1.88,3/9,26.9,79.0
+gbpusd,overlap,14 Split week 1,with H4 trend,"session end, 3 ATR stop",564,48.6,0.09,0.1,1.01,2.2,-2.01,4/9,27.0,52.0
+gbpusd,all day,14 Split week 1,with H4 trend,4 bars,1808,44.9,-4.07,-4.4,0.72,-3.23,-4.93,0/9,25.1,-7362.0
+gbpusd,all day,14 Split week 1,with H4 trend,12 bars,1236,48.5,-2.01,-1.2,0.91,-0.98,-3.04,2/9,42.5,-2487.0
+gbpusd,all day,14 Split week 1,with H4 trend,24 bars,955,49.0,-4.25,-1.4,0.87,-5.18,-3.37,2/9,60.0,-4062.0
+gbpusd,all day,14 Split week 1,with H4 trend,"24 bars, 3 ATR stop",1049,43.9,-1.59,-0.7,0.94,0.15,-3.27,2/9,53.1,-1669.0
+gbpusd,overlap,15 Split week 2,raw,2 bars,772,46.6,-0.78,-0.8,0.93,-0.55,-1.0,3/9,20.4,-603.0
+gbpusd,overlap,15 Split week 2,raw,session end,675,48.1,-0.68,-0.5,0.95,-1.74,0.34,4/9,24.9,-462.0
+gbpusd,overlap,15 Split week 2,raw,"session end, 3 ATR stop",698,47.6,-0.55,-0.4,0.96,-1.46,0.33,3/9,24.2,-381.0
+gbpusd,all day,15 Split week 2,raw,4 bars,1876,45.7,-2.49,-3.0,0.81,-3.54,-1.45,2/9,24.4,-4679.0
+gbpusd,all day,15 Split week 2,raw,12 bars,1157,47.4,-2.36,-1.4,0.89,-3.83,-0.9,3/9,42.3,-2736.0
+gbpusd,all day,15 Split week 2,raw,24 bars,907,50.9,1.53,0.6,1.06,1.49,1.57,6/9,53.2,1388.0
+gbpusd,all day,15 Split week 2,raw,"24 bars, 3 ATR stop",1128,45.4,-1.2,-0.6,0.95,-2.97,0.56,4/9,50.7,-1351.0
+gbpusd,overlap,15 Split week 2,with H4 trend,2 bars,411,47.9,0.12,0.1,1.01,1.4,-1.05,5/9,20.0,48.0
+gbpusd,overlap,15 Split week 2,with H4 trend,session end,364,49.2,1.08,0.6,1.1,1.53,0.65,5/9,22.8,392.0
+gbpusd,overlap,15 Split week 2,with H4 trend,"session end, 3 ATR stop",365,49.0,1.05,0.6,1.1,1.78,0.36,5/9,22.7,383.0
+gbpusd,all day,15 Split week 2,with H4 trend,4 bars,1056,44.9,-2.42,-2.1,0.82,-3.88,-1.02,2/9,24.4,-2554.0
+gbpusd,all day,15 Split week 2,with H4 trend,12 bars,758,48.4,-2.5,-1.2,0.88,-5.23,0.11,3/9,40.5,-1895.0
+gbpusd,all day,15 Split week 2,with H4 trend,24 bars,637,50.4,0.84,0.3,1.03,-2.49,4.08,5/9,51.9,537.0
+gbpusd,all day,15 Split week 2,with H4 trend,"24 bars, 3 ATR stop",679,44.3,-1.95,-0.8,0.93,-5.74,1.73,4/9,49.9,-1321.0
+gbpusd,overlap,16 Serial correlation,raw,2 bars,1881,46.3,-2.48,-3.5,0.8,-2.51,-2.45,0/9,22.1,-4660.0
+gbpusd,overlap,16 Serial correlation,raw,session end,1881,47.2,-2.75,-3.1,0.81,-2.71,-2.8,1/9,26.7,-5182.0
+gbpusd,overlap,16 Serial correlation,raw,"session end, 3 ATR stop",1881,46.9,-2.91,-3.4,0.8,-2.65,-3.17,0/9,26.7,-5470.0
+gbpusd,all day,16 Serial correlation,raw,4 bars,2718,46.4,-1.72,-2.7,0.86,-1.9,-1.55,3/9,22.8,-4681.0
+gbpusd,all day,16 Serial correlation,raw,12 bars,1943,47.8,-0.7,-0.5,0.97,0.61,-1.99,2/9,40.4,-1356.0
+gbpusd,all day,16 Serial correlation,raw,24 bars,1403,49.7,-2.56,-1.3,0.91,-0.57,-4.58,3/9,56.2,-3597.0
+gbpusd,all day,16 Serial correlation,raw,"24 bars, 3 ATR stop",1616,44.1,-1.86,-1.0,0.93,-1.98,-1.73,3/9,50.4,-2999.0
+gbpusd,overlap,16 Serial correlation,with H4 trend,2 bars,927,47.2,-1.74,-1.8,0.85,-3.48,-0.02,2/9,20.9,-1614.0
+gbpusd,overlap,16 Serial correlation,with H4 trend,session end,927,48.1,-1.42,-1.2,0.9,-3.01,0.17,3/9,26.0,-1312.0
+gbpusd,overlap,16 Serial correlation,with H4 trend,"session end, 3 ATR stop",927,47.9,-1.62,-1.4,0.88,-2.59,-0.65,3/9,26.1,-1498.0
+gbpusd,all day,16 Serial correlation,with H4 trend,4 bars,1782,47.0,-1.69,-1.7,0.87,-2.18,-1.23,2/9,24.0,-3020.0
+gbpusd,all day,16 Serial correlation,with H4 trend,12 bars,1413,47.6,-3.1,-2.0,0.86,-4.54,-1.72,1/9,39.6,-4374.0
+gbpusd,all day,16 Serial correlation,with H4 trend,24 bars,1115,49.1,-2.99,-1.2,0.9,-5.82,-0.29,3/9,56.3,-3334.0
+gbpusd,all day,16 Serial correlation,with H4 trend,"24 bars, 3 ATR stop",1220,44.5,-1.72,-0.9,0.93,-4.49,0.99,4/9,50.7,-2101.0
+gbpusd,overlap,17 Back in style,raw,2 bars,95,44.2,-3.49,-1.1,0.73,6.81,-13.15,3/9,22.0,-331.0
+gbpusd,overlap,17 Back in style,raw,session end,95,44.2,-2.04,-0.6,0.84,9.17,-12.56,4/9,22.8,-194.0
+gbpusd,overlap,17 Back in style,raw,"session end, 3 ATR stop",95,44.2,-1.51,-0.5,0.87,8.91,-11.3,5/9,22.3,-144.0
+gbpusd,all day,17 Back in style,raw,4 bars,929,44.2,-2.06,-2.3,0.8,-2.35,-1.75,1/9,18.2,-1913.0
+gbpusd,all day,17 Back in style,raw,12 bars,836,47.2,-2.09,-1.2,0.89,-3.46,-0.57,1/9,35.0,-1745.0
+gbpusd,all day,17 Back in style,raw,24 bars,703,47.2,-3.42,-1.3,0.88,-6.68,0.24,2/9,52.5,-2406.0
+gbpusd,all day,17 Back in style,raw,"24 bars, 3 ATR stop",755,42.4,-6.22,-2.7,0.78,-10.68,-1.27,1/9,50.0,-4693.0
+gbpusd,overlap,17 Back in style,with H4 trend,2 bars,37,43.2,-5.67,-1.5,0.53,-2.2,-9.75,3/9,18.1,-210.0
+gbpusd,overlap,17 Back in style,with H4 trend,session end,37,43.2,-2.1,-0.6,0.77,1.31,-6.12,3/9,16.5,-78.0
+gbpusd,overlap,17 Back in style,with H4 trend,"session end, 3 ATR stop",37,43.2,-2.43,-0.7,0.75,0.71,-6.12,3/9,16.8,-90.0
+gbpusd,all day,17 Back in style,with H4 trend,4 bars,473,41.9,-2.66,-2.3,0.73,-4.47,-0.86,1/9,16.9,-1258.0
+gbpusd,all day,17 Back in style,with H4 trend,12 bars,451,43.0,-4.83,-2.1,0.76,-9.27,-0.33,1/9,34.9,-2178.0
+gbpusd,all day,17 Back in style,with H4 trend,24 bars,410,45.4,-4.04,-1.1,0.86,-12.05,4.12,2/9,52.4,-1658.0
+gbpusd,all day,17 Back in style,with H4 trend,"24 bars, 3 ATR stop",420,39.8,-7.81,-2.5,0.73,-17.14,1.78,0/9,49.5,-3282.0
+gbpusd,overlap,18 Where you at?,raw,2 bars,4672,47.3,-2.03,-5.2,0.8,-1.85,-2.21,0/9,18.1,-9473.0
+gbpusd,overlap,18 Where you at?,raw,session end,2336,47.3,-3.3,-3.6,0.81,-2.71,-3.97,0/9,31.6,-7709.0
+gbpusd,overlap,18 Where you at?,raw,"session end, 3 ATR stop",2646,46.8,-3.0,-3.9,0.82,-2.49,-3.58,0/9,29.9,-7948.0
+gbpusd,all day,18 Where you at?,raw,4 bars,11224,45.1,-2.1,-7.3,0.81,-2.29,-1.91,0/9,20.0,-23603.0
+gbpusd,all day,18 Where you at?,raw,12 bars,4317,48.9,-1.24,-1.5,0.94,-1.69,-0.8,6/9,37.5,-5365.0
+gbpusd,all day,18 Where you at?,raw,24 bars,2245,48.6,-0.49,-0.3,0.98,-1.44,0.45,3/9,54.8,-1100.0
+gbpusd,all day,18 Where you at?,raw,"24 bars, 3 ATR stop",2747,45.4,-1.74,-1.3,0.93,-2.76,-0.76,3/9,51.6,-4773.0
+gbpusd,overlap,18 Where you at?,with H4 trend,2 bars,2607,47.4,-1.52,-2.7,0.86,-1.16,-1.88,1/9,20.1,-3963.0
+gbpusd,overlap,18 Where you at?,with H4 trend,session end,2054,48.2,-0.89,-1.0,0.94,-0.19,-1.58,3/9,27.4,-1824.0
+gbpusd,overlap,18 Where you at?,with H4 trend,"session end, 3 ATR stop",2209,48.1,-0.89,-1.1,0.94,-0.32,-1.45,3/9,26.5,-1963.0
+gbpusd,all day,18 Where you at?,with H4 trend,4 bars,8971,45.8,-2.22,-6.6,0.8,-2.44,-2.01,0/9,20.1,-19891.0
+gbpusd,all day,18 Where you at?,with H4 trend,12 bars,3925,48.0,-2.11,-2.4,0.89,-2.13,-2.08,1/9,37.5,-8268.0
+gbpusd,all day,18 Where you at?,with H4 trend,24 bars,2132,47.4,-2.43,-1.5,0.91,-3.59,-1.33,0/9,54.8,-5189.0
+gbpusd,all day,18 Where you at?,with H4 trend,"24 bars, 3 ATR stop",2577,44.7,-1.67,-1.3,0.94,-1.85,-1.5,2/9,51.9,-4315.0
+gbpusd,overlap,19 Exponentially better,raw,2 bars,258,49.2,0.85,0.5,1.09,0.05,1.73,5/9,20.0,219.0
+gbpusd,overlap,19 Exponentially better,raw,session end,255,47.8,-0.45,-0.2,0.96,-0.78,-0.09,6/9,22.0,-115.0
+gbpusd,overlap,19 Exponentially better,raw,"session end, 3 ATR stop",260,47.7,-0.5,-0.3,0.96,-0.94,-0.02,5/9,21.7,-129.0
+gbpusd,all day,19 Exponentially better,raw,4 bars,920,47.4,-0.2,-0.1,0.98,-1.78,1.49,5/9,22.7,-183.0
+gbpusd,all day,19 Exponentially better,raw,12 bars,816,46.2,-1.43,-0.7,0.92,-2.33,-0.43,4/9,35.9,-1166.0
+gbpusd,all day,19 Exponentially better,raw,24 bars,685,47.9,-2.79,-0.9,0.9,-3.94,-1.47,4/9,53.7,-1912.0
+gbpusd,all day,19 Exponentially better,raw,"24 bars, 3 ATR stop",771,44.4,-0.57,-0.2,0.98,-0.71,-0.42,5/9,49.0,-439.0
+gbpusd,overlap,19 Exponentially better,with H4 trend,2 bars,109,45.0,-0.52,-0.2,0.95,-0.06,-1.05,4/9,19.6,-57.0
+gbpusd,overlap,19 Exponentially better,with H4 trend,session end,108,49.1,2.52,0.9,1.27,5.09,-0.47,6/9,21.2,272.0
+gbpusd,overlap,19 Exponentially better,with H4 trend,"session end, 3 ATR stop",108,49.1,2.38,0.8,1.25,5.0,-0.65,5/9,21.3,257.0
+gbpusd,all day,19 Exponentially better,with H4 trend,4 bars,395,46.8,-2.98,-1.9,0.76,-2.41,-3.57,2/9,21.6,-1179.0
+gbpusd,all day,19 Exponentially better,with H4 trend,12 bars,378,45.0,-3.03,-1.3,0.84,-1.8,-4.23,3/9,34.9,-1144.0
+gbpusd,all day,19 Exponentially better,with H4 trend,24 bars,348,45.1,-4.35,-1.2,0.85,1.56,-10.27,2/9,53.9,-1515.0
+gbpusd,all day,19 Exponentially better,with H4 trend,"24 bars, 3 ATR stop",364,39.3,-4.93,-1.6,0.82,0.11,-9.8,2/9,48.9,-1794.0
+gbpusd,overlap,20 Range breakout,raw,2 bars,4600,44.5,-2.07,-5.3,0.79,-1.84,-2.32,0/9,18.0,-9513.0
+gbpusd,overlap,20 Range breakout,raw,session end,2326,47.6,-1.52,-1.7,0.91,-0.96,-2.15,2/9,31.4,-3547.0
+gbpusd,overlap,20 Range breakout,raw,"session end, 3 ATR stop",2600,46.7,-1.77,-2.2,0.89,-0.95,-2.66,1/9,30.2,-4592.0
+gbpusd,all day,20 Range breakout,raw,4 bars,6929,46.3,-2.39,-5.7,0.83,-2.83,-1.87,0/9,25.2,-16575.0
+gbpusd,all day,20 Range breakout,raw,12 bars,2332,47.0,-3.89,-2.9,0.85,-4.6,-2.89,2/9,47.8,-9079.0
+gbpusd,all day,20 Range breakout,raw,24 bars,2155,49.3,-1.39,-0.8,0.95,-1.95,-0.71,3/9,54.4,-2994.0
+gbpusd,all day,20 Range breakout,raw,"24 bars, 3 ATR stop",2702,44.4,-1.91,-1.5,0.93,-2.67,-1.05,3/9,51.5,-5150.0
+gbpusd,overlap,20 Range breakout,with H4 trend,2 bars,2716,44.9,-1.74,-3.3,0.83,-0.7,-2.85,2/9,18.5,-4721.0
+gbpusd,overlap,20 Range breakout,with H4 trend,session end,1615,48.1,-0.39,-0.4,0.97,1.57,-2.42,3/9,29.9,-631.0
+gbpusd,overlap,20 Range breakout,with H4 trend,"session end, 3 ATR stop",1690,46.6,-1.27,-1.3,0.92,1.62,-4.23,2/9,29.6,-2153.0
+gbpusd,all day,20 Range breakout,with H4 trend,4 bars,4355,47.3,-1.91,-3.5,0.86,-2.16,-1.63,0/9,25.7,-8318.0
+gbpusd,all day,20 Range breakout,with H4 trend,12 bars,2001,47.7,-2.01,-1.4,0.92,-3.58,-0.25,3/9,45.9,-4014.0
+gbpusd,all day,20 Range breakout,with H4 trend,24 bars,1738,49.6,-1.59,-0.9,0.94,-3.17,0.17,3/9,53.5,-2756.0
+gbpusd,all day,20 Range breakout,with H4 trend,"24 bars, 3 ATR stop",2008,42.7,-2.51,-1.8,0.9,-1.83,-3.24,1/9,49.9,-5031.0
+gbpusd,overlap,21 Asymmetric triple,raw,2 bars,1354,45.9,-1.01,-1.3,0.91,-3.46,-0.43,3/9,20.2,-1364.0
+gbpusd,overlap,21 Asymmetric triple,raw,session end,1208,46.5,-0.8,-0.7,0.94,-1.48,-0.62,4/9,27.4,-968.0
+gbpusd,overlap,21 Asymmetric triple,raw,"session end, 3 ATR stop",1243,44.6,-3.0,-2.8,0.81,-1.68,-3.34,3/9,27.8,-3730.0
+gbpusd,all day,21 Asymmetric triple,raw,4 bars,6269,44.2,-1.86,-4.2,0.84,-2.83,-1.06,1/9,20.7,-11645.0
+gbpusd,all day,21 Asymmetric triple,raw,12 bars,3392,47.3,-1.57,-1.7,0.92,-2.54,-0.43,2/9,37.5,-5332.0
+gbpusd,all day,21 Asymmetric triple,raw,24 bars,1989,49.6,0.37,0.2,1.01,-0.3,1.09,4/9,53.6,743.0
+gbpusd,all day,21 Asymmetric triple,raw,"24 bars, 3 ATR stop",2412,42.9,-2.42,-1.8,0.91,-3.13,-1.72,3/9,51.2,-5840.0
+gbpusd,overlap,21 Asymmetric triple,with H4 trend,2 bars,712,45.1,-0.72,-0.7,0.93,-0.55,-0.76,2/9,20.5,-514.0
+gbpusd,overlap,21 Asymmetric triple,with H4 trend,session end,642,47.4,-0.25,-0.2,0.98,2.66,-0.97,4/9,26.5,-159.0
+gbpusd,overlap,21 Asymmetric triple,with H4 trend,"session end, 3 ATR stop",653,45.8,-1.82,-1.2,0.87,3.32,-3.07,2/9,26.8,-1187.0
+gbpusd,all day,21 Asymmetric triple,with H4 trend,4 bars,3978,43.5,-2.38,-4.8,0.79,-2.86,-2.03,0/9,20.7,-9453.0
+gbpusd,all day,21 Asymmetric triple,with H4 trend,12 bars,2479,46.9,-2.72,-2.4,0.87,-1.8,-3.48,2/9,38.9,-6746.0
+gbpusd,all day,21 Asymmetric triple,with H4 trend,24 bars,1656,47.2,-2.13,-1.2,0.93,-1.73,-2.48,3/9,54.6,-3521.0
+gbpusd,all day,21 Asymmetric triple,with H4 trend,"24 bars, 3 ATR stop",1885,41.9,-2.85,-1.9,0.89,-1.7,-3.84,2/9,51.0,-5364.0
+gbpusd,overlap,22 Asymmetric again,raw,2 bars,2344,46.2,-1.23,-2.2,0.88,-1.91,-0.35,1/9,18.5,-2892.0
+gbpusd,overlap,22 Asymmetric again,raw,session end,1567,47.8,-0.44,-0.4,0.97,-1.05,0.1,4/9,28.3,-684.0
+gbpusd,overlap,22 Asymmetric again,raw,"session end, 3 ATR stop",1652,46.9,-1.47,-1.6,0.9,-1.16,-1.74,2/9,28.1,-2428.0
+gbpusd,all day,22 Asymmetric again,raw,4 bars,7079,44.9,-1.75,-4.8,0.84,-2.18,-1.27,0/9,20.4,-12371.0
+gbpusd,all day,22 Asymmetric again,raw,12 bars,3323,47.5,-1.78,-1.8,0.91,-3.18,-0.55,2/9,37.8,-5916.0
+gbpusd,all day,22 Asymmetric again,raw,24 bars,1926,49.2,-1.27,-0.7,0.95,-2.64,-0.33,4/9,55.2,-2452.0
+gbpusd,all day,22 Asymmetric again,raw,"24 bars, 3 ATR stop",2277,43.9,-1.85,-1.3,0.93,-3.55,-0.62,3/9,51.2,-4202.0
+gbpusd,overlap,22 Asymmetric again,with H4 trend,2 bars,1310,45.8,-1.17,-1.6,0.88,-1.5,-0.76,2/9,18.9,-1533.0
+gbpusd,overlap,22 Asymmetric again,with H4 trend,session end,928,47.8,-0.24,-0.2,0.98,0.64,-0.95,4/9,27.8,-220.0
+gbpusd,overlap,22 Asymmetric again,with H4 trend,"session end, 3 ATR stop",957,46.9,-1.21,-1.0,0.92,1.01,-3.06,3/9,27.7,-1160.0
+gbpusd,all day,22 Asymmetric again,with H4 trend,4 bars,4443,43.7,-2.48,-5.1,0.79,-3.04,-1.96,0/9,20.9,-11010.0
+gbpusd,all day,22 Asymmetric again,with H4 trend,12 bars,2297,47.3,-3.0,-2.5,0.85,-2.76,-3.17,1/9,38.0,-6901.0
+gbpusd,all day,22 Asymmetric again,with H4 trend,24 bars,1430,47.1,-3.06,-1.4,0.9,-5.05,-1.84,1/9,55.6,-4380.0
+gbpusd,all day,22 Asymmetric again,with H4 trend,"24 bars, 3 ATR stop",1625,42.3,-3.68,-2.2,0.87,-3.7,-3.67,1/9,51.6,-5988.0
+gbpusd,overlap,23 Stochastic cross,raw,2 bars,520,47.3,-0.04,-0.0,1.0,0.81,-0.94,5/9,21.2,-23.0
+gbpusd,overlap,23 Stochastic cross,raw,session end,516,47.1,0.58,0.4,1.05,1.15,-0.01,6/9,23.4,302.0
+gbpusd,overlap,23 Stochastic cross,raw,"session end, 3 ATR stop",523,46.5,0.37,0.3,1.03,0.62,0.09,5/9,23.3,192.0
+gbpusd,all day,23 Stochastic cross,raw,4 bars,2688,45.8,-1.81,-3.1,0.84,-2.44,-1.19,0/9,20.6,-4864.0
+gbpusd,all day,23 Stochastic cross,raw,12 bars,2202,48.9,-2.3,-2.0,0.89,-3.62,-0.99,0/9,38.1,-5062.0
+gbpusd,all day,23 Stochastic cross,raw,24 bars,1523,48.4,-4.63,-2.4,0.84,-5.41,-3.81,2/9,53.8,-7047.0
+gbpusd,all day,23 Stochastic cross,raw,"24 bars, 3 ATR stop",1737,46.4,-0.86,-0.5,0.97,-0.9,-0.82,2/9,51.0,-1488.0
+gbpusd,overlap,23 Stochastic cross,with H4 trend,2 bars,251,51.0,2.93,1.5,1.33,5.08,0.49,7/9,20.8,735.0
+gbpusd,overlap,23 Stochastic cross,with H4 trend,session end,248,52.0,4.98,2.4,1.55,8.23,1.34,7/9,23.1,1235.0
+gbpusd,overlap,23 Stochastic cross,with H4 trend,"session end, 3 ATR stop",249,51.8,4.63,2.2,1.5,7.65,1.23,7/9,23.4,1153.0
+gbpusd,all day,23 Stochastic cross,with H4 trend,4 bars,1383,47.9,-0.1,-0.1,0.99,-0.29,0.08,5/9,21.0,-142.0
+gbpusd,all day,23 Stochastic cross,with H4 trend,12 bars,1254,51.1,-1.99,-1.2,0.9,-3.75,-0.31,3/9,39.2,-2494.0
+gbpusd,all day,23 Stochastic cross,with H4 trend,24 bars,1080,51.5,-0.97,-0.4,0.97,-2.04,0.1,4/9,55.3,-1043.0
+gbpusd,all day,23 Stochastic cross,with H4 trend,"24 bars, 3 ATR stop",1164,47.2,0.02,0.0,1.0,0.91,-0.88,6/9,51.0,18.0
+gbpusd,overlap,25 Classic Bollinger,raw,2 bars,67,34.3,-10.0,-2.2,0.43,-9.45,-10.46,2/9,24.6,-670.0
+gbpusd,overlap,25 Classic Bollinger,raw,session end,66,37.9,-8.06,-1.5,0.57,-5.74,-10.0,2/9,29.7,-532.0
+gbpusd,overlap,25 Classic Bollinger,raw,"session end, 3 ATR stop",66,36.4,-10.28,-1.9,0.5,-7.63,-12.49,1/9,30.7,-679.0
+gbpusd,all day,25 Classic Bollinger,raw,4 bars,142,45.1,3.16,0.3,1.19,-1.31,7.05,2/9,37.2,449.0
+gbpusd,all day,25 Classic Bollinger,raw,12 bars,140,40.7,1.25,0.1,1.05,-0.49,2.75,2/9,48.7,174.0
+gbpusd,all day,25 Classic Bollinger,raw,24 bars,138,44.2,1.43,0.1,1.04,-0.73,3.24,2/9,72.8,197.0
+gbpusd,all day,25 Classic Bollinger,raw,"24 bars, 3 ATR stop",140,42.1,3.46,0.3,1.11,7.11,0.28,3/9,67.8,484.0
+gbpusd,overlap,25 Classic Bollinger,with H4 trend,2 bars,31,48.4,-6.85,-1.2,0.54,-17.4,3.04,4/9,22.7,-212.0
+gbpusd,overlap,25 Classic Bollinger,with H4 trend,session end,31,48.4,-1.88,-0.3,0.86,-14.89,10.32,5/9,24.4,-58.0
+gbpusd,overlap,25 Classic Bollinger,with H4 trend,"session end, 3 ATR stop",31,45.2,-8.15,-1.2,0.55,-18.68,1.73,4/9,27.9,-253.0
+gbpusd,all day,25 Classic Bollinger,with H4 trend,4 bars,59,44.1,-6.49,-1.4,0.63,-13.55,-0.53,2/9,28.4,-383.0
+gbpusd,all day,25 Classic Bollinger,with H4 trend,12 bars,59,40.7,-5.94,-1.0,0.72,-12.76,-0.18,3/9,36.9,-350.0
+gbpusd,all day,25 Classic Bollinger,with H4 trend,24 bars,59,45.8,-11.21,-1.1,0.68,-26.52,1.71,1/9,59.3,-661.0
+gbpusd,all day,25 Classic Bollinger,with H4 trend,"24 bars, 3 ATR stop",59,40.7,-14.19,-1.7,0.6,-20.44,-8.92,1/9,57.4,-837.0
+gbpusd,overlap,26 Classic Keltner,raw,2 bars,19,36.8,-22.03,-2.3,0.17,-43.69,-9.4,2/9,31.0,-419.0
+gbpusd,overlap,26 Classic Keltner,raw,session end,19,31.6,-22.04,-2.4,0.15,-35.37,-14.27,2/9,29.8,-419.0
+gbpusd,overlap,26 Classic Keltner,raw,"session end, 3 ATR stop",19,31.6,-25.43,-2.6,0.14,-44.91,-14.07,2/9,33.2,-483.0
+gbpusd,all day,26 Classic Keltner,raw,4 bars,163,49.1,4.4,0.5,1.39,-5.96,13.67,3/9,26.8,717.0
+gbpusd,all day,26 Classic Keltner,raw,12 bars,161,46.6,3.32,0.4,1.14,-5.91,11.58,4/9,50.1,535.0
+gbpusd,all day,26 Classic Keltner,raw,24 bars,154,50.6,10.43,1.0,1.43,2.25,17.43,4/9,58.4,1607.0
+gbpusd,all day,26 Classic Keltner,raw,"24 bars, 3 ATR stop",156,47.4,6.17,0.6,1.23,-2.48,13.77,4/9,58.6,962.0
+gbpusd,overlap,26 Classic Keltner,with H4 trend,2 bars,7,57.1,-18.16,-1.2,0.25,-66.7,1.26,3/6,30.2,-127.0
+gbpusd,overlap,26 Classic Keltner,with H4 trend,session end,7,57.1,-10.86,-1.0,0.33,-42.25,1.7,3/6,21.6,-76.0
+gbpusd,overlap,26 Classic Keltner,with H4 trend,"session end, 3 ATR stop",7,57.1,-20.39,-1.3,0.21,-75.62,1.7,3/6,31.2,-143.0
+gbpusd,all day,26 Classic Keltner,with H4 trend,4 bars,32,43.8,-8.35,-1.8,0.43,-15.28,-3.61,3/9,20.8,-267.0
+gbpusd,all day,26 Classic Keltner,with H4 trend,12 bars,32,50.0,-5.81,-0.6,0.76,-3.57,-7.34,5/9,42.7,-186.0
+gbpusd,all day,26 Classic Keltner,with H4 trend,24 bars,32,50.0,-7.06,-0.4,0.79,-3.45,-9.53,5/9,61.7,-226.0
+gbpusd,all day,26 Classic Keltner,with H4 trend,"24 bars, 3 ATR stop",32,46.9,-3.39,-0.3,0.89,-10.08,1.2,5/9,55.8,-108.0
+gbpusd,overlap,27 Three amigos,raw,2 bars,198,41.4,-4.46,-1.8,0.7,-3.47,-5.61,4/9,25.2,-884.0
+gbpusd,overlap,27 Three amigos,raw,session end,187,44.4,-4.55,-1.4,0.75,-5.19,-3.81,3/9,31.7,-851.0
+gbpusd,overlap,27 Three amigos,raw,"session end, 3 ATR stop",189,42.9,-5.59,-1.8,0.7,-4.83,-6.45,3/9,31.7,-1057.0
+gbpusd,all day,27 Three amigos,raw,4 bars,1805,45.6,-1.63,-2.3,0.85,-2.54,-0.57,0/9,19.5,-2944.0
+gbpusd,all day,27 Three amigos,raw,12 bars,1212,47.6,-3.56,-2.1,0.83,-4.13,-2.94,2/9,39.3,-4319.0
+gbpusd,all day,27 Three amigos,raw,24 bars,962,48.6,-1.1,-0.4,0.96,-2.44,0.39,4/9,55.1,-1061.0
+gbpusd,all day,27 Three amigos,raw,"24 bars, 3 ATR stop",1063,43.7,-0.5,-0.2,0.98,-2.86,2.12,4/9,51.5,-532.0
+gbpusd,overlap,27 Three amigos,with H4 trend,2 bars,35,48.6,6.6,1.1,1.78,8.64,3.87,5/9,23.6,231.0
+gbpusd,overlap,27 Three amigos,with H4 trend,session end,34,64.7,12.76,1.7,2.37,17.31,6.99,6/9,31.6,434.0
+gbpusd,overlap,27 Three amigos,with H4 trend,"session end, 3 ATR stop",34,64.7,13.58,2.0,2.6,17.31,8.87,6/9,30.8,462.0
+gbpusd,all day,27 Three amigos,with H4 trend,4 bars,396,47.2,-1.46,-1.0,0.85,-2.4,-0.26,3/9,18.4,-578.0
+gbpusd,all day,27 Three amigos,with H4 trend,12 bars,299,50.2,-5.51,-1.6,0.76,-2.38,-9.17,3/9,41.0,-1649.0
+gbpusd,all day,27 Three amigos,with H4 trend,24 bars,282,49.3,-7.33,-1.5,0.77,-3.41,-12.04,1/9,55.9,-2066.0
+gbpusd,all day,27 Three amigos,with H4 trend,"24 bars, 3 ATR stop",294,42.5,-7.79,-2.0,0.74,-9.59,-5.59,2/9,51.7,-2292.0
+gbpusd,overlap,28 Two amigos,raw,2 bars,3326,45.5,-1.87,-4.0,0.82,-2.09,-1.65,1/9,18.3,-6209.0
+gbpusd,overlap,28 Two amigos,raw,session end,1795,47.5,-0.77,-0.8,0.95,-1.0,-0.53,4/9,30.2,-1374.0
+gbpusd,overlap,28 Two amigos,raw,"session end, 3 ATR stop",1952,46.8,-1.04,-1.1,0.93,-1.19,-0.9,3/9,29.3,-2029.0
+gbpusd,all day,28 Two amigos,raw,4 bars,8125,44.0,-2.11,-5.8,0.81,-2.41,-1.82,0/9,20.1,-17144.0
+gbpusd,all day,28 Two amigos,raw,12 bars,3375,45.5,-3.32,-3.3,0.84,-4.47,-2.18,0/9,37.7,-11207.0
+gbpusd,all day,28 Two amigos,raw,24 bars,1877,48.2,-3.31,-1.8,0.89,-4.71,-1.93,4/9,54.7,-6213.0
+gbpusd,all day,28 Two amigos,raw,"24 bars, 3 ATR stop",2245,43.7,-2.48,-1.7,0.91,-3.8,-1.22,1/9,51.8,-5565.0
+gbpusd,overlap,28 Two amigos,with H4 trend,2 bars,1956,45.7,-2.16,-3.4,0.8,-1.21,-3.02,3/9,19.1,-4221.0
+gbpusd,overlap,28 Two amigos,with H4 trend,session end,1218,47.7,-0.79,-0.6,0.95,0.69,-2.18,4/9,29.7,-963.0
+gbpusd,overlap,28 Two amigos,with H4 trend,"session end, 3 ATR stop",1251,47.2,-0.63,-0.6,0.96,1.03,-2.2,5/9,29.0,-793.0
+gbpusd,all day,28 Two amigos,with H4 trend,4 bars,5552,43.7,-2.3,-5.4,0.8,-2.5,-2.11,0/9,20.5,-12751.0
+gbpusd,all day,28 Two amigos,with H4 trend,12 bars,2523,46.1,-3.64,-3.1,0.82,-4.62,-2.7,1/9,37.8,-9176.0
+gbpusd,all day,28 Two amigos,with H4 trend,24 bars,1525,48.1,-3.47,-1.7,0.88,-5.3,-1.71,2/9,54.5,-5293.0
+gbpusd,all day,28 Two amigos,with H4 trend,"24 bars, 3 ATR stop",1689,43.5,-3.64,-2.2,0.87,-4.24,-3.06,0/9,51.8,-6142.0
+gbpusd,overlap,29 Pitter patter,raw,2 bars,694,48.7,-1.14,-1.1,0.89,-0.99,-1.34,3/9,20.0,-793.0
+gbpusd,overlap,29 Pitter patter,raw,session end,676,48.5,-1.61,-1.2,0.87,-0.04,-3.59,3/9,23.8,-1091.0
+gbpusd,overlap,29 Pitter patter,raw,"session end, 3 ATR stop",683,48.5,-1.57,-1.2,0.88,-0.07,-3.46,3/9,23.6,-1070.0
+gbpusd,all day,29 Pitter patter,raw,4 bars,3112,47.8,-1.17,-2.1,0.89,-1.07,-1.28,2/9,20.8,-3642.0
+gbpusd,all day,29 Pitter patter,raw,12 bars,2147,47.6,-2.08,-1.9,0.89,-2.01,-2.15,0/9,37.1,-4458.0
+gbpusd,all day,29 Pitter patter,raw,24 bars,1473,49.3,-2.74,-1.5,0.9,-1.96,-3.54,3/9,53.2,-4034.0
+gbpusd,all day,29 Pitter patter,raw,"24 bars, 3 ATR stop",1715,45.5,-0.52,-0.3,0.98,1.11,-2.23,5/9,51.1,-898.0
+gbpusd,overlap,29 Pitter patter,with H4 trend,2 bars,355,50.7,0.01,0.0,1.0,-1.47,1.88,4/9,19.5,5.0
+gbpusd,overlap,29 Pitter patter,with H4 trend,session end,351,50.1,0.95,0.5,1.08,0.87,1.04,6/9,23.3,333.0
+gbpusd,overlap,29 Pitter patter,with H4 trend,"session end, 3 ATR stop",354,50.0,0.74,0.4,1.07,1.04,0.36,6/9,23.4,262.0
+gbpusd,all day,29 Pitter patter,with H4 trend,4 bars,1695,47.3,-1.49,-2.1,0.86,-1.93,-1.03,1/9,20.0,-2528.0
+gbpusd,all day,29 Pitter patter,with H4 trend,12 bars,1368,48.1,-1.27,-0.9,0.93,-1.56,-0.98,2/9,36.1,-1740.0
+gbpusd,all day,29 Pitter patter,with H4 trend,24 bars,1039,48.2,-0.44,-0.2,0.98,-2.55,1.64,6/9,52.8,-460.0
+gbpusd,all day,29 Pitter patter,with H4 trend,"24 bars, 3 ATR stop",1195,44.1,-1.35,-0.7,0.95,-1.88,-0.81,3/9,50.9,-1612.0
+gbpusd,overlap,30 Pitter patter 2,raw,2 bars,59,44.1,-2.66,-0.7,0.78,3.73,-10.23,2/9,21.7,-157.0
+gbpusd,overlap,30 Pitter patter 2,raw,session end,59,40.7,-2.36,-0.6,0.82,6.09,-12.38,3/9,23.2,-139.0
+gbpusd,overlap,30 Pitter patter 2,raw,"session end, 3 ATR stop",59,40.7,-1.93,-0.5,0.84,6.09,-11.45,3/9,22.8,-114.0
+gbpusd,all day,30 Pitter patter 2,raw,4 bars,607,39.5,-4.45,-4.2,0.61,-4.11,-4.76,0/9,18.3,-2699.0
+gbpusd,all day,30 Pitter patter 2,raw,12 bars,565,43.4,-5.2,-2.5,0.74,-7.33,-3.21,2/9,35.5,-2939.0
+gbpusd,all day,30 Pitter patter 2,raw,24 bars,499,46.7,-7.45,-2.3,0.75,-10.07,-5.17,2/9,53.0,-3716.0
+gbpusd,all day,30 Pitter patter 2,raw,"24 bars, 3 ATR stop",535,43.2,-6.77,-2.5,0.77,-7.31,-6.28,2/9,50.9,-3622.0
+gbpusd,overlap,30 Pitter patter 2,with H4 trend,2 bars,35,42.9,-3.13,-0.6,0.74,5.03,-15.37,3/9,21.1,-110.0
+gbpusd,overlap,30 Pitter patter 2,with H4 trend,session end,35,40.0,-0.85,-0.1,0.93,7.68,-13.64,4/9,24.3,-30.0
+gbpusd,overlap,30 Pitter patter 2,with H4 trend,"session end, 3 ATR stop",35,40.0,-0.38,-0.1,0.97,7.68,-12.46,4/9,23.8,-13.0
+gbpusd,all day,30 Pitter patter 2,with H4 trend,4 bars,304,36.8,-4.78,-3.1,0.6,-3.83,-5.64,2/9,19.0,-1453.0
+gbpusd,all day,30 Pitter patter 2,with H4 trend,12 bars,294,39.8,-5.33,-1.9,0.75,-5.61,-5.07,3/9,36.9,-1567.0
+gbpusd,all day,30 Pitter patter 2,with H4 trend,24 bars,279,44.8,-4.49,-1.1,0.84,-2.38,-6.5,3/9,52.7,-1254.0
+gbpusd,all day,30 Pitter patter 2,with H4 trend,"24 bars, 3 ATR stop",286,41.6,-4.63,-1.3,0.84,-1.9,-7.16,1/9,52.0,-1323.0
+gbpusd,overlap,31 Closing pattern only,raw,2 bars,797,44.5,-1.75,-1.6,0.85,-2.24,-1.28,2/9,21.3,-1392.0
+gbpusd,overlap,31 Closing pattern only,raw,session end,776,43.9,-1.41,-1.2,0.89,-1.84,-1.0,2/9,23.9,-1092.0
+gbpusd,overlap,31 Closing pattern only,raw,"session end, 3 ATR stop",780,43.8,-1.02,-0.9,0.92,-1.77,-0.32,2/9,23.5,-795.0
+gbpusd,all day,31 Closing pattern only,raw,4 bars,3636,42.2,-3.21,-5.8,0.74,-3.49,-2.94,0/9,21.3,-11681.0
+gbpusd,all day,31 Closing pattern only,raw,12 bars,2402,45.6,-5.12,-4.4,0.76,-4.95,-5.29,1/9,38.0,-12308.0
+gbpusd,all day,31 Closing pattern only,raw,24 bars,1593,47.3,-4.46,-2.3,0.85,-6.18,-2.79,1/9,56.0,-7108.0
+gbpusd,all day,31 Closing pattern only,raw,"24 bars, 3 ATR stop",1845,42.7,-4.98,-3.4,0.82,-5.63,-4.35,0/9,51.2,-9185.0
+gbpusd,overlap,31 Closing pattern only,with H4 trend,2 bars,420,46.7,-0.9,-0.6,0.92,0.5,-2.08,3/9,21.3,-376.0
+gbpusd,overlap,31 Closing pattern only,with H4 trend,session end,410,47.6,0.18,0.1,1.01,2.22,-1.57,3/9,23.8,72.0
+gbpusd,overlap,31 Closing pattern only,with H4 trend,"session end, 3 ATR stop",410,47.6,0.58,0.4,1.05,2.23,-0.82,3/9,23.3,240.0
+gbpusd,all day,31 Closing pattern only,with H4 trend,4 bars,1969,43.2,-2.76,-3.5,0.77,-2.95,-2.59,1/9,21.5,-5443.0
+gbpusd,all day,31 Closing pattern only,with H4 trend,12 bars,1535,47.2,-1.68,-1.2,0.91,-0.47,-2.78,3/9,37.8,-2585.0
+gbpusd,all day,31 Closing pattern only,with H4 trend,24 bars,1144,49.0,-2.96,-1.2,0.9,-3.1,-2.84,5/9,55.7,-3387.0
+gbpusd,all day,31 Closing pattern only,with H4 trend,"24 bars, 3 ATR stop",1266,43.9,-2.1,-1.2,0.92,-2.76,-1.5,3/9,51.2,-2662.0
+gbpusd,overlap,32 Quick pullback,raw,2 bars,466,47.0,-1.19,-0.9,0.89,-1.76,-0.67,3/9,20.6,-553.0
+gbpusd,overlap,32 Quick pullback,raw,session end,454,45.2,-1.73,-1.0,0.87,-2.95,-0.63,2/9,24.6,-783.0
+gbpusd,overlap,32 Quick pullback,raw,"session end, 3 ATR stop",458,45.0,-1.57,-0.9,0.88,-2.3,-0.9,2/9,24.3,-718.0
+gbpusd,all day,32 Quick pullback,raw,4 bars,2280,42.8,-3.28,-4.0,0.73,-3.98,-2.61,1/9,21.1,-7486.0
+gbpusd,all day,32 Quick pullback,raw,12 bars,1709,47.5,-3.74,-2.9,0.82,-4.58,-2.91,1/9,36.8,-6395.0
+gbpusd,all day,32 Quick pullback,raw,24 bars,1247,46.2,-1.67,-0.7,0.94,-1.34,-2.01,3/9,56.4,-2084.0
+gbpusd,all day,32 Quick pullback,raw,"24 bars, 3 ATR stop",1421,41.7,-3.93,-2.1,0.86,-4.25,-3.61,1/9,52.6,-5582.0
+gbpusd,overlap,32 Quick pullback,with H4 trend,2 bars,258,47.7,0.35,0.2,1.03,1.01,-0.25,4/9,20.6,90.0
+gbpusd,overlap,32 Quick pullback,with H4 trend,session end,256,47.7,2.08,0.8,1.18,2.29,1.89,4/9,25.2,532.0
+gbpusd,overlap,32 Quick pullback,with H4 trend,"session end, 3 ATR stop",256,47.7,2.42,1.0,1.22,2.86,2.04,5/9,24.9,620.0
+gbpusd,all day,32 Quick pullback,with H4 trend,4 bars,1248,42.9,-2.97,-3.4,0.76,-3.57,-2.39,1/9,21.2,-3711.0
+gbpusd,all day,32 Quick pullback,with H4 trend,12 bars,1046,47.5,-3.46,-2.1,0.83,-3.08,-3.84,2/9,37.0,-3621.0
+gbpusd,all day,32 Quick pullback,with H4 trend,24 bars,860,47.0,-2.52,-1.0,0.92,-1.52,-3.48,3/9,56.8,-2168.0
+gbpusd,all day,32 Quick pullback,with H4 trend,"24 bars, 3 ATR stop",932,42.3,-3.55,-1.6,0.87,-2.09,-4.96,4/9,53.0,-3307.0
+gbpusd,overlap,33 Closing pattern only II,raw,2 bars,317,49.2,-1.74,-1.1,0.84,-1.88,-1.61,3/9,20.5,-552.0
+gbpusd,overlap,33 Closing pattern only II,raw,session end,310,49.0,-1.14,-0.6,0.91,-0.79,-1.47,4/9,23.6,-354.0
+gbpusd,overlap,33 Closing pattern only II,raw,"session end, 3 ATR stop",310,49.0,-0.89,-0.5,0.93,-0.47,-1.28,4/9,23.4,-275.0
+gbpusd,all day,33 Closing pattern only II,raw,4 bars,1638,44.1,-2.98,-3.4,0.75,-3.65,-2.31,1/9,20.9,-4882.0
+gbpusd,all day,33 Closing pattern only II,raw,12 bars,1326,49.5,-0.55,-0.3,0.97,-1.13,-0.0,4/9,37.6,-736.0
+gbpusd,all day,33 Closing pattern only II,raw,24 bars,1027,51.3,0.96,0.4,1.03,-1.28,3.17,5/9,56.5,991.0
+gbpusd,all day,33 Closing pattern only II,raw,"24 bars, 3 ATR stop",1144,45.7,-1.64,-0.9,0.94,-2.13,-1.17,3/9,51.1,-1876.0
+gbpusd,overlap,33 Closing pattern only II,with H4 trend,2 bars,143,51.0,0.05,0.0,1.01,0.91,-0.7,5/9,20.3,8.0
+gbpusd,overlap,33 Closing pattern only II,with H4 trend,session end,142,50.7,1.76,0.6,1.16,3.86,-0.12,5/9,24.2,249.0
+gbpusd,overlap,33 Closing pattern only II,with H4 trend,"session end, 3 ATR stop",142,50.7,1.31,0.5,1.11,3.36,-0.52,5/9,24.6,186.0
+gbpusd,all day,33 Closing pattern only II,with H4 trend,4 bars,834,44.1,-3.73,-2.7,0.71,-2.77,-4.62,0/9,21.7,-3115.0
+gbpusd,all day,33 Closing pattern only II,with H4 trend,12 bars,746,49.6,-1.32,-0.7,0.93,-0.17,-2.35,2/9,36.5,-982.0
+gbpusd,all day,33 Closing pattern only II,with H4 trend,24 bars,648,50.9,-1.75,-0.6,0.94,-2.83,-0.78,5/9,54.3,-1131.0
+gbpusd,all day,33 Closing pattern only II,with H4 trend,"24 bars, 3 ATR stop",696,45.1,-3.3,-1.4,0.88,-1.95,-4.52,1/9,51.1,-2299.0
+gbpusd,overlap,34 Breakdown dead ahead,raw,2 bars,224,51.8,1.46,0.7,1.13,-2.13,5.6,5/9,24.0,327.0
+gbpusd,overlap,34 Breakdown dead ahead,raw,session end,224,46.0,-1.33,-0.5,0.92,-3.69,1.4,4/9,31.0,-297.0
+gbpusd,overlap,34 Breakdown dead ahead,raw,"session end, 3 ATR stop",226,35.0,-12.76,-4.3,0.47,-11.71,-13.98,0/9,35.4,-2884.0
+gbpusd,all day,34 Breakdown dead ahead,raw,4 bars,1464,44.0,-3.05,-3.0,0.79,-4.47,-1.48,1/9,25.6,-4460.0
+gbpusd,all day,34 Breakdown dead ahead,raw,12 bars,1232,48.1,-1.97,-1.0,0.92,-4.14,0.39,4/9,44.5,-2430.0
+gbpusd,all day,34 Breakdown dead ahead,raw,24 bars,954,46.9,-3.05,-1.0,0.9,-6.01,-0.02,5/9,58.7,-2911.0
+gbpusd,all day,34 Breakdown dead ahead,raw,"24 bars, 3 ATR stop",1084,38.1,-6.16,-3.2,0.79,-7.7,-4.46,1/9,51.8,-6678.0
+gbpusd,overlap,34 Breakdown dead ahead,with H4 trend,2 bars,105,51.4,-2.45,-0.7,0.83,-7.94,4.08,3/9,26.3,-257.0
+gbpusd,overlap,34 Breakdown dead ahead,with H4 trend,session end,105,44.8,-5.06,-1.2,0.73,-8.77,-0.65,4/9,31.8,-531.0
+gbpusd,overlap,34 Breakdown dead ahead,with H4 trend,"session end, 3 ATR stop",105,35.2,-13.64,-3.4,0.45,-12.91,-14.51,0/9,35.7,-1433.0
+gbpusd,all day,34 Breakdown dead ahead,with H4 trend,4 bars,762,42.4,-3.84,-2.6,0.74,-6.47,-0.79,0/9,25.9,-2927.0
+gbpusd,all day,34 Breakdown dead ahead,with H4 trend,12 bars,713,47.0,-4.14,-1.5,0.83,-9.03,1.46,2/9,45.7,-2954.0
+gbpusd,all day,34 Breakdown dead ahead,with H4 trend,24 bars,610,47.5,-5.02,-1.3,0.84,-11.71,2.31,3/9,57.3,-3063.0
+gbpusd,all day,34 Breakdown dead ahead,with H4 trend,"24 bars, 3 ATR stop",671,37.4,-7.27,-3.1,0.75,-11.33,-2.65,1/9,50.4,-4876.0
+gbpusd,overlap,35 CCI,raw,2 bars,2032,46.2,-2.14,-3.7,0.79,-1.67,-2.62,1/9,18.3,-4354.0
+gbpusd,overlap,35 CCI,raw,session end,1315,47.1,-2.72,-2.5,0.82,-1.91,-3.57,1/9,27.5,-3581.0
+gbpusd,overlap,35 CCI,raw,"session end, 3 ATR stop",1458,46.8,-2.66,-2.8,0.82,-1.97,-3.36,1/9,26.8,-3877.0
+gbpusd,all day,35 CCI,raw,4 bars,4352,45.2,-1.99,-4.0,0.83,-1.53,-2.45,0/9,21.2,-8671.0
+gbpusd,all day,35 CCI,raw,12 bars,2477,48.6,-2.05,-2.0,0.89,-2.1,-2.01,3/9,36.8,-5088.0
+gbpusd,all day,35 CCI,raw,24 bars,1702,48.1,-2.29,-1.2,0.92,-4.29,-0.32,2/9,54.7,-3900.0
+gbpusd,all day,35 CCI,raw,"24 bars, 3 ATR stop",2139,44.2,-2.25,-1.6,0.92,-2.31,-2.19,3/9,50.9,-4813.0
+gbpusd,overlap,35 CCI,with H4 trend,2 bars,846,47.8,-1.98,-2.2,0.8,-1.89,-2.07,2/9,18.3,-1678.0
+gbpusd,overlap,35 CCI,with H4 trend,session end,569,48.7,-0.89,-0.6,0.94,-0.4,-1.35,3/9,27.0,-508.0
+gbpusd,overlap,35 CCI,with H4 trend,"session end, 3 ATR stop",618,48.9,-0.97,-0.7,0.93,-0.64,-1.28,3/9,26.3,-602.0
+gbpusd,all day,35 CCI,with H4 trend,4 bars,1799,46.4,-1.13,-1.5,0.9,0.16,-2.39,2/9,21.2,-2038.0
+gbpusd,all day,35 CCI,with H4 trend,12 bars,1136,49.4,-0.29,-0.2,0.98,0.37,-0.94,5/9,36.3,-328.0
+gbpusd,all day,35 CCI,with H4 trend,24 bars,932,49.6,-0.58,-0.3,0.98,-0.62,-0.55,3/9,52.3,-542.0
+gbpusd,all day,35 CCI,with H4 trend,"24 bars, 3 ATR stop",1125,46.3,0.13,0.1,1.01,0.84,-0.53,4/9,50.6,148.0
+gbpusd,overlap,36 Big tail bars,raw,2 bars,0,,,,,,,,,
+gbpusd,overlap,36 Big tail bars,raw,session end,0,,,,,,,,,
+gbpusd,overlap,36 Big tail bars,raw,"session end, 3 ATR stop",0,,,,,,,,,
+gbpusd,all day,36 Big tail bars,raw,4 bars,4,50.0,-6.23,-0.5,0.43,-10.0,5.1,2/4,15.8,-25.0
+gbpusd,all day,36 Big tail bars,raw,12 bars,4,25.0,-39.75,-1.4,0.09,-40.87,-36.4,1/4,46.9,-159.0
+gbpusd,all day,36 Big tail bars,raw,24 bars,4,25.0,-45.48,-1.7,0.05,-53.63,-21.0,1/4,50.4,-182.0
+gbpusd,all day,36 Big tail bars,raw,"24 bars, 3 ATR stop",4,25.0,-30.96,-2.0,0.08,-30.15,-33.38,1/4,35.9,-124.0
+gbpusd,overlap,36 Big tail bars,with H4 trend,2 bars,0,,,,,,,,,
+gbpusd,overlap,36 Big tail bars,with H4 trend,session end,0,,,,,,,,,
+gbpusd,overlap,36 Big tail bars,with H4 trend,"session end, 3 ATR stop",0,,,,,,,,,
+gbpusd,all day,36 Big tail bars,with H4 trend,4 bars,3,66.7,4.93,0.9,4.44,4.85,5.1,2/3,8.0,15.0
+gbpusd,all day,36 Big tail bars,with H4 trend,12 bars,3,33.3,-13.63,-0.9,0.27,-2.25,-36.4,1/3,23.3,-41.0
+gbpusd,all day,36 Big tail bars,with H4 trend,24 bars,3,33.3,-22.6,-1.2,0.13,-23.4,-21.0,1/3,29.4,-68.0
+gbpusd,all day,36 Big tail bars,with H4 trend,"24 bars, 3 ATR stop",3,33.3,-28.63,-1.3,0.11,-26.25,-33.38,1/3,35.4,-86.0
+gbpusd,overlap,"37 New high, consecutive highs",raw,2 bars,1238,46.4,-0.78,-1.0,0.93,-0.62,-0.93,3/9,21.0,-969.0
+gbpusd,overlap,"37 New high, consecutive highs",raw,session end,1155,47.9,-0.7,-0.6,0.95,0.1,-1.43,4/9,25.5,-808.0
+gbpusd,overlap,"37 New high, consecutive highs",raw,"session end, 3 ATR stop",1163,47.4,-0.73,-0.7,0.94,-0.16,-1.26,3/9,25.2,-849.0
+gbpusd,all day,"37 New high, consecutive highs",raw,4 bars,4126,45.0,-2.33,-3.9,0.82,-1.93,-2.73,0/9,23.6,-9618.0
+gbpusd,all day,"37 New high, consecutive highs",raw,12 bars,2578,47.9,-2.26,-1.9,0.9,-2.77,-1.74,1/9,41.7,-5829.0
+gbpusd,all day,"37 New high, consecutive highs",raw,24 bars,1710,50.7,1.82,1.0,1.07,0.84,2.82,6/9,53.9,3112.0
+gbpusd,all day,"37 New high, consecutive highs",raw,"24 bars, 3 ATR stop",2126,44.1,-1.04,-0.7,0.96,-1.24,-0.84,3/9,51.4,-2212.0
+gbpusd,overlap,"37 New high, consecutive highs",with H4 trend,2 bars,665,47.2,-0.51,-0.4,0.95,0.41,-1.43,3/9,21.2,-341.0
+gbpusd,overlap,"37 New high, consecutive highs",with H4 trend,session end,621,48.8,0.52,0.3,1.04,2.28,-1.18,6/9,25.3,325.0
+gbpusd,overlap,"37 New high, consecutive highs",with H4 trend,"session end, 3 ATR stop",621,48.6,0.65,0.4,1.05,2.37,-1.02,6/9,25.1,402.0
+gbpusd,all day,"37 New high, consecutive highs",with H4 trend,4 bars,2296,44.6,-2.49,-3.4,0.81,-1.76,-3.22,1/9,23.8,-5726.0
+gbpusd,all day,"37 New high, consecutive highs",with H4 trend,12 bars,1714,48.1,-2.91,-2.1,0.87,-2.21,-3.59,2/9,41.6,-4989.0
+gbpusd,all day,"37 New high, consecutive highs",with H4 trend,24 bars,1268,49.4,-2.3,-1.1,0.92,-2.82,-1.8,3/9,55.4,-2922.0
+gbpusd,all day,"37 New high, consecutive highs",with H4 trend,"24 bars, 3 ATR stop",1375,43.2,-1.79,-1.0,0.93,-1.86,-1.72,2/9,51.7,-2460.0
+gbpusd,overlap,38 Awesome oscillator,raw,2 bars,1559,45.8,-2.35,-3.4,0.79,-1.04,-3.63,3/9,19.5,-3659.0
+gbpusd,overlap,38 Awesome oscillator,raw,session end,1459,48.0,-2.52,-2.9,0.81,-1.42,-3.58,3/9,23.6,-3671.0
+gbpusd,overlap,38 Awesome oscillator,raw,"session end, 3 ATR stop",1476,47.8,-2.51,-3.0,0.81,-1.25,-3.74,4/9,23.6,-3711.0
+gbpusd,all day,38 Awesome oscillator,raw,4 bars,6339,44.7,-2.59,-6.6,0.78,-2.58,-2.6,0/9,20.6,-16434.0
+gbpusd,all day,38 Awesome oscillator,raw,12 bars,3315,47.4,-2.45,-2.7,0.88,-2.48,-2.42,2/9,37.4,-8129.0
+gbpusd,all day,38 Awesome oscillator,raw,24 bars,1952,50.2,-0.99,-0.6,0.96,-2.95,0.87,3/9,55.3,-1925.0
+gbpusd,all day,38 Awesome oscillator,raw,"24 bars, 3 ATR stop",2318,45.3,-0.82,-0.6,0.97,-1.33,-0.29,4/9,51.2,-1906.0
+gbpusd,overlap,38 Awesome oscillator,with H4 trend,2 bars,873,47.1,-1.29,-1.5,0.87,0.34,-2.84,2/9,18.9,-1124.0
+gbpusd,overlap,38 Awesome oscillator,with H4 trend,session end,861,48.8,-0.84,-0.8,0.93,0.22,-1.85,2/9,22.3,-726.0
+gbpusd,overlap,38 Awesome oscillator,with H4 trend,"session end, 3 ATR stop",870,48.5,-0.92,-0.9,0.92,0.48,-2.24,2/9,22.3,-802.0
+gbpusd,all day,38 Awesome oscillator,with H4 trend,4 bars,4021,44.5,-2.37,-4.8,0.79,-2.69,-2.08,0/9,20.3,-9544.0
+gbpusd,all day,38 Awesome oscillator,with H4 trend,12 bars,2609,46.6,-2.18,-2.0,0.89,-3.38,-1.04,1/9,37.2,-5682.0
+gbpusd,all day,38 Awesome oscillator,with H4 trend,24 bars,1664,48.5,-1.53,-0.8,0.95,-4.95,1.74,1/9,55.2,-2550.0
+gbpusd,all day,38 Awesome oscillator,with H4 trend,"24 bars, 3 ATR stop",1963,43.2,-3.36,-2.2,0.88,-5.97,-0.83,1/9,51.1,-6601.0
+gbpusd,overlap,39 Second verse,raw,2 bars,214,48.1,0.65,0.4,1.07,4.17,-2.26,6/9,18.8,140.0
+gbpusd,overlap,39 Second verse,raw,session end,212,47.6,0.87,0.4,1.09,5.33,-2.89,5/9,20.4,184.0
+gbpusd,overlap,39 Second verse,raw,"session end, 3 ATR stop",212,47.6,0.74,0.4,1.07,5.36,-3.15,5/9,20.5,157.0
+gbpusd,all day,39 Second verse,raw,4 bars,1028,46.3,-1.08,-1.0,0.91,-1.34,-0.81,4/9,22.1,-1111.0
+gbpusd,all day,39 Second verse,raw,12 bars,881,49.7,0.18,0.1,1.01,1.49,-1.15,5/9,38.8,159.0
+gbpusd,all day,39 Second verse,raw,24 bars,748,50.3,-0.24,-0.1,0.99,2.42,-2.88,4/9,53.5,-183.0
+gbpusd,all day,39 Second verse,raw,"24 bars, 3 ATR stop",768,45.2,0.65,0.3,1.03,5.12,-3.8,5/9,48.8,498.0
+gbpusd,overlap,39 Second verse,with H4 trend,2 bars,121,50.4,0.48,0.2,1.06,5.94,-3.11,5/9,17.7,58.0
+gbpusd,overlap,39 Second verse,with H4 trend,session end,119,47.9,-0.24,-0.1,0.98,6.56,-4.83,4/9,19.7,-28.0
+gbpusd,overlap,39 Second verse,with H4 trend,"session end, 3 ATR stop",119,47.9,-0.36,-0.1,0.96,6.56,-5.03,4/9,19.9,-43.0
+gbpusd,all day,39 Second verse,with H4 trend,4 bars,554,47.5,-0.56,-0.4,0.95,-1.5,0.32,5/9,21.2,-309.0
+gbpusd,all day,39 Second verse,with H4 trend,12 bars,475,49.5,-0.22,-0.1,0.99,-0.54,0.08,4/9,37.5,-103.0
+gbpusd,all day,39 Second verse,with H4 trend,24 bars,399,51.4,-0.22,-0.0,0.99,-0.47,0.0,5/9,56.8,-88.0
+gbpusd,all day,39 Second verse,with H4 trend,"24 bars, 3 ATR stop",408,46.1,1.74,0.5,1.07,7.38,-3.27,6/9,49.9,711.0
+gbpusd,overlap,41 Filtered entry,raw,2 bars,969,46.4,-0.95,-1.0,0.91,-1.45,-0.48,2/9,20.8,-923.0
+gbpusd,overlap,41 Filtered entry,raw,session end,839,47.6,-0.66,-0.5,0.95,-1.1,-0.24,4/9,26.0,-556.0
+gbpusd,overlap,41 Filtered entry,raw,"session end, 3 ATR stop",859,47.3,-0.77,-0.6,0.94,-1.31,-0.22,3/9,25.8,-657.0
+gbpusd,all day,41 Filtered entry,raw,4 bars,2616,45.0,-2.68,-4.1,0.79,-3.1,-2.24,1/9,22.9,-6998.0
+gbpusd,all day,41 Filtered entry,raw,12 bars,1558,47.7,-1.86,-1.4,0.91,-1.9,-1.82,3/9,38.3,-2896.0
+gbpusd,all day,41 Filtered entry,raw,24 bars,1103,51.9,-0.3,-0.1,0.99,-0.65,0.04,6/9,53.3,-332.0
+gbpusd,all day,41 Filtered entry,raw,"24 bars, 3 ATR stop",1450,45.8,-1.44,-0.9,0.94,-0.74,-2.13,3/9,49.8,-2089.0
+gbpusd,overlap,41 Filtered entry,with H4 trend,2 bars,564,48.6,-0.11,-0.1,0.99,0.14,-0.34,4/9,21.7,-64.0
+gbpusd,overlap,41 Filtered entry,with H4 trend,session end,484,49.2,0.49,0.3,1.04,0.48,0.5,5/9,26.1,237.0
+gbpusd,overlap,41 Filtered entry,with H4 trend,"session end, 3 ATR stop",485,49.1,0.5,0.3,1.04,0.65,0.36,4/9,26.0,244.0
+gbpusd,all day,41 Filtered entry,with H4 trend,4 bars,1520,47.0,-2.26,-2.6,0.82,-3.52,-0.97,2/9,22.6,-3433.0
+gbpusd,all day,41 Filtered entry,with H4 trend,12 bars,992,48.3,-0.72,-0.4,0.96,-1.33,-0.13,4/9,37.7,-718.0
+gbpusd,all day,41 Filtered entry,with H4 trend,24 bars,801,50.6,-0.68,-0.3,0.98,-2.73,1.37,5/9,54.2,-542.0
+gbpusd,all day,41 Filtered entry,with H4 trend,"24 bars, 3 ATR stop",855,45.8,-0.73,-0.3,0.97,-0.98,-0.48,4/9,51.2,-625.0
+gbpusd,overlap,B1 The Ultimate,raw,2 bars,1902,47.8,-1.99,-3.1,0.82,-1.45,-2.52,1/9,20.3,-3792.0
+gbpusd,overlap,B1 The Ultimate,raw,session end,1686,48.6,-2.1,-2.5,0.85,-0.93,-3.25,2/9,25.1,-3542.0
+gbpusd,overlap,B1 The Ultimate,raw,"session end, 3 ATR stop",1772,48.3,-2.04,-2.5,0.85,-1.01,-3.03,2/9,24.7,-3613.0
+gbpusd,all day,B1 The Ultimate,raw,4 bars,7632,45.7,-1.73,-5.1,0.84,-1.89,-1.57,2/9,20.0,-13186.0
+gbpusd,all day,B1 The Ultimate,raw,12 bars,3707,47.9,-1.76,-1.9,0.91,-2.75,-0.78,2/9,37.3,-6536.0
+gbpusd,all day,B1 The Ultimate,raw,24 bars,2068,47.2,-0.59,-0.4,0.98,-0.4,-0.79,4/9,53.9,-1223.0
+gbpusd,all day,B1 The Ultimate,raw,"24 bars, 3 ATR stop",2506,43.2,-1.51,-1.0,0.94,-2.24,-0.76,2/9,51.7,-3786.0
+gbpusd,overlap,B1 The Ultimate,with H4 trend,2 bars,962,47.3,-2.04,-2.2,0.82,-2.16,-1.93,1/9,20.1,-1966.0
+gbpusd,overlap,B1 The Ultimate,with H4 trend,session end,872,49.5,-1.41,-1.2,0.89,-1.42,-1.39,3/9,25.1,-1227.0
+gbpusd,overlap,B1 The Ultimate,with H4 trend,"session end, 3 ATR stop",912,49.0,-1.17,-1.1,0.91,-1.2,-1.14,2/9,24.3,-1067.0
+gbpusd,all day,B1 The Ultimate,with H4 trend,4 bars,4515,45.5,-1.7,-3.9,0.84,-2.08,-1.34,2/9,20.1,-7694.0
+gbpusd,all day,B1 The Ultimate,with H4 trend,12 bars,2799,48.2,-1.04,-1.1,0.95,-1.38,-0.72,3/9,37.1,-2917.0
+gbpusd,all day,B1 The Ultimate,with H4 trend,24 bars,1789,47.9,-2.32,-1.2,0.92,-3.08,-1.59,2/9,54.4,-4150.0
+gbpusd,all day,B1 The Ultimate,with H4 trend,"24 bars, 3 ATR stop",2174,44.7,-1.4,-1.0,0.95,-2.33,-0.48,2/9,51.3,-3043.0
+gbpusd,overlap,"B2 Day of week, with a twist",raw,2 bars,1866,45.0,-2.52,-4.3,0.75,-2.72,-2.31,0/9,17.4,-4694.0
+gbpusd,overlap,"B2 Day of week, with a twist",raw,session end,933,48.3,-2.3,-1.7,0.86,-2.56,-2.04,3/9,30.6,-2147.0
+gbpusd,overlap,"B2 Day of week, with a twist",raw,"session end, 3 ATR stop",1050,48.7,-2.01,-1.7,0.87,-1.88,-2.15,4/9,29.3,-2111.0
+gbpusd,all day,"B2 Day of week, with a twist",raw,4 bars,4204,44.0,-3.06,-6.4,0.74,-3.73,-2.52,0/9,20.3,-12865.0
+gbpusd,all day,"B2 Day of week, with a twist",raw,12 bars,1869,47.4,-4.15,-3.4,0.8,-4.92,-3.37,3/9,36.6,-7750.0
+gbpusd,all day,"B2 Day of week, with a twist",raw,24 bars,936,48.1,-6.09,-2.6,0.79,-9.03,-3.14,3/9,52.0,-5697.0
+gbpusd,all day,"B2 Day of week, with a twist",raw,"24 bars, 3 ATR stop",1376,43.1,-4.29,-2.6,0.84,-6.37,-1.8,2/9,49.6,-5900.0
+gbpusd,overlap,"B2 Day of week, with a twist",with H4 trend,2 bars,960,43.9,-3.26,-4.0,0.69,-3.43,-3.09,0/9,17.4,-3125.0
+gbpusd,overlap,"B2 Day of week, with a twist",with H4 trend,session end,487,48.9,-1.87,-1.0,0.88,-1.6,-2.12,4/9,29.7,-910.0
+gbpusd,overlap,"B2 Day of week, with a twist",with H4 trend,"session end, 3 ATR stop",550,48.4,-1.91,-1.2,0.88,-1.39,-2.45,4/9,29.2,-1053.0
+gbpusd,all day,"B2 Day of week, with a twist",with H4 trend,4 bars,2184,44.3,-3.26,-5.2,0.72,-3.81,-2.86,0/9,20.2,-7128.0
+gbpusd,all day,"B2 Day of week, with a twist",with H4 trend,12 bars,993,45.8,-3.73,-2.3,0.81,-5.33,-2.26,2/9,35.6,-3705.0
+gbpusd,all day,"B2 Day of week, with a twist",with H4 trend,24 bars,531,48.4,-5.21,-1.8,0.82,-7.2,-3.35,2/9,52.8,-2765.0
+gbpusd,all day,"B2 Day of week, with a twist",with H4 trend,"24 bars, 3 ATR stop",756,43.5,-3.2,-1.4,0.88,-5.25,-1.11,2/9,50.0,-2419.0

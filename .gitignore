@@ -1,0 +1,10 @@
+# copyrighted book page photos: kept locally only
+*.jpeg
+*.jpg
+# market data (12 GB, re-downloadable) and environments
+research/data/
+research/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/

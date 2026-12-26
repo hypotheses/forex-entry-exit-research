@@ -1,0 +1,58 @@
+pair,levels,filter,exit,trades,win_%,avg_pips,t_stat,pf,long_avg,short_avg,yrs+,total,max_dd
+eurgbp,"F1 band fade, 1.5 ATR from mid",none,60 minutes,6530,42.5,-1.69,-12.35,0.64,-1.67,-1.72,0/9,-11065,11051
+eurgbp,"F1 band fade, 1.5 ATR from mid",none,session end,2332,46.5,-1.82,-4.18,0.79,-2.4,-1.36,0/9,-4256,4299
+eurgbp,"F1 band fade, 1.5 ATR from mid",none,"target mid, 3 ATR stop, 60 min",8660,56.8,-1.45,-16.64,0.62,-1.36,-1.53,0/9,-12546,12577
+eurgbp,"F1 band fade, 1.5 ATR from mid",with H1 trend,60 minutes,3655,43.1,-1.49,-8.24,0.68,-1.68,-1.33,0/9,-5455,5480
+eurgbp,"F1 band fade, 1.5 ATR from mid",with H1 trend,session end,2054,45.1,-1.41,-3.29,0.81,-1.81,-1.03,1/9,-2889,2931
+eurgbp,"F1 band fade, 1.5 ATR from mid",with H1 trend,"target mid, 3 ATR stop, 60 min",4255,56.0,-1.36,-11.01,0.64,-1.49,-1.25,0/9,-5781,5797
+eurgbp,"F1 band fade, 1.5 ATR from mid",H1 ADX < 20,60 minutes,2117,42.9,-1.51,-6.38,0.66,-1.57,-1.45,0/9,-3188,3167
+eurgbp,"F1 band fade, 1.5 ATR from mid",H1 ADX < 20,session end,863,46.2,-1.85,-2.6,0.77,-2.28,-1.48,1/9,-1595,1610
+eurgbp,"F1 band fade, 1.5 ATR from mid",H1 ADX < 20,"target mid, 3 ATR stop, 60 min",2812,57.5,-1.32,-9.36,0.63,-1.33,-1.32,0/9,-3725,3699
+eurgbp,"F1 band fade, 2.5 ATR from mid",none,60 minutes,4027,45.3,-1.36,-7.32,0.71,-1.32,-1.39,0/9,-5475,5502
+eurgbp,"F1 band fade, 2.5 ATR from mid",none,session end,2163,47.0,-1.05,-2.43,0.86,-1.16,-0.97,1/9,-2280,2390
+eurgbp,"F1 band fade, 2.5 ATR from mid",none,"target mid, 3 ATR stop, 60 min",4704,51.8,-1.27,-9.19,0.71,-1.12,-1.39,0/9,-5963,5999
+eurgbp,"F1 band fade, 2.5 ATR from mid",with H1 trend,60 minutes,2000,45.8,-1.24,-4.71,0.74,-1.6,-0.92,0/9,-2477,2550
+eurgbp,"F1 band fade, 2.5 ATR from mid",with H1 trend,session end,1470,46.7,-1.01,-2.05,0.85,-1.58,-0.48,2/9,-1479,1562
+eurgbp,"F1 band fade, 2.5 ATR from mid",with H1 trend,"target mid, 3 ATR stop, 60 min",2244,51.1,-1.16,-5.84,0.73,-1.4,-0.96,0/9,-2613,2683
+eurgbp,"F1 band fade, 2.5 ATR from mid",H1 ADX < 20,60 minutes,1289,44.3,-1.24,-4.0,0.72,-1.08,-1.37,0/9,-1602,1671
+eurgbp,"F1 band fade, 2.5 ATR from mid",H1 ADX < 20,session end,777,45.8,-1.33,-1.86,0.82,-1.33,-1.33,3/9,-1034,1149
+eurgbp,"F1 band fade, 2.5 ATR from mid",H1 ADX < 20,"target mid, 3 ATR stop, 60 min",1514,51.4,-1.19,-5.29,0.72,-1.15,-1.23,0/9,-1807,1803
+eurgbp,"F2 step fade, 1 ATR from close",none,60 minutes,7028,43.4,-1.58,-11.73,0.67,-1.67,-1.54,0/9,-11137,11152
+eurgbp,"F2 step fade, 1 ATR from close",none,session end,2336,48.8,-1.21,-2.7,0.86,-1.71,-0.96,2/9,-2822,2960
+eurgbp,"F2 step fade, 1 ATR from close",none,"target mid, 3 ATR stop, 60 min",14593,48.3,-1.36,-23.59,0.55,-1.31,-1.39,0/9,-19864,19881
+eurgbp,"F2 step fade, 1 ATR from close",with H1 trend,60 minutes,5272,43.9,-1.37,-8.81,0.71,-1.55,-1.23,0/9,-7202,7222
+eurgbp,"F2 step fade, 1 ATR from close",with H1 trend,session end,2296,45.2,-1.23,-2.83,0.85,-1.79,-0.71,3/9,-2834,2876
+eurgbp,"F2 step fade, 1 ATR from close",with H1 trend,"target mid, 3 ATR stop, 60 min",9871,38.3,-1.38,-22.8,0.47,-1.51,-1.31,0/9,-13626,13643
+eurgbp,"F2 step fade, 1 ATR from close",H1 ADX < 20,60 minutes,2269,42.7,-1.38,-6.1,0.69,-1.29,-1.43,1/9,-3135,3233
+eurgbp,"F2 step fade, 1 ATR from close",H1 ADX < 20,session end,876,49.2,-0.47,-0.65,0.94,-0.4,-0.51,3/9,-415,525
+eurgbp,"F2 step fade, 1 ATR from close",H1 ADX < 20,"target mid, 3 ATR stop, 60 min",4783,48.1,-1.38,-14.6,0.53,-1.3,-1.42,0/9,-6605,6579
+eurgbp,"F2 step fade, 2 ATR from close",none,60 minutes,1701,46.3,-1.45,-4.41,0.73,-1.17,-1.61,0/9,-2459,2657
+eurgbp,"F2 step fade, 2 ATR from close",none,session end,1400,47.5,-1.19,-2.24,0.84,-0.82,-1.39,2/9,-1664,1969
+eurgbp,"F2 step fade, 2 ATR from close",none,"target mid, 3 ATR stop, 60 min",2215,51.3,-1.36,-6.54,0.69,-1.13,-1.49,0/9,-3008,3139
+eurgbp,"F2 step fade, 2 ATR from close",with H1 trend,60 minutes,921,45.2,-1.58,-3.33,0.71,-1.39,-1.69,0/9,-1451,1487
+eurgbp,"F2 step fade, 2 ATR from close",with H1 trend,session end,831,45.5,-0.86,-1.19,0.88,-0.12,-1.33,2/9,-711,811
+eurgbp,"F2 step fade, 2 ATR from close",with H1 trend,"target mid, 3 ATR stop, 60 min",1126,49.4,-1.42,-4.71,0.69,-0.89,-1.73,0/9,-1593,1620
+eurgbp,"F2 step fade, 2 ATR from close",H1 ADX < 20,60 minutes,570,44.7,-1.47,-2.9,0.71,-1.45,-1.47,0/9,-835,862
+eurgbp,"F2 step fade, 2 ATR from close",H1 ADX < 20,session end,480,45.4,-2.12,-2.56,0.71,-1.92,-2.24,0/9,-1019,1077
+eurgbp,"F2 step fade, 2 ATR from close",H1 ADX < 20,"target mid, 3 ATR stop, 60 min",743,49.8,-1.71,-5.16,0.61,-1.53,-1.81,1/9,-1270,1280
+eurgbp,"F2 step fade, 3 ATR from close",none,60 minutes,451,45.2,-2.07,-2.7,0.7,-1.68,-2.29,2/9,-932,985
+eurgbp,"F2 step fade, 3 ATR from close",none,session end,430,47.7,-2.33,-2.07,0.74,-0.93,-3.13,1/9,-1001,1083
+eurgbp,"F2 step fade, 3 ATR from close",none,"target mid, 3 ATR stop, 60 min",549,44.8,-2.02,-3.89,0.67,-1.36,-2.41,1/9,-1108,1137
+eurgbp,"F2 step fade, 3 ATR from close",with H1 trend,60 minutes,222,45.9,-1.94,-1.61,0.73,-0.58,-2.77,2/9,-431,581
+eurgbp,"F2 step fade, 3 ATR from close",with H1 trend,session end,213,46.9,-1.15,-0.61,0.88,0.76,-2.28,3/9,-245,549
+eurgbp,"F2 step fade, 3 ATR from close",with H1 trend,"target mid, 3 ATR stop, 60 min",275,43.3,-1.79,-2.19,0.72,-0.08,-2.88,1/9,-492,577
+eurgbp,"F2 step fade, 3 ATR from close",H1 ADX < 20,60 minutes,147,45.6,-2.34,-1.71,0.68,-4.36,-1.38,2/9,-343,366
+eurgbp,"F2 step fade, 3 ATR from close",H1 ADX < 20,session end,143,42.7,-3.95,-1.96,0.61,-3.47,-4.17,2/9,-564,567
+eurgbp,"F2 step fade, 3 ATR from close",H1 ADX < 20,"target mid, 3 ATR stop, 60 min",184,42.4,-2.55,-3.03,0.59,-2.98,-2.34,0/9,-470,487
+eurgbp,"F3 range fade, 20-bar low/high",none,60 minutes,6322,43.6,-1.4,-9.92,0.69,-1.41,-1.39,0/9,-8839,8884
+eurgbp,"F3 range fade, 20-bar low/high",none,session end,2334,46.4,-1.56,-3.58,0.81,-2.09,-1.12,0/9,-3646,3631
+eurgbp,"F3 range fade, 20-bar low/high",none,"target mid, 3 ATR stop, 60 min",8750,55.5,-1.2,-12.74,0.7,-1.16,-1.23,0/9,-10501,10523
+eurgbp,"F3 range fade, 20-bar low/high",with H1 trend,60 minutes,3396,44.1,-1.27,-6.64,0.72,-1.5,-1.06,0/9,-4311,4337
+eurgbp,"F3 range fade, 20-bar low/high",with H1 trend,session end,1999,44.6,-1.15,-2.68,0.84,-1.51,-0.8,2/9,-2299,2363
+eurgbp,"F3 range fade, 20-bar low/high",with H1 trend,"target mid, 3 ATR stop, 60 min",4271,55.2,-1.16,-8.65,0.71,-1.33,-1.01,0/9,-4952,4979
+eurgbp,"F3 range fade, 20-bar low/high",H1 ADX < 20,60 minutes,2033,42.7,-1.43,-6.01,0.68,-1.47,-1.39,0/9,-2905,2928
+eurgbp,"F3 range fade, 20-bar low/high",H1 ADX < 20,session end,872,46.6,-1.41,-2.01,0.82,-1.95,-0.96,2/9,-1227,1490
+eurgbp,"F3 range fade, 20-bar low/high",H1 ADX < 20,"target mid, 3 ATR stop, 60 min",2849,54.9,-1.22,-7.93,0.69,-1.27,-1.17,0/9,-3465,3451
+eurgbp,"F1 2.5 ATR, fill only 0.0 pip through",none,60 minutes,4027,45.3,-1.36,-7.32,0.71,-1.32,-1.39,0/9,-5475,5502
+eurgbp,"F1 2.5 ATR, fill only 0.2 pip through",none,60 minutes,3853,44.4,-1.48,-7.7,0.7,-1.37,-1.58,0/9,-5703,5734
+eurgbp,"F1 2.5 ATR, fill only 0.5 pip through",none,60 minutes,3580,43.2,-1.78,-8.73,0.65,-1.68,-1.86,0/9,-6360,6404

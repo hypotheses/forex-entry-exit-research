@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entry and exit strategy notes</title>
+<meta name="claude:search" content="Study notes that summarise the trade entry and exit rules in Kevin J. Davey's book Entry and Exit Confessions of a Champion Trader. Each entry and exit appears as a card with the idea, the long and short rule, default parameters and the markets it was used on. Cards can be filtered by style, by currency use, or searched. A trading strategy cheat sheet and reference.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a reference sheet. Summary and filters on top, then a grid of uniform rule cards
+   (entries), then exits. Long/short rules are set in mono with a green/red side stripe. */
+:root{
+  --bg:#f1f4f7; --surface:#ffffff; --ink:#15212c; --muted:#586777; --line:#d5dde5;
+  --accent:#1c5fa6; --accent-soft:#e3eefa;
+  --long:#17794a; --long-soft:#e4f4ec; --short:#b3362d; --short-soft:#fbe9e7; --warn:#8a5a00; --warn-soft:#fdf2d8;
+  --display:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#0f151b; --surface:#18212a; --ink:#e5ebf0; --muted:#95a3b0; --line:#2b3742;
+    --accent:#6cabec; --accent-soft:#1b2f44;
+    --long:#4fc48c; --long-soft:#14301f; --short:#f17b70; --short-soft:#3a1c1a; --warn:#e9b949; --warn-soft:#33290f;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0f151b; --surface:#18212a; --ink:#e5ebf0; --muted:#95a3b0; --line:#2b3742;
+  --accent:#6cabec; --accent-soft:#1b2f44;
+  --long:#4fc48c; --long-soft:#14301f; --short:#f17b70; --short-soft:#3a1c1a; --warn:#e9b949; --warn-soft:#33290f;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{padding:36px 0 20px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:2.3rem;font-weight:600}
+h2{font-size:1.55rem;font-weight:600;margin-bottom:4px}
+h3{font-size:1.15rem;font-weight:600}
+p{margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.lede{max-width:66ch;color:var(--muted);margin-top:10px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font-size:.92rem;color:var(--muted)}
+.facts b{color:var(--ink);font-variant-numeric:tabular-nums}
+.jump{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:.95rem}
+
+section{padding:26px 0}
+.sub{color:var(--muted);max-width:66ch;margin-bottom:16px}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:18px 20px}
+.panel ol,.panel ul{margin:10px 0 0;padding-left:1.2em;display:grid;gap:7px}
+.panel.warn{border-left:4px solid var(--warn)}
+.panel.warn h3{color:var(--warn)}
+
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font:500 .88rem var(--body);padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.chip:hover{border-color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+#q{flex:1 1 180px;min-width:0;font:inherit;font-size:.92rem;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink)}
+#count{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card.missing{border-style:dashed;background:transparent}
+.head{display:flex;gap:12px;align-items:baseline}
+.num{font:500 .82rem var(--mono);color:var(--accent);background:var(--accent-soft);padding:2px 7px;border-radius:4px;white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.74rem;letter-spacing:.02em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 6px}
+.tag.fx{color:var(--accent);border-color:var(--accent)}
+.idea{font-size:.95rem}
+.rule{font:400 .82rem/1.5 var(--mono);padding:7px 10px;border-radius:4px;border-left:3px solid;overflow-wrap:anywhere}
+.rule b{font:600 .72rem var(--body);letter-spacing:.05em;text-transform:uppercase;display:block;margin-bottom:2px}
+.rule.long{background:var(--long-soft);border-color:var(--long)} .rule.long b{color:var(--long)}
+.rule.short{background:var(--short-soft);border-color:var(--short)} .rule.short b{color:var(--short)}
+.rule.exit{background:var(--accent-soft);border-color:var(--accent)} .rule.exit b{color:var(--accent)}
+.meta{font-size:.84rem;color:var(--muted);display:grid;gap:3px;margin-top:auto}
+.meta span b{color:var(--ink);font-weight:500}
+.note{font-size:.84rem;background:var(--warn-soft);color:var(--ink);border-radius:4px;padding:6px 10px}
+.empty{color:var(--muted);padding:20px 0}
+.legend{font:400 .84rem var(--mono);color:var(--muted);margin-bottom:16px;overflow-wrap:anywhere}
+footer{padding:26px 0 48px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line);margin-top:20px}
+footer p{max-width:75ch;margin-bottom:8px}
+@media (max-width:420px){h1{font-size:1.8rem}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <h1>Entry and exit strategy notes</h1>
+  <p class="lede">A summary of the trade entries and exits in Kevin J. Davey's <i>Entry and Exit Confessions of a Champion Trader</i>, written from photographs of pages 15 to 87. Rules are paraphrased; defaults are the values printed in the book's TradeStation code.</p>
+  <div class="facts">
+    <span><b>41</b> entries</span>
+    <span><b>2</b> bonus entries</span>
+    <span><b>11</b> exits</span>
+    <span><b>5</b> entries the author used on currencies</span>
+    
+  </div>
+  <nav class="jump" aria-label="Sections">
+    <a href="#read-first">Read first</a><a href="#entries">Entries</a><a href="#exits">Exits</a>
+  </nav>
+</div></header>
+
+<section id="read-first"><div class="wrap">
+  <div class="two">
+    <div class="panel warn">
+      <h3>The author's warning (p. 49)</h3>
+      <ul>
+        <li>These are building blocks. Pairing any entry with any exit and trading it is a mistake.</li>
+        <li>Optimising every parameter over all your history and trading the best set is a worse mistake.</li>
+        <li>Put every candidate strategy through a fixed test process before real money goes in.</li>
+        <li>Expect most candidates to fail the tests.</li>
+        <li>Keep developing. Markets change, so the work does not finish.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Ideas that keep coming back</h3>
+      <ul>
+        <li><b>ADX as a gate.</b> Sometimes it demands a flat market before a breakout (#4), sometimes a trend (#7, #27, #28), sometimes a middle band (#6).</li>
+        <li><b>Simple momentum.</b> Close compared with the close N bars ago confirms or filters many signals.</li>
+        <li><b>ATR sizing.</b> Breakout distances, volatility filters, stops and trailing exits scale with average true range.</li>
+        <li><b>Time restrictions.</b> Hour, weekday or half of the year. Have the reason before you run the test, or the best day is likely data mining.</li>
+        <li><b>Symmetry.</b> Long and short rules mirror each other. Asymmetric rules add things to tune and tend to disappoint live.</li>
+        <li><b>Short bar patterns.</b> Three to five bars, with little to optimise.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<div class="bar"><div class="wrap">
+  <button class="chip" data-f="all" aria-pressed="true">All</button>
+  <button class="chip" data-f="breakout" aria-pressed="false">Breakout</button>
+  <button class="chip" data-f="momentum" aria-pressed="false">Momentum</button>
+  <button class="chip" data-f="countertrend" aria-pressed="false">Countertrend</button>
+  <button class="chip" data-f="oscillator" aria-pressed="false">Oscillator</button>
+  <button class="chip" data-f="pattern" aria-pressed="false">Bar pattern</button>
+  <button class="chip" data-f="calendar" aria-pressed="false">Day and time</button>
+  <button class="chip" data-f="fx" aria-pressed="false">Used on currencies</button>
+  <input id="q" type="search" placeholder="Search entries and exits, e.g. ADX, RSI, gold" aria-label="Search entries and exits">
+  <span id="count"></span>
+</div></div>
+
+<section id="entries"><div class="wrap">
+  <h2>Entries</h2>
+  <p class="sub">Unless a card says otherwise, the order goes in on the next bar. A market order fills at the next open. A stop order fills only if price trades through the stated level.</p>
+  <p class="legend">O H L C = this bar's open, high, low, close · C[2] = close two bars ago · SMA(n), EMA(n), ATR(n), ADX(n), RSI(n) = indicator over n bars</p>
+  <div class="grid" id="entryGrid"></div>
+  <p class="empty" id="entryEmpty" hidden>No entries match. Clear the search or choose All.</p>
+</div></section>
+
+<section id="exits"><div class="wrap">
+  <h2>Exits</h2>
+  <p class="sub">The author's favourite is the plain timed exit (#3). A stop loss and a profit target are both optional.</p>
+  <div class="grid" id="exitGrid"></div>
+  <p class="empty" id="exitEmpty" hidden>No exits match. Clear the search or choose All.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <p><b>Source.</b> Kevin J. Davey, <i>Entry and Exit Confessions of a Champion Trader</i>. These are study notes. The book has the full explanations, code and equity curves.</p>
+  <p>The rules here are untested by these notes and are not trading advice.</p>
+</div></footer>
+
+<script>
+const ENTRIES = [
+ {n:"1", name:"Go with the flow", pages:[15], tags:["momentum"], markets:"Metals",
+  idea:"Trade in the direction of one-bar momentum, and flip the position as soon as a bar closes with the open loss past a set amount.",
+  long:"C > C[1] and (flat, or open loss > openloss) → buy at market",
+  short:"C < C[1] and (flat, or open loss > openloss) → sell short at market",
+  params:"openloss = $1,000 per contract"},
+ {n:"2", name:"Everyone loves Friday", pages:[16], tags:["calendar","momentum"], markets:"Various energy markets, daily bars",
+  idea:"Evaluate once a week, on Friday's close. If that close is the highest or lowest of the recent window, enter at the next bar's open, which is Monday or Sunday night. The position is therefore not opened before the weekend.",
+  long:"Friday and C is the highest close of 25 bars → buy at next open",
+  short:"Friday and C is the lowest close of 25 bars → sell short at next open",
+  params:"bbars = 25",
+  note:"On intraday bars, change the code so the signal comes only from the last bar of the day."},
+ {n:"3", name:"Books can be great", pages:[17], tags:["countertrend"], markets:"Stocks, stock indices",
+  idea:"Adapted from Tushar Chande's Beyond Technical Analysis and extended to trade both sides. It fades a moving average cross.",
+  long:"SMA(5) crosses below SMA(10) and C < SMA(5) → buy at market",
+  short:"SMA(5) crosses above SMA(10) and C > SMA(5) → sell short at market",
+  params:"short MA = 5, long MA = 10"},
+ {n:"4", name:"Breakout with a twist", pages:[18,19], tags:["breakout"], markets:"Metals",
+  idea:"Most breakouts fail, so take them only when ADX shows a flat market. Breakouts out of quiet periods are more likely to start a large trend.",
+  long:"ADX(15) < 20 → buy stop at the highest high of the last 10 bars",
+  short:"ADX(15) < 20 → sell stop at the lowest low of the last 10 bars",
+  params:"lookback = 10, ADX length = 15, ADX ceiling = 20",
+  note:"Your margin notes: “10 period lookback?” and “ADX filter criteria”."},
+ {n:"5", name:"Average true range based breakout", pages:[19,20], tags:["breakout"], markets:"Grains and other agricultural markets",
+  idea:"A new high is not enough. Price has to move a multiple of recent average true range beyond the close before the trade triggers.",
+  long:"Buy stop at C + XX × ATR(15)",
+  short:"Sell stop at C − XX × ATR(15)",
+  params:"XX = 1, ATR length = 15"},
+ {n:"6", name:"Percent ranker", pages:[20,21], tags:["momentum"], markets:"Not stated",
+  idea:"Low closes tend to lead to lower prices and high closes to higher ones. Trade only when ADX shows a trend that is present and not extreme.",
+  long:"20 < ADX(14) < 30 and C > 75th percentile of the last 25 closes → buy at market",
+  short:"20 < ADX(14) < 30 and C < 25th percentile of the last 25 closes → sell short at market",
+  params:"xbars = 25, ADX band = 20 to 30"},
+ {n:"7", name:"Intraday breakout", pages:[21,22,23], tags:["breakout","calendar"], markets:"Intraday bars only. Energies and stocks given as examples",
+  idea:"Break of yesterday's high or low, allowed only inside a set time window, once per day, and only when ADX shows a trend.",
+  long:"Time within window, no entry yet today, ADX(10) ≥ 20 → buy stop at yesterday's high + offset",
+  short:"Same conditions → sell stop at yesterday's low − offset",
+  params:"window 9:45 to 10:45, offset = 0.1 points, ADX length = 10, threshold = 20",
+  note:"Suggested windows: 10:30 to 11:30 Eastern for energies, 9:45 to 10:45 for stocks."},
+ {n:"8", name:"Intraday breakout with expanding range", pages:[23,24,25], tags:["breakout","calendar"], markets:"Intraday bars only",
+  idea:"Entry #7 with one more condition. Yesterday's range must be larger than the range two days ago, on the view that range expansion continues.",
+  long:"Entry #7 conditions and (yesterday's high − low) > (range two days ago) → buy stop at yesterday's high + offset",
+  short:"Same conditions → sell stop at yesterday's low − offset",
+  params:"Same as Entry #7",
+  note:"Your margin note: “break out from yesterday with adequate momentum”."},
+ {n:"9", name:"Day of week trading", pages:[25,26], tags:["calendar","breakout"], markets:"Minute bars. Energy report given as the example",
+  idea:"Use a weekday bias. Choose the day for a reason you had before testing, such as the weekly energy report on Wednesdays.",
+  long:"At 9:35 on Wednesday → buy stop at yesterday's high",
+  short:"At 9:35 on Thursday → sell stop at yesterday's low",
+  params:"time = 9:35, long day = Wednesday, short day = Thursday",
+  note:"The order is live for one bar, so trades are infrequent."},
+ {n:"10", name:"Enhanced day of week trading", pages:[26,27], tags:["calendar","breakout","momentum"], markets:"Minute bars",
+  idea:"Entry #9 with a momentum condition added. Shown as the way to build entries: add or remove one filter at a time.",
+  long:"9:35 on Wednesday and C > C[10] → buy stop at yesterday's high",
+  short:"9:35 on Thursday and C < C[10] → sell stop at yesterday's low",
+  params:"xbars = 10",
+  note:"Produces fewer trades than Entry #9."},
+ {n:"11", name:"Not day of week trading", pages:[27,28], tags:["calendar","breakout"], markets:"Not stated",
+  idea:"The reverse of Entry #9. Exclude one weekday on each side and trade the rest.",
+  long:"Any day except Wednesday → buy stop at yesterday's high",
+  short:"Any day except Thursday → sell stop at yesterday's low",
+  params:"excluded days: Wednesday (long), Thursday (short)"},
+ {n:"12", name:"RSI trigger", pages:[28,29], tags:["oscillator","momentum"], markets:"Stocks, ETFs, stock indices",
+  idea:"A short RSI paired with the close against a short average.",
+  long:"RSI(5) < 80 and C > SMA(5) → buy at market",
+  short:"RSI(5) > 20 and C < SMA(5) → sell short at market",
+  params:"RSI length = 5, threshold = 80 (short side uses 100 − 80), average = 5",
+  note:"Your margin notes: “RSI(5)” and “RSI 20/80”."},
+ {n:"13", name:"Moving average cross, with a twist", pages:[29,30], tags:["momentum"], markets:"Softs and agricultural futures",
+  idea:"The standard cross, taken only if the close has not already run away from the prior bar. This removes crosses caused by a price spike.",
+  long:"SMA(10) crosses above SMA(20) and C < L[1] + XX → buy at market",
+  short:"SMA(10) crosses below SMA(20) and C > H[1] − XX → sell short at market",
+  params:"fast = 10, slow = 20, XX = 3 (in price units of the instrument)"},
+ {n:"14", name:"Split week, part 1", pages:[30,31,32], tags:["calendar","breakout"], fx:true, markets:"Metals and currencies",
+  idea:"Midweek days behave differently from the days next to a weekend. Take new-high breakouts on Tuesday to Thursday, and only when volatility is low.",
+  long:"Tue, Wed or Thu, and H is the highest high of 15 bars, and C is the highest close of 15 bars, and ATR(14) in dollars < maxl → buy at market",
+  short:"Same days, L is the lowest low and C the lowest close of 15 bars, same ATR limit → sell short at market",
+  params:"bbars = 15, maxl = $2,500 per contract (ATR × point value)",
+  note:"The book shows the equity curve with a trailing exit."},
+ {n:"15", name:"Split week, part 2", pages:[32,33], tags:["calendar","breakout"], fx:true, markets:"Metals and currencies",
+  idea:"The same rule as Entry #14, restricted to the two days around the weekend.",
+  long:"Fri or Mon, and H is the highest high of 15 bars, and C is the highest close of 15 bars, and ATR(14) in dollars < maxl → buy at market",
+  short:"Fri or Mon, L is the lowest low and C the lowest close of 15 bars, same ATR limit → sell short at market",
+  params:"bbars = 15, maxl = $2,500 per contract"},
+ {n:"16", name:"Introducing serial correlation", pages:[34,35], tags:["countertrend"], markets:"Not stated",
+  idea:"Let the previous trade's result set how long to wait. Wait a few bars after a winner, longer after a loser. The signal itself is countertrend.",
+  long:"(No trades yet, or last trade won and ≥ 5 bars since exit, or last trade lost and ≥ 20 bars since exit) and C is the lowest close of 15 bars → buy at market",
+  short:"Same gate and C is the highest close of 15 bars → sell short at market",
+  params:"xbars = 15, wait 5 bars after a win, 20 after a loss",
+  note:"The waits can be swapped. Test which way suits the market."},
+ {n:"17", name:"Back in style", pages:[35,36], tags:["pattern"], markets:"Stocks",
+  idea:"A four-bar pattern modified from Michael Harris. It worked in the early 2000s, faded from 2011 to 2017 and recovered in 2018.",
+  long:"H[3] < L and L < H[1] and H < H[2] and H[1] < H[2] → buy at next open",
+  short:"L[3] > H and H > L[1] and L > L[2] and L[1] > L[2] → sell short at next open",
+  params:"None"},
+ {n:"18", name:"Where you at?", pages:[36,37,38], tags:["countertrend","oscillator"], markets:"Stocks and stock indices",
+  idea:"Where the close sits in the two-bar range, like a stochastic. Sell a close in the upper part and buy one in the lower part. Skips early night hours on 24-hour markets.",
+  long:"Time outside 16:00 to 23:00 and (C − LL) / (HH − LL) ≤ 1 − thresh → buy at market",
+  short:"Time outside 16:00 to 23:00 and (C − LL) / (HH − LL) ≥ thresh → sell short at market",
+  params:"thresh = 0.5, LL = lower of L and L[1], HH = higher of H and H[1]"},
+ {n:"19", name:"Exponentially better", pages:[38,39], tags:["momentum","breakout"], markets:"Any market. First used on metals",
+  idea:"A two-EMA cross where the slow average is four times the fast one. The order is a stop at the bar's extreme, so price has to confirm.",
+  long:"EMA(10) crosses above EMA(40) → buy stop at this bar's high",
+  short:"EMA(10) crosses below EMA(40) → sell stop at this bar's low",
+  params:"lookbackdays = 10, slow = 4 × fast"},
+ {n:"20", name:"Range breakout", pages:[39,40,41], tags:["breakout","calendar"], markets:"Intraday bars",
+  idea:"Break away from today's open by a fraction of the average daily range. Entries are allowed only before 13:00.",
+  long:"Time < 13:00 → buy stop at today's open + xfl × 10-day average range",
+  short:"Time < 13:00 → sell stop at today's open − xfs × 10-day average range",
+  params:"xfl = 0.1, xfs = 0.1, average of the last 10 daily ranges, days by calendar date"},
+ {n:"21", name:"Asymmetric triple", pages:[41,42], tags:["breakout"], markets:"A foreign stock index",
+  idea:"Long and short levels are calculated differently, and the long side needs a triangular average filter. The author says it works but he does not like it.",
+  long:"Triangular average of daily lows (10) ≥ low 12 bars ago → buy stop at C + ATRmult × ATR(14)",
+  short:"Always allowed → sell stop at today's low − ATRmult × ATR(14)",
+  params:"ATRmult = 0, Length1 = 10, Length2 = 12"},
+ {n:"22", name:"Asymmetric again", pages:[43,44], tags:["breakout"], markets:"Markets with a directional bias, such as stocks",
+  idea:"Another asymmetric breakout. Separate long and short logic adds things to tune, which helps backtests and hurts live trading. Optimise as little as possible.",
+  long:"Today's open ≥ yesterday's close → buy stop at today's open + ATRmult × ATR(14)",
+  short:"Always allowed → sell stop at today's low − ATRmult × ATR(14)",
+  params:"ATRmult = 0"},
+ {n:"23", name:"Stochastic cross", pages:[44,45], tags:["oscillator"], markets:"Not stated",
+  idea:"The stochastic used as the signal itself. Trade the cross of %K and %D.",
+  long:"%K crosses over %D → buy at market",
+  short:"%K crosses under %D → sell short at market",
+  params:"length = 8, smoothing = 23 and 22",
+  note:"The book shows the equity curve with a simple stop loss."},
+ {n:"24", name:"Show me the money (flow)", pages:[45,46], tags:["oscillator","countertrend"], markets:"Not stated",
+  idea:"Money Flow Index used like RSI. Buy as it leaves oversold and sell as it leaves overbought.",
+  long:"MFI(14) crosses above 20 → buy at market",
+  short:"MFI(14) crosses below 80 → sell short at market",
+  params:"length = 14, oversold = 20, overbought = 80"},
+ {n:"25", name:"Classic Bollinger Bands", pages:[46,47], tags:["countertrend"], markets:"Not stated",
+  idea:"A close that crosses back inside the band, confirmed by simple momentum, entered at market.",
+  long:"C crosses over the lower band and C > C[10] → buy at market",
+  short:"C crosses under the upper band and C < C[10] → sell short at market",
+  params:"length = 20, 2 standard deviations, momentum = 10 bars"},
+ {n:"26", name:"Classic Keltner Channel", pages:[47,48], tags:["countertrend"], markets:"Not stated",
+  idea:"The same construction as Entry #25, with ATR-based Keltner bands.",
+  long:"C crosses over SMA(20) − 2 × ATR(20) and C > C[10] → buy at market",
+  short:"C crosses under SMA(20) + 2 × ATR(20) and C < C[10] → sell short at market",
+  params:"length = 20, 2 ATRs, momentum = 10 bars"},
+ {n:"27", name:"Three amigos", pages:[51], tags:["oscillator","momentum"], fx:true, markets:"Currencies and metals",
+  idea:"ADX, RSI and two momentum lookbacks combined. With several parts the urge to optimise is strong, so tune as little as possible.",
+  long:"ADX(14) > 25 and RSI(14) < 50 and C < C[20] and C > C[10] → buy at market",
+  short:"ADX(14) > 25 and RSI(14) > 50 and C > C[20] and C < C[10] → sell short at market",
+  params:"ADX = 14, RSI = 14, long lookback = 20, short lookback = 10"},
+ {n:"28", name:"Two amigos", pages:[52], tags:["momentum"], markets:"Not stated",
+  idea:"A trend filter plus momentum. Reverse the comparisons to turn it into a countertrend entry.",
+  long:"ADX(14) > 20 and C > C[20] → buy at market",
+  short:"ADX(14) > 20 and C < C[20] → sell short at market",
+  params:"ADX = 14, lookback = 20"},
+ {n:"29", name:"Pitter patter pattern", pages:[53], tags:["pattern"], markets:"Daily unleaded gasoline",
+  idea:"A two-bar pattern based on Michael Harris' work, with about half the original conditions removed and made two-sided.",
+  long:"O[1] > H and O > C[1] and C[1] > L[1] and L[1] > C → buy at market",
+  short:"O[1] < L and O < C[1] and C[1] < H[1] and H[1] < C → sell short at market",
+  params:"None"},
+ {n:"30", name:"Pitter patter pattern 2", pages:[54], tags:["pattern"], markets:"Not stated",
+  idea:"Close to Entry #17 with the signals reversed and one condition added. Patterns like this leave little to optimise.",
+  long:"L[3] > H and H > L[1] and L[1] > L[2] and C > C[1] → buy at market",
+  short:"H[3] < L and L < H[1] and H[1] < H[2] and C < C[1] → sell short at market",
+  params:"None"},
+ {n:"31", name:"Closing pattern only", pages:[54,55], tags:["pattern"], markets:"Metals. The opposite pattern in energies",
+  idea:"A pattern built from recent closes alone.",
+  long:"C[1] > C[3] and C > C[2] and C[2] > C[1] → buy at market",
+  short:"C[1] < C[3] and C < C[2] and C[2] < C[1] → sell short at market",
+  params:"None"},
+ {n:"32", name:"Quick pullback pattern", pages:[55,56], tags:["pattern","breakout"], markets:"Energies",
+  idea:"A high, then a lower high with a higher low (a pause), then a close above the first high.",
+  long:"H[2] > H[1] and L[2] < L[1] and C > H[2] → buy at market",
+  short:"L[2] < L[1] and H[2] > H[1] and C < L[2] → sell short at market",
+  params:"None",
+  note:"The book shows the equity curve with a profit target, stop loss and time exit."},
+ {n:"33", name:"Closing pattern only II", pages:[57,58], tags:["pattern"], markets:"Interest rates, non-daily bars",
+  idea:"A second closes-only pattern, spanning five bars.",
+  long:"C[1] < C[2] and C[2] < C[5] and C[5] < C[3] and C[3] < C[4] → buy at market",
+  short:"C[1] > C[2] and C[2] > C[5] and C[5] > C[3] and C[3] > C[4] → sell short at market",
+  params:"None"},
+ {n:"34", name:"Breakdown dead ahead", pages:[58,59], tags:["countertrend","breakout"], markets:"A few softs markets",
+  idea:"Look for the current trend to break. If price moves far enough against recent momentum, treat it as a change of trend.",
+  long:"C < C[10] → buy stop at C + mult × 3-bar average true range",
+  short:"C > C[10] → sell stop at C − mult × 3-bar average true range",
+  params:"momen = 10, mult = 2"},
+ {n:"35", name:"Commodity Channel Index", pages:[59,60], tags:["oscillator","countertrend"], fx:true, markets:"Currencies",
+  idea:"A smoothed CCI used alone. Fade the extremes.",
+  long:"9-bar average of CCI(14) ≤ −100 → buy at next open",
+  short:"9-bar average of CCI(14) ≥ 100 → sell short at next open",
+  params:"CCI length = 14, average = 9"},
+ {n:"36", name:"Big tail bars", pages:[61,62], tags:["pattern"], markets:"Not stated",
+  idea:"Count bars whose tails show rejection. When bull-tail bars outnumber bear-tail bars and there are enough of them, go long.",
+  long:"Bull tails in the last 10 bars > bear tails, and bull tails > 5 → buy at market",
+  short:"Bear tails in the last 10 bars > bull tails, and bear tails > 5 → sell short at market",
+  params:"period = 10, thresh = 5",
+  note:"Bull tail: C > O, and O − L > C − O, and H > H[1]. Bear tail: C < O, and H − O > O − C, and L < L[1]."},
+ {n:"37", name:"New high with consecutive highs", pages:[62,63], tags:["momentum","breakout"], fx:true, markets:"Currencies and metals. The reverse may suit stocks and indices",
+  idea:"A close above the recent high, confirmed by short-term momentum in the closes.",
+  long:"C > highest high of the 10 bars before this one, and C > C[1], and C > C[3], and C[1] > C[2] → buy at next open",
+  short:"C < lowest low of the 10 bars before this one, and C < C[1], and C < C[3], and C[1] < C[2] → sell short at next open",
+  params:"xbars = 10"},
+ {n:"38", name:"Start with an awesome oscillator", pages:[64,65], tags:["oscillator","countertrend"], markets:"Not stated",
+  idea:"Built on Bill Williams' Awesome Oscillator and combined with where the close sits in the bar. AO = SMA of the bar midpoint over 5 bars minus the same over 7 bars.",
+  long:"AO[aback] < AO[bback] and L < L[1] and (C − L) / (H − L) > fatr → buy at market",
+  short:"AO[aback] > AO[bback] and H > H[1] and (C − L) / (H − L) < 1 − fatr → sell short at market",
+  params:"aback = 1, bback = 1, v1 = 5, v3 = 2, fatr = 0.5",
+  note:"With the printed defaults aback and bback are equal, so the AO comparison can never be true. Give them different values before testing."},
+ {n:"39", name:"Second verse, (almost) same as the first", pages:[66,67], tags:["calendar"], markets:"Soybeans",
+  idea:"A seasonal restriction. Long only from January to June, short only from July to December, matching the historical tendency in the crop.",
+  long:"Month ≤ 6 and C is the highest close of 10 bars and (C − L) / (H − L) < thresh → buy at market",
+  short:"Month > 6 and C is the lowest close of 10 bars and (C − L) / (H − L) > 1 − thresh → sell short at market",
+  params:"xbar = 10, thresh = 0.5"},
+ {n:"40", name:"It's about time!", pages:[67,68,69], tags:["calendar","momentum"], markets:"Bitcoin futures. Any 24-hour market",
+  idea:"Some times of day suit buying and others selling. Find them by analysis and keep plenty of untouched data to verify.",
+  long:"Bar just passed 03:00 or 21:30, and C > C[10] → buy limit at the current close",
+  short:"Bar just passed 09:00, and C < C[10] → sell limit at the current close",
+  params:"barsback = 10",
+  note:"The book's own curve for this goes to breakeven and then negative. The plain-English text on page 68 differs from the code; the code is followed here."},
+ {n:"41", name:"Filtered entry", pages:[69,70], tags:["momentum","breakout"], markets:"Not stated",
+  idea:"Highest or lowest close, taken only when yesterday's range was smaller than the range two days ago.",
+  long:"Yesterday's range < range two days ago, and C is the highest close of 25 bars → buy at market",
+  short:"Yesterday's range < range two days ago, and C is the lowest close of 25 bars → sell short at market",
+  params:"barsback = 25"},
+ {n:"B1", name:"Bonus: The Ultimate", pages:[85], tags:["oscillator","countertrend"], markets:"Not stated",
+  idea:"Larry Williams' Ultimate Oscillator with its default settings. Enter when it reaches its lowest or highest value of the recent window.",
+  long:"UltimateOsc(7,14,28) equals its lowest value of the last 10 bars → buy at market",
+  short:"UltimateOsc(7,14,28) equals its highest value of the last 10 bars → sell short at market",
+  params:"xbars = 10"},
+ {n:"B2", name:"Bonus: Day of week strategy, with a twist", pages:[86,87], tags:["calendar"], markets:"Not stated",
+  idea:"Buy at Friday's open, hold over the weekend, go short at Monday's open. New trades are switched off while the strategy's own equity is down too far.",
+  long:"Equity change over the last 200 bars > −$3,000 → buy at Friday's open",
+  short:"Same equity check → sell short at Monday's open",
+  params:"lookback = 200 bars, LossAmt = $3,000",
+  note:"Add exits beyond the built-in stop and reverse."}
+];
+
+const EXITS = [
+ {n:"1", name:"No exit can still be an exit", pages:[70,71,72],
+  idea:"Every two-sided entry already contains an exit: the opposite signal closes the trade and reverses it. The same signals taken only when flat give very different results, so test both forms.",
+  rule:"Stop and reverse: C is the highest close of 50 bars → buy; lowest close → sell short. Entry only: the same, taken only when flat, and then a separate exit is required.",
+  params:"barsback = 50"},
+ {n:"2", name:"Start simple", pages:[72,73,74],
+  idea:"Stop loss and profit target. Neither is compulsory. Stops protect against a disaster and usually cost performance. Targets tend to hurt long-term trend following.",
+  rule:"Method 1: fixed dollars. Method 2: stop = 2 × ATR(15), target = 3 × ATR(15). Method 3: as 2 with a minimum size, for quiet markets. Method 4: as 2 with a maximum size, for volatile markets.",
+  params:"$1,000 stop and target; floors $500 stop, $800 target; ceilings $1,500 stop, $500 target (as printed)"},
+ {n:"3", name:"Timed exit", pages:[74,75,76],
+  idea:"The author's favourite. Leave a fixed number of bars after entry, because an entry signal stays valid only for so long.",
+  rule:"Method 1: exit bse bars after entry. Method 2: exit then only if the position shows a profit. Method 3: exit then only if it shows a loss.",
+  params:"bse = 10 bars"},
+ {n:"4", name:"Timed exit, by date/time", pages:[76,77],
+  idea:"Exit at a calendar boundary. The example is for longer trades in a gold strategy and exits twice a year.",
+  rule:"Exit long or short on the first bar of a new year, and on the first bar of July.",
+  params:"Change the months, days or times to suit"},
+ {n:"5", name:"Percentile exit", pages:[77,78],
+  idea:"Leave when the close turns against you relative to recent closes. Used in stocks and stock indices.",
+  rule:"Long: exit if C < the median of the last 5 closes. Short: exit if C > that median.",
+  params:"barsback = 5, percentile = 0.50"},
+ {n:"6", name:"Get out, while the getting is good", pages:[78,79],
+  idea:"Take the trade off after a run in your favour. After three closes the same way, the book puts the chance of a fourth at about 6%.",
+  rule:"Long: exit after 3 consecutive higher closes. Short: exit after 3 consecutive lower closes.",
+  params:"3 closes. The run may begin before the trade does"},
+ {n:"7", name:"A real working end of day exit", pages:[79,80],
+  idea:"TradeStation's exit-on-close order works in backtests and is usually rejected live because the market has closed. This exits at a set clock time.",
+  rule:"If the bar time ≥ TimeExit, close the position at the next bar's open.",
+  params:"TimeExit = 16:05 chart time. Minute bars only, with at least one bar after the exit time"},
+ {n:"8", name:"Don't give it all back", pages:[80,81],
+  idea:"Give the trade room to move without letting the open profit disappear. Trail the peak profit by a multiple of ATR.",
+  rule:"Exit if (peak profit of the trade − current open profit) > xATR × ATR(15) in dollars.",
+  params:"xATR = 3"},
+ {n:"9", name:"Profit protector", pages:[81,82],
+  idea:"Like Exit #8, but it protects a share of the profit and starts only once a profit level has been reached.",
+  rule:"Once peak profit ≥ ppfloor, exit if current open profit ÷ peak profit < ppratio.",
+  params:"ppfloor = $1,000, ppratio = 0.60 (keep 60%)"},
+ {n:"10", name:"Exit where you like", pages:[82,83],
+  idea:"Exit at price levels you choose in advance, whatever the position's profit is. Support and resistance or swing highs and lows are the obvious candidates. The example uses recent highs and lows.",
+  rule:"Long: limit sell at the highest high of 10 bars (profit), stop sell at the lowest low of 7 bars (loss). Short: limit cover at the lowest low of 10 bars (profit), stop cover at the highest high of 7 bars (loss).",
+  params:"profit level = 10-bar high/low, loss level = 7-bar low/high"},
+ {n:"11", name:"Tiered exit", pages:[83,84],
+  idea:"The profit protector (Exit #9) with three profit levels. The share of peak profit that is kept rises as the trade earns more.",
+  rule:"Peak profit ≥ $1,000: keep 60%. ≥ $2,000: keep 75%. ≥ $3,000: keep 90%. Exit at the next open when current ÷ peak profit falls below the active share.",
+  params:"ppfloor1/2/3 = $1,000 / $2,000 / $3,000, ppratio1/2/3 = 0.60 / 0.75 / 0.90"}
+];
+
+const TAGNAMES = {breakout:"Breakout", momentum:"Momentum", countertrend:"Countertrend", oscillator:"Oscillator", pattern:"Bar pattern", calendar:"Day and time"};
+const LOCAL = location.protocol === "file:";
+
+function imgFor(p){
+  if (p >= 15 && p <= 17) return "page-0" + p + ".jpeg";
+  
+  const a = p - (p % 2), pad = n => String(n).padStart(3, "0");
+  return "pages-" + pad(a) + "-" + pad(a + 1) + ".jpeg";
+}
+function el(tag, cls, text){
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+function pageMeta(pages){
+  const span = el("span");
+  span.append(el("b", null, pages.length > 1 ? "Pages " : "Page "));
+  const label = pages.length > 1 ? pages[0] + "–" + pages[pages.length - 1] : String(pages[0]);
+  const files = [...new Set(pages.map(imgFor).filter(Boolean))];
+  if (!LOCAL || !files.length){ span.append(label); return span; }
+  span.append(label + " · ");
+  files.forEach((f, i) => {
+    const a = el("a", null, files.length > 1 ? "photo " + (i + 1) : "open photo");
+    a.href = f; a.target = "_blank"; a.rel = "noopener";
+    if (i) span.append(", ");
+    span.append(a);
+  });
+  return span;
+}
+function ruleBox(kind, label, text){
+  const d = el("div", "rule " + kind);
+  d.append(el("b", null, label), document.createTextNode(text));
+  return d;
+}
+function entryCard(x){
+  const c = el("article", "card" + (x.missing ? " missing" : ""));
+  const h = el("div", "head");
+  h.append(el("span", "num", "Entry " + x.n), el("h3", null, x.name));
+  c.append(h);
+  if (x.tags.length || x.fx){
+    const t = el("div", "tags");
+    x.tags.forEach(k => t.append(el("span", "tag", TAGNAMES[k])));
+    if (x.fx) t.append(el("span", "tag fx", "Currencies"));
+    c.append(t);
+  }
+  c.append(el("p", "idea", x.idea));
+  if (x.long) c.append(ruleBox("long", "Long", x.long));
+  if (x.short) c.append(ruleBox("short", "Short", x.short));
+  if (x.note) c.append(el("p", "note", x.note));
+  const m = el("div", "meta");
+  if (x.params){ const s = el("span"); s.append(el("b", null, "Defaults "), x.params); m.append(s); }
+  if (x.markets){ const s = el("span"); s.append(el("b", null, "Used on "), x.markets); m.append(s); }
+  m.append(pageMeta(x.pages));
+  c.append(m);
+  return c;
+}
+function exitCard(x){
+  const c = el("article", "card");
+  const h = el("div", "head");
+  h.append(el("span", "num", "Exit " + x.n), el("h3", null, x.name));
+  c.append(h, el("p", "idea", x.idea), ruleBox("exit", "Rule", x.rule));
+  const m = el("div", "meta");
+  const s = el("span"); s.append(el("b", null, "Defaults "), x.params); m.append(s);
+  m.append(pageMeta(x.pages));
+  c.append(m);
+  return c;
+}
+
+let filter = "all";
+const q = document.getElementById("q");
+function hay(x){ return Object.values(x).flat().join(" ").toLowerCase() + " entry exit #" + x.n; }
+function render(){
+  const term = q.value.trim().toLowerCase();
+  const eg = document.getElementById("entryGrid"), xg = document.getElementById("exitGrid");
+  const es = ENTRIES.filter(x =>
+    (filter === "all" || (filter === "fx" ? x.fx : x.tags.includes(filter))) && (!term || hay(x).includes(term)));
+  const xs = filter === "all" ? EXITS.filter(x => !term || hay(x).includes(term)) : [];
+  eg.replaceChildren(...es.map(entryCard));
+  xg.replaceChildren(...xs.map(exitCard));
+  document.getElementById("entryEmpty").hidden = es.length > 0;
+  const xe = document.getElementById("exitEmpty");
+  xe.hidden = xs.length > 0;
+  xe.textContent = filter === "all" ? "No exits match. Clear the search or choose All." : "Exits are shown under All. Style filters apply to entries.";
+  document.getElementById("count").textContent = es.length + " entries · " + xs.length + " exits";
+}
+document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
+  filter = b.dataset.f;
+  document.querySelectorAll(".chip").forEach(o => o.setAttribute("aria-pressed", String(o === b)));
+  render();
+}));
+q.addEventListener("input", render);
+render();
+</script>
+</body>
+</html>

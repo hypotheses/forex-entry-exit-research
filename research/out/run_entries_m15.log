@@ -1,0 +1,65 @@
+eurusd done
+gbpusd done
+
+Average across entries with at least 100 trades
+                                              entries  mean_avg_pips  mean_abs_move  mean_trades  entries_positive  entries_t_above_2
+pair   variant       exit                                                                                                            
+eurusd raw           4 bars (1 hour)               39          -1.10           11.3       2929.0                 2                  0
+                     8 bars (2 hours)              39          -1.30           15.0       2016.0                 0                  0
+                     session end, no stop          39          -1.37           19.5       1358.0                 4                  0
+                     session end, 3 ATR stop       39          -1.36           17.5       1697.0                 3                  0
+       with H1 trend 4 bars (1 hour)               38          -1.29           11.3       1943.0                 2                  0
+                     8 bars (2 hours)              38          -1.53           14.8       1458.0                 2                  0
+                     session end, no stop          38          -1.66           18.5       1058.0                 2                  0
+                     session end, 3 ATR stop       38          -1.47           16.9       1231.0                 2                  0
+gbpusd raw           4 bars (1 hour)               39          -1.65           15.0       2910.0                 0                  0
+                     8 bars (2 hours)              39          -1.68           20.3       2000.0                 1                  0
+                     session end, no stop          39          -1.70           26.2       1347.0                 4                  0
+                     session end, 3 ATR stop       39          -1.64           24.0       1637.0                 4                  0
+       with H1 trend 4 bars (1 hour)               38          -1.30           15.1       1928.0                 0                  0
+                     8 bars (2 hours)              38          -1.14           19.9       1441.0                 4                  0
+                     session end, no stop          38          -0.50           24.7       1043.0                13                  0
+                     session end, 3 ATR stop       38          -0.82           23.3       1190.0                 9                  0
+
+Rows tested with at least 100 trades: 616; with t > 2: 0; with t < -2: 294
+
+Top 25 rows by t-statistic
+  pair                                entry       variant                    exit  trades  win_%  avg_pips  t_stat  profit_factor  long_avg  short_avg years_positive  total_pips
+eurusd                        9 Day of week with H1 trend    session end, no stop     212   56.6      1.99     1.1           1.23      2.23       1.77            6/9       423.0
+eurusd                        9 Day of week with H1 trend         4 bars (1 hour)     212   54.7      1.32     1.1           1.22      2.77      -0.05            4/9       280.0
+gbpusd                     29 Pitter patter with H1 trend    session end, no stop    1046   48.2      0.95     1.0           1.09      1.06       0.84            6/9       998.0
+gbpusd                   30 Pitter patter 2 with H1 trend    session end, no stop     168   52.4      2.66     1.0           1.28      1.99       3.15            6/9       448.0
+eurusd                        9 Day of week with H1 trend session end, 3 ATR stop     212   53.8      1.77     1.0           1.21      2.42       1.16            5/9       376.0
+eurusd                        9 Day of week           raw session end, 3 ATR stop     229   53.7      1.38     0.8           1.15      1.65       1.14            4/9       316.0
+gbpusd                   30 Pitter patter 2           raw    session end, no stop     329   50.8      1.44     0.8           1.14      2.93       0.36            6/9       473.0
+gbpusd                   30 Pitter patter 2           raw session end, 3 ATR stop     331   49.5      1.20     0.7           1.12      3.06      -0.13            5/9       397.0
+gbpusd 8 Intraday breakout, expanding range           raw    session end, no stop     552   47.1      0.96     0.7           1.09      1.43       0.50            2/9       527.0
+eurusd                        9 Day of week           raw         4 bars (1 hour)     229   53.7      0.87     0.7           1.13      1.59       0.22            4/9       199.0
+gbpusd                   30 Pitter patter 2 with H1 trend session end, 3 ATR stop     169   50.3      1.62     0.6           1.16      2.45       1.04            6/9       274.0
+gbpusd 8 Intraday breakout, expanding range with H1 trend    session end, no stop     540   47.0      0.88     0.6           1.08      1.43       0.37            2/9       477.0
+eurusd                        9 Day of week with H1 trend        8 bars (2 hours)     212   52.4      0.99     0.6           1.13      2.60      -0.54            5/9       209.0
+gbpusd                        9 Day of week with H1 trend    session end, no stop     224   50.4      1.05     0.5           1.10      0.76       1.34            6/9       236.0
+gbpusd                 5 ATR based breakout with H1 trend    session end, no stop    2230   48.7      0.44     0.5           1.03      0.75       0.10            4/9       973.0
+gbpusd              2 Everyone loves Friday with H1 trend session end, 3 ATR stop     344   47.1      0.94     0.5           1.08     -2.22       3.95            6/9       323.0
+eurusd                 3 Books can be great           raw session end, 3 ATR stop    2134   47.4      0.23     0.5           1.03      0.24       0.22            5/9       493.0
+eurusd              10 Enhanced day of week with H1 trend         4 bars (1 hour)     157   54.8      0.67     0.5           1.10      0.84       0.48            5/9       104.0
+gbpusd                     29 Pitter patter with H1 trend session end, 3 ATR stop    1104   46.8      0.43     0.5           1.04      0.70       0.13            3/9       478.0
+gbpusd                 3 Books can be great with H1 trend session end, 3 ATR stop    1548   46.5      0.38     0.5           1.04      0.64       0.11            7/9       581.0
+gbpusd                     29 Pitter patter with H1 trend        8 bars (2 hours)    1142   47.5      0.34     0.4           1.04      0.93      -0.31            4/9       391.0
+eurusd                     18 Where you at?           raw    session end, no stop    2336   50.3      0.29     0.4           1.03      0.49       0.04            4/9       689.0
+gbpusd                        9 Day of week with H1 trend session end, 3 ATR stop     224   49.1      0.79     0.4           1.07      0.10       1.46            5/9       177.0
+eurusd                        9 Day of week           raw    session end, no stop     229   56.3      0.84     0.4           1.09      0.83       0.86            5/9       193.0
+gbpusd                     18 Where you at? with H1 trend    session end, no stop    2335   48.9      0.34     0.4           1.02      0.46       0.21            5/9       790.0
+
+Positive on both pairs with the same variant and exit (9 of 308)
+pair                                                           eurusd  gbpusd
+entry                   variant       exit                                   
+10 Enhanced day of week raw           session end, 3 ATR stop    0.16    0.07
+                        with H1 trend 8 bars (2 hours)           0.45    0.56
+                                      session end, 3 ATR stop    0.55    0.66
+                                      session end, no stop       0.35    0.25
+9 Day of week           raw           session end, 3 ATR stop    1.38    0.35
+                                      session end, no stop       0.84    0.27
+                        with H1 trend 8 bars (2 hours)           0.99    0.17
+                                      session end, 3 ATR stop    1.77    0.79
+                                      session end, no stop       1.99    1.05

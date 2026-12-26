@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forex entry and exit rules: what was tested, and what held up</title>
+<meta name="description" content="Backtests of 41 published entry rules, trend following, mean reversion, limit-order fades and session breakouts on 28 currency pairs, 2016-2024, after costs.">
+<style>
+:root{color-scheme:light;--bg:#f6f6f4;--surface:#fff;--line:#e2e2de;--text:#191919;--muted:#666;--s1:#257de0;--s2:#f47230;--pos:#257de0;--neg:#dc3c3d;--mid:#efefef;--good:#0aac23;--crit:#dc3c3d;--band:rgba(37,125,224,.07)}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])){color-scheme:dark;--bg:#111;--surface:#191919;--line:#333;--text:#efefef;--muted:#9c9c9c;--s1:#338ced;--s2:#e76624;--pos:#338ced;--neg:#eb6263;--mid:#383838;--band:rgba(51,140,237,.12)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#111;--surface:#191919;--line:#333;--text:#efefef;--muted:#9c9c9c;--s1:#338ced;--s2:#e76624;--pos:#338ced;--neg:#eb6263;--mid:#383838;--band:rgba(51,140,237,.12)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:28px 20px 80px}
+h1{font-size:30px;line-height:1.2;margin:0 0 10px;letter-spacing:-.01em}
+h2{font-size:21px;margin:44px 0 6px}
+h3{font-size:16px;margin:0 0 4px}
+p{margin:0 0 12px;max-width:78ch}
+.lede{font-size:17px;color:var(--muted)}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+button,select,input{font:inherit;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:5px 9px}
+button{cursor:pointer}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:22px 0 8px}
+.tile,.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
+.tile b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.tile span{color:var(--muted);font-size:13px}
+.grid2{display:grid;align-items:start;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:14px}
+.scroll{overflow:auto;max-height:560px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:6px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{position:sticky;top:0;background:var(--surface);font-weight:600;white-space:nowrap;z-index:1}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+th.sort{cursor:pointer}
+tr.grp td{background:var(--bg);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+tr.pick{cursor:pointer}
+tr.pick:hover td{background:var(--band)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.filters label{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:2px}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+.neg{color:var(--neg)}.posv{color:var(--pos)}
+svg{display:block;width:100%;height:auto}
+svg text{fill:var(--muted);font-size:11px}
+svg .lbl{fill:var(--text)}
+.legend{display:flex;gap:16px;font-size:12px;color:var(--muted);margin:4px 0 8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+#tip{position:fixed;pointer-events:none;background:var(--text);color:var(--surface);font-size:12px;padding:6px 9px;border-radius:6px;max-width:280px;display:none;z-index:9;line-height:1.35}
+.heat td{text-align:right;font-variant-numeric:tabular-nums;border:2px solid var(--surface);padding:5px 8px}
+.heat td:first-child{text-align:left;font-weight:600}
+.heat th{white-space:normal;text-align:right;min-width:92px}
+.heat th:first-child{text-align:left}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:600}
+code{font:12px ui-monospace,SFMono-Regular,Menlo,monospace}
+.rule{display:grid;grid-template-columns:230px 1fr;gap:4px 16px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}
+@media(max-width:640px){.rule{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}}
+a{color:var(--s1)}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <div>
+    <h1>Forex entry and exit rules: what was tested, and what held up</h1>
+    <p class="lede">Simple price-based trading rules were backtested on up to 28 currency pairs over 2016&ndash;2024, with real spreads and commission. None produced an edge that survived an honest check.</p>
+  </div>
+  <button id="theme" aria-label="Switch between light and dark">Light / dark</button>
+</div>
+
+<div class="tiles" id="tiles"></div>
+<p class="small muted">A t-statistic above 2 means the average profit is unlikely to be chance <em>for one test in isolation</em>. With thousands of tests, a handful above 2 are expected by chance alone, so each was re-checked; see the case studies.</p>
+
+<h2>What was tested</h2>
+<p>Each row is one family of tests. Select a row to open its full results in the explorer below. Counts include only configurations with at least 100 trades.</p>
+<div class="scroll" style="max-height:none"><table id="cat"></table></div>
+
+<h2>Results explorer</h2>
+<p id="exdesc" class="muted"></p>
+<div class="filters" id="filters"></div>
+<div class="grid2">
+  <div class="card">
+    <h3>Distribution of t-statistics</h3>
+    <p class="small muted" id="histnote"></p>
+    <div id="hist"></div>
+  </div>
+  <div class="card">
+    <h3 id="avgtitle">Average result by group</h3>
+    <p class="small muted" id="avgnote"></p>
+    <div class="filters" style="margin:0 0 6px"><label>Group by <select id="groupby"></select></label></div>
+    <div id="avgbars"></div>
+  </div>
+</div>
+<p class="small muted" id="count" style="margin-top:12px"></p>
+<div class="scroll"><table id="rows"></table></div>
+
+<h2>Results by currency pair</h2>
+<p>Average result per trade on each of the 28 pairs for five rule families. Blue is profit and red is loss; the shade is relative to the largest value in that column. Book entries are averaged over all entries and exits.</p>
+<div class="legend"><span><i style="background:var(--pos)"></i>Profit after costs</span><span><i style="background:var(--neg)"></i>Loss after costs</span><span>bp = basis points of price per trade; R = total over 9 years in units of the 4-hour ATR</span></div>
+<div class="scroll" style="max-height:none"><table class="heat" id="heat"></table></div>
+
+<h2>Case studies: the results that looked good</h2>
+<div class="grid2">
+  <div class="card">
+    <h3>Entry #29 on EURUSD, 4-hour bars</h3>
+    <p class="small muted">The one result with a t-statistic above 3 (average +5.96 pips over 693 trades, positive in 9 of 9 years). It held only when 4-hour bars started exactly on UTC boundaries.</p>
+    <div id="e29a"></div>
+    <p class="small muted" style="margin-top:10px">It also depended on one near-random condition in the rule. Average pips per trade, 1-day hold:</p>
+    <div id="e29r"></div>
+  </div>
+  <div class="card">
+    <h3>4-hour mean reversion: 3 pairs, then 28</h3>
+    <p class="small muted">Found on EURUSD, GBPUSD and EURGBP, where 68 of 80 versions were profitable. On all 28 pairs none were. Total R per pair for the version fixed in advance (lookback 50, threshold 2, ADX below 25, 3 ATR stop, 12-bar hold):</p>
+    <div class="legend"><span><i style="background:var(--s1)"></i>The three pairs it was found on</span><span><i style="background:var(--s2)"></i>Pairs added afterwards</span></div>
+    <div id="mrpairs"></div>
+  </div>
+  <div class="card">
+    <h3>What a no-edge strategy looks like day to day</h3>
+    <p class="small muted">Daily result of the baseline strategy (1-hour trend with 5-minute breakout), as a share of days with trades. The distribution is nearly symmetric and centred just below zero.</p>
+    <div class="legend"><span><i style="background:var(--s1)"></i>EURUSD</span><span><i style="background:var(--s2)"></i>GBPUSD</span></div>
+    <div id="daily"></div>
+    <p class="small muted">Daily result in pips</p>
+  </div>
+  <div class="card">
+    <h3>Stops and risk rules change the shape, not the average</h3>
+    <p class="small muted">Average pips per trade across all 41 book entries on 5-minute bars, held to session end, by exit rule.</p>
+    <div class="legend"><span><i style="background:var(--s1)"></i>EURUSD</span><span><i style="background:var(--s2)"></i>GBPUSD</span></div>
+    <div id="exits"></div>
+  </div>
+</div>
+
+<h2>Strategy definitions</h2>
+<p>Rules are written for bar closes: <code>C</code> is the close, <code>[n]</code> means n bars ago. The 41 book entries come from Kevin J. Davey, <em>Entry and Exit Confessions of a Champion Trader</em>, and were run at the book's default parameters.</p>
+<details><summary>The 41 book entries and 2 bonus entries</summary><div id="rules"></div></details>
+<details><summary>Other strategies</summary>
+<div class="rule"><b>Baseline</b><span>Long when the 1-hour EMA(10) is above EMA(40) and the 5-minute close breaks the prior 10-bar high; mirror for shorts. Exit after 12 bars or at session end.</span></div>
+<div class="rule"><b>Trend with no entry rule</b><span>One trade a day at the start of the session in the direction of the 1-hour or 4-hour EMA(10/40) trend, closed at session end.</span></div>
+<div class="rule"><b>Trend following, trailing stop</b><span>Enter when a close breaks the prior 20 (or 55) bars in the direction of the higher-timeframe trend. No target. Exit when a stop trailing 2 to 8 ATR behind the best price is hit.</span></div>
+<div class="rule"><b>Stochastic 30-10-10</b><span>%K crosses %D; the same only below 20 or above 80; and %K leaving the oversold or overbought zone.</span></div>
+<div class="rule"><b>MACD with stochastic</b><span>MACD(12, 26, 9) sets the side and a stochastic cross (14-3-3 or 30-10-10) gives the entry; also both crossing within 5 bars, and a 1-hour MACD with a 5- or 15-minute stochastic.</span></div>
+<div class="rule"><b>Limit-order fades</b><span>Resting buy limits below and sell limits above the market: at SMA(20) &plusmn; k ATR, at k ATR from the last close, or at the 20-bar low and high. Fills simulated on 1-minute bid and ask bars.</span></div>
+<div class="rule"><b>Mean reversion</b><span>When a close is more than z standard deviations from its n-bar average, fade it at the next open. Hold a fixed number of bars or exit back at the average.</span></div>
+<div class="rule"><b>Asian range break</b><span>Take the high and low from 00:00 to 08:00 London time. From 08:00, buy a break of the high or sell a break of the low, one trade a day.</span></div>
+<div class="rule"><b>Risk rules</b><span>Fixed ATR stop, trailing ATR stop, move the stop to break-even after a favourable move, stop for the day after a losing first trade, stop for the week after two losing days.</span></div>
+</details>
+
+<h2>How the tests were run</h2>
+<div class="grid2">
+<div class="card"><h3>Data and period</h3><p class="small">1-minute bid and ask bars from Dukascopy, built into 5-minute, 15-minute, 1-hour and 4-hour bars. All results use 2016&ndash;2024. Data for 2025&ndash;2026 was held back as a final check and was never used, because nothing qualified for it.</p></div>
+<div class="card"><h3>Costs</h3><p class="small">Signals are read on bid bars. Longs buy at the ask and sell at the bid, so the real spread is paid. Commission is 7 USD per lot round trip (0.7 pip on USD-quoted pairs) and slippage 0.1 pip per side. Multi-day tests on 28 pairs also charge 0.5 pip a night.</p></div>
+<div class="card"><h3>Session</h3><p class="small">Unless stated, trades are taken only in the London&ndash;New York overlap (08:00 New York to 17:00 London) and closed at its end. "All day" tests trade at any hour and hold overnight.</p></div>
+<div class="card"><h3>Reading the numbers</h3><p class="small">Results are averages per trade after costs: in pips for single pairs, in basis points of price (bp) when pairs are pooled, and in R (multiples of the ATR at entry) for the portfolio tests. Signals use only completed bars, so there is no look-ahead.</p></div>
+</div>
+<p class="small muted" style="margin-top:28px">Research notes, not investment advice. Backtests on historical data do not predict future results.</p>
+</main>
+<div id="tip"></div>
+<script src="data.js"></script>
+<script>
+const D=window.DATA, $=s=>document.querySelector(s), tip=$('#tip');
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=(v,d=2)=>v==null?'':typeof v==='number'?(Number.isInteger(v)?v.toLocaleString('en-US'):v.toFixed(d)):v;
+function showTip(e,html){tip.innerHTML=html;tip.style.display='block';const w=tip.offsetWidth,h=tip.offsetHeight;
+  tip.style.left=Math.min(innerWidth-w-8,e.clientX+14)+'px';tip.style.top=Math.max(8,e.clientY-h-10)+'px';}
+const hideTip=()=>tip.style.display='none';
+function bindTips(root){root.querySelectorAll('[data-tip]').forEach(n=>{n.addEventListener('mousemove',e=>showTip(e,n.dataset.tip));n.addEventListener('mouseleave',hideTip);});}
+$('#theme').onclick=()=>{const r=document.documentElement,dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark';};
+
+// ---------- tiles
+const T=D.totals;
+$('#tiles').innerHTML=[[T.rows.toLocaleString('en-US'),'configurations with at least 100 trades'],['28','currency pairs, 5 bar sizes from 1 minute to 4 hours'],
+ [T.signeg.toLocaleString('en-US'),'significantly negative after costs (t below −2)'],[T.sigpos,'with t above 2 before re-checking'],['0','that survived a robustness check']]
+ .map(([b,s])=>`<div class="tile"><b>${b}</b><span>${s}</span></div>`).join('');
+
+// ---------- catalogue
+function catalogue(){
+  let h='<thead><tr><th>Test</th><th>Strategy and parameters</th><th>Pairs</th><th>Bars</th><th class="num">Tested</th><th class="num">Profitable</th><th class="num">t &gt; 2</th><th class="num">t &lt; −2</th><th>Finding</th></tr></thead><tbody>',g='';
+  D.datasets.forEach(d=>{ if(d.group!==g){g=d.group;h+=`<tr class="grp"><td colspan="9">${esc(g)}</td></tr>`;}
+    const s=d.summary,pairs=d.pairs.split(',').length>3?`${d.pairs.split(',').length} pairs`:d.pairs;
+    h+=`<tr class="pick" data-id="${d.id}"><td><b>${esc(d.name)}</b></td><td>${esc(d.strategy)}<div class="small muted">${esc(d.params)}</div></td>
+    <td title="${esc(d.pairs)}">${esc(pairs)}</td><td>${esc(d.bars)}<div class="small muted">${esc(d.session)}</div></td>
+    <td class="num">${s.n}</td><td class="num">${s.pos??''}</td><td class="num">${s.sigpos??''}</td><td class="num">${s.signeg??''}</td><td>${esc(d.verdict)}</td></tr>`;});
+  $('#cat').innerHTML=h+'</tbody>';
+  document.querySelectorAll('#cat tr.pick').forEach(r=>r.onclick=()=>{state.id=r.dataset.id;state.f={};state.sort=null;explorer(true);$('#exdesc').scrollIntoView({behavior:'smooth',block:'start'});});
+}
+
+// ---------- explorer
+const state={id:D.datasets[0].id,f:{},sort:null,group:null};
+const skip=/years|yrs|pairs\+|_R$|^n$|^z$|hold_bars/;
+function explorer(reset){
+  const d=D.datasets.find(x=>x.id===state.id),ci=Object.fromEntries(d.cols.map((c,i)=>[c,i]));
+  const cats=d.cols.filter(c=>!skip.test(c)&&d.rows.some(r=>typeof r[ci[c]]==='string')&&new Set(d.rows.map(r=>r[ci[c]])).size<=45&&new Set(d.rows.map(r=>r[ci[c]])).size>1);
+  if(reset||!cats.includes(state.group))state.group=cats.includes('entry')?'entry':cats[0]||null;
+  $('#exdesc').innerHTML=`<b style="color:var(--text)">${esc(d.name)}.</b> ${esc(d.strategy)}. ${esc(d.params)} Pairs: ${esc(d.pairs.split(',').length>3?d.pairs.split(',').length+' pairs':d.pairs)}. Results in ${d.unit==='bp'?'basis points of price (bp)':d.unit==='R'?'R (multiples of the 4-hour ATR at entry)':'pips'} per trade after costs.`;
+  let fh=`<label>Test<select id="dsel">${D.datasets.map(x=>`<option value="${x.id}" ${x.id===d.id?'selected':''}>${esc(x.group)}: ${esc(x.name)}</option>`).join('')}</select></label>`;
+  cats.forEach(c=>{const vals=[...new Set(d.rows.map(r=>r[ci[c]]))].sort((a,b)=>String(a).localeCompare(String(b),undefined,{numeric:true}));
+    fh+=`<label>${esc(c)}<select data-f="${esc(c)}"><option value="">All</option>${vals.map(v=>`<option ${state.f[c]===v?'selected':''}>${esc(v)}</option>`).join('')}</select></label>`;});
+  fh+=`<label>&nbsp;<button id="clear">Clear filters</button></label>`;
+  $('#filters').innerHTML=fh;
+  $('#dsel').onchange=e=>{state.id=e.target.value;state.f={};state.sort=null;explorer(true);};
+  $('#clear').onclick=()=>{state.f={};explorer();};
+  document.querySelectorAll('#filters [data-f]').forEach(s=>s.onchange=()=>{if(s.value)state.f[s.dataset.f]=s.value;else delete state.f[s.dataset.f];explorer();});
+  $('#groupby').innerHTML=cats.map(c=>`<option ${c===state.group?'selected':''}>${esc(c)}</option>`).join('');
+  $('#groupby').onchange=e=>{state.group=e.target.value;explorer();};
+  let rows=d.rows.filter(r=>Object.entries(state.f).every(([c,v])=>r[ci[c]]===v));
+  const enough=rows.filter(r=>ci.trades==null||r[ci.trades]>=d.min_trades);
+  // histogram
+  if(d.tcol){const ts=enough.map(r=>r[ci[d.tcol]]).filter(v=>v!=null);
+    $('#histnote').textContent=`${ts.length.toLocaleString('en-US')} configurations; ${ts.filter(t=>t>2).length} above +2, ${ts.filter(t=>t<-2).length} below −2. The shaded band is where a result is indistinguishable from chance.`;
+    hist($('#hist'),ts);}
+  else{$('#histnote').textContent='No t-statistic was recorded for this test.';$('#hist').innerHTML='';}
+  // group averages
+  if(state.group&&d.acol){const m=new Map();enough.forEach(r=>{const k=r[ci[state.group]],v=r[ci[d.acol]];if(v==null)return;const o=m.get(k)||[0,0];o[0]+=v;o[1]++;m.set(k,o);});
+    let items=[...m].map(([k,[s,n]])=>({label:k,value:s/n,n})).sort((a,b)=>b.value-a.value);
+    $('#avgtitle').textContent=`Average result by ${state.group}`;
+    const cut=items.length>24;if(cut)items=[...items.slice(0,12),...items.slice(-12)];
+    $('#avgnote').textContent=`Mean ${d.acol.replace('avg_','')} per trade over the filtered configurations${cut?' (best 12 and worst 12 shown)':''}.`;
+    hbars($('#avgbars'),items.map(i=>({label:i.label,value:i.value,tip:`<b>${esc(i.label)}</b><br>${i.value.toFixed(2)} ${d.unit} per trade, mean of ${i.n} configuration${i.n>1?'s':''}`})),{unit:d.unit});}
+  else $('#avgbars').innerHTML='';
+  // table
+  if(state.sort){const[i,dir]=state.sort;rows=[...rows].sort((a,b)=>(a[i]==null)-(b[i]==null)||(typeof a[i]==='number'?(a[i]-b[i])*dir:String(a[i]).localeCompare(String(b[i]))*dir));}
+  const isnum=d.cols.map((c,i)=>d.rows.some(r=>typeof r[i]==='number'));
+  const shown=rows.slice(0,400);
+  $('#count').textContent=`${rows.length.toLocaleString('en-US')} rows${rows.length>400?' (first 400 shown; filter or sort to see others)':''}. Select a column heading to sort.`;
+  $('#rows').innerHTML='<thead><tr>'+d.cols.map((c,i)=>`<th class="sort ${isnum[i]?'num':''}" data-i="${i}">${esc(c.replace(/_/g,' '))}${state.sort&&state.sort[0]===i?(state.sort[1]>0?' ▲':' ▼'):''}</th>`).join('')+'</tr></thead><tbody>'+
+    shown.map(r=>'<tr>'+r.map((v,i)=>{const hl=(d.cols[i]===d.tcol||d.cols[i]===d.acol)&&typeof v==='number';return `<td class="${isnum[i]?'num':''} ${hl?(v>0?'posv':'neg'):''}">${esc(fmt(v))}</td>`}).join('')+'</tr>').join('')+'</tbody>';
+  document.querySelectorAll('#rows th').forEach(th=>th.onclick=()=>{const i=+th.dataset.i;state.sort=state.sort&&state.sort[0]===i?[i,-state.sort[1]]:[i,-1];explorer();});
+}
+
+// ---------- charts
+function hist(el,ts){
+  const lo=-8,hi=4,step=0.5,n=(hi-lo)/step,bins=Array(n).fill(0);
+  ts.forEach(t=>{bins[Math.max(0,Math.min(n-1,Math.floor((t-lo)/step)))]++;});
+  const W=520,H=230,ml=38,mr=8,mt=12,mb=34,pw=W-ml-mr,ph=H-mt-mb,max=Math.max(1,...bins),bw=pw/n,x=v=>ml+(v-lo)/(hi-lo)*pw;
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Histogram of t-statistics"><rect x="${x(-2)}" y="${mt}" width="${x(2)-x(-2)}" height="${ph}" fill="var(--band)"/>`;
+  [0,.5,1].forEach(f=>{const y=mt+ph-f*ph;s+=`<line x1="${ml}" x2="${W-mr}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${ml-6}" y="${y+4}" text-anchor="end">${Math.round(f*max)}</text>`;});
+  bins.forEach((c,i)=>{const h=c/max*ph,a=lo+i*step;if(c)s+=`<rect x="${ml+i*bw+1}" y="${mt+ph-h}" width="${bw-2}" height="${h}" rx="2" fill="var(--s1)" data-tip="t from ${i===0?'below ':''}${a.toFixed(1)} to ${i===n-1?'above ':''}${(a+step).toFixed(1)}<br><b>${c}</b> configuration${c>1?'s':''}"/>`;});
+  for(let v=lo;v<=hi;v+=2)s+=`<text x="${x(v)}" y="${H-18}" text-anchor="middle">${v===lo?'≤ −8':v===hi?'≥ 4':String(v).replace('-','−')}</text>`;
+  s+=`<text x="${x(-2)}" y="${mt+10}" text-anchor="end" dx="-4">t = −2</text><text x="${x(2)}" y="${mt+10}" dx="4">t = +2</text><text x="${ml+pw/2}" y="${H-3}" text-anchor="middle">t-statistic of the average result per trade</text></svg>`;
+  el.innerHTML=s;bindTips(el);
+}
+function hbars(el,items,o={}){
+  const W=520,rh=20,ml=o.ml||190,mr=54,H=items.length*rh+26,vals=items.map(i=>i.value),lo=Math.min(0,...vals),hi=Math.max(0,...vals),span=(hi-lo)||1,pw=W-ml-mr,x=v=>ml+(v-lo)/span*pw;
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img">`;
+  items.forEach((it,i)=>{const y=i*rh+4,x0=x(0),x1=x(it.value),lab=String(it.label);
+    s+=`<g data-tip="${esc(it.tip||lab+': '+it.value.toFixed(2))}"><rect x="0" y="${y-2}" width="${W}" height="${rh}" fill="transparent"/>
+    <text class="lbl" x="${ml-8}" y="${y+12}" text-anchor="end">${esc(lab.length>30?lab.slice(0,29)+'…':lab)}</text>
+    <rect x="${Math.min(x0,x1)}" y="${y+2}" width="${Math.max(1,Math.abs(x1-x0))}" height="${rh-8}" rx="2" fill="${it.color||'var(--s1)'}"/>
+    <text class="lbl" x="${it.value>=0?x1+5:x0+5}" y="${y+12}" text-anchor="start">${(it.value>0?'+':'')+it.value.toFixed(o.dec??2).replace('-','−')}</text></g>`;});
+  s+=`<line x1="${x(0)}" x2="${x(0)}" y1="0" y2="${items.length*rh+6}" stroke="var(--muted)"/><text x="${x(0)}" y="${H-4}" text-anchor="middle">0 ${o.unit||''}</text></svg>`;
+  el.innerHTML=s;bindTips(el);
+}
+function grouped(el,cats,series,o={}){
+  const W=520,H=220,ml=34,mr=6,mt=10,mb=44,pw=W-ml-mr,ph=H-mt-mb,all=series.flatMap(s=>s.values),hi=Math.max(0,...all),lo=Math.min(0,...all),span=hi-lo||1,y=v=>mt+(hi-v)/span*ph,gw=pw/cats.length,bw=Math.min(18,(gw-8)/series.length);
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img">`;
+  for(let k=0;k<=4;k++){const v=lo+span*k/4;s+=`<line x1="${ml}" x2="${W-mr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${ml-5}" y="${y(v)+4}" text-anchor="end">${v.toFixed(o.dec??0).replace('-','−')}</text>`;}
+  cats.forEach((c,i)=>{const cx=ml+i*gw+gw/2;
+    series.forEach((se,j)=>{const v=se.values[i],x=cx-series.length*bw/2+j*bw;s+=`<rect x="${x+1}" y="${Math.min(y(0),y(v))}" width="${bw-2}" height="${Math.max(1,Math.abs(y(v)-y(0)))}" rx="2" fill="${se.color}" data-tip="<b>${esc(se.name)}</b>, ${esc(c)}<br>${v.toFixed(o.tipdec??1)}${o.suffix||''}"/>`;});
+    const words=c.split(' ');const l1=words.slice(0,Math.ceil(words.length/2)).join(' '),l2=words.slice(Math.ceil(words.length/2)).join(' ');
+    s+=`<text x="${cx}" y="${H-mb+14}" text-anchor="middle">${esc(o.wrap?l1:c)}</text>${o.wrap&&l2?`<text x="${cx}" y="${H-mb+27}" text-anchor="middle">${esc(l2)}</text>`:''}`;});
+  s+=`<line x1="${ml}" x2="${W-mr}" y1="${y(0)}" y2="${y(0)}" stroke="var(--muted)"/></svg>`;
+  el.innerHTML=s;bindTips(el);
+}
+
+// ---------- heatmap
+function heat(){
+  const H=D.heat,mx=H.cols.map(c=>Math.max(...Object.values(c.values).map(Math.abs)));
+  let h='<thead><tr><th>Pair</th>'+H.cols.map(c=>`<th>${esc(c.label)}<div class="small muted">${c.unit}</div></th>`).join('')+'</tr></thead><tbody>';
+  H.pairs.forEach(p=>{h+=`<tr><td>${p.toUpperCase()}</td>`+H.cols.map((c,j)=>{const v=c.values[p],a=Math.round(Math.min(1,Math.abs(v)/mx[j])*70),t=c.t[p];
+    return `<td style="background:color-mix(in srgb, var(--${v>=0?'pos':'neg'}) ${a}%, var(--mid))" data-tip="<b>${p.toUpperCase()}</b>, ${esc(c.label)}<br>${v>0?'+':''}${v.toFixed(c.unit==='R'?1:2)} ${c.unit}${t!=null?'<br>t-statistic '+t.toFixed(2):''}">${(v>0?'+':'')+v.toFixed(c.unit==='R'?1:2).replace('-','−')}</td>`;}).join('')+'</tr>';});
+  $('#heat').innerHTML=h+'</tbody>';bindTips($('#heat'));
+}
+
+// ---------- case studies
+function cases(){
+  const X=D.extra;
+  hbars($('#e29a'),X.e29_align.map(r=>({label:'Bars start: '+r[0],value:r[2],tip:`<b>${r[0]}</b><br>${r[2]>0?'+':''}${r[2]} pips per trade, ${r[1]} trades, positive in ${r[3]} years`})),{unit:'pips',ml:200});
+  hbars($('#e29r'),X.e29_rule.map(r=>({label:r[0],value:r[2],tip:`<b>${esc(r[0])}</b><br>${r[2]>0?'+':''}${r[2]} pips per trade over ${r[1].toLocaleString('en-US')} trades`})),{unit:'pips',ml:230});
+  const mr=D.heat.cols[4].values,orig=['eurusd','gbpusd','eurgbp'];
+  hbars($('#mrpairs'),Object.entries(mr).sort((a,b)=>b[1]-a[1]).map(([p,v])=>({label:p.toUpperCase(),value:v,color:orig.includes(p)?'var(--s1)':'var(--s2)',tip:`<b>${p.toUpperCase()}</b> ${orig.includes(p)?'(found on this pair)':'(added afterwards)'}<br>${v>0?'+':''}${v.toFixed(1)} R over 2016–2024`})),{unit:'R',ml:70,dec:1});
+  grouped($('#daily'),X.daily_hist.bins,[{name:'EURUSD',color:'var(--s1)',values:X.daily_hist.eurusd},{name:'GBPUSD',color:'var(--s2)',values:X.daily_hist.gbpusd}],{suffix:'% of days',wrap:true});
+  const mean=(id,exit,pair)=>{const d=D.datasets.find(x=>x.id===id),ci=Object.fromEntries(d.cols.map((c,i)=>[c,i]));
+    const r=d.rows.filter(r=>r[ci.pair]===pair&&r[ci.exit]===exit&&(ci.variant==null||r[ci.variant]==='raw')&&r[ci.trades]>=100).map(r=>r[ci.avg_pips]);return r.reduce((a,b)=>a+b,0)/r.length;};
+  const ex=[['No stop','trailing','session end, no stop'],['Fixed 3 ATR stop','trailing','session end, fixed 3 ATR stop'],['Trailing 3 ATR','trailing','trailing 3 ATR'],['Trailing 8 ATR','trailing','trailing 8 ATR'],['Break-even 1 ATR','breakeven','session end | break-even after 1 ATR'],['Break-even 3 ATR','breakeven','session end | break-even after 3 ATR']];
+  grouped($('#exits'),ex.map(e=>e[0]),[{name:'EURUSD',color:'var(--s1)',values:ex.map(e=>mean(e[1],e[2],'eurusd'))},{name:'GBPUSD',color:'var(--s2)',values:ex.map(e=>mean(e[1],e[2],'gbpusd'))}],{suffix:' pips per trade',dec:1,tipdec:2,wrap:true});
+}
+
+// ---------- rules
+$('#rules').innerHTML=D.rules.map(r=>`<div class="rule"><b>${esc(r.n)}. ${esc(r.name)}</b><span><span class="muted">Long:</span> <code>${esc(r.long)}</code><br><span class="muted">Short:</span> <code>${esc(r.short)}</code>${r.note?`<br><span class="muted">In these tests: ${esc(r.note)}</span>`:''}</span></div>`).join('');
+
+catalogue();explorer(true);heat();cases();
+</script>
+</body>
+</html>

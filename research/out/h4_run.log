@@ -1,0 +1,89 @@
+eurusd: 14,505 bars, median H4 ATR 26.9 pips, median spread 0.30
+gbpusd: 14,504 bars, median H4 ATR 37.2 pips, median spread 0.90
+
+Average across entries with at least 100 trades
+                                             entries  mean_avg_pips  mean_abs_move  mean_trades  positive  t>2  t<-2
+pair   variant          exit                                                                                        
+eurusd raw              1 bar (4 h)               34          -1.42           14.3       2217.0         2    0    20
+                        3 bars (12 h)             34          -1.47           26.1       1373.0         5    1    10
+                        6 bars (1 day)            34          -1.89           36.7        951.0         5    1     7
+                        12 bars (2 days)          34          -1.75           52.9        622.0        10    0     1
+                        30 bars (5 days)          34          -0.96           84.5        340.0        15    0     1
+                        12 bars, 3 ATR stop       34          -2.44           52.1        672.0         5    0     2
+       with daily trend 1 bar (4 h)               33          -1.37           14.2       1303.0         3    0    14
+                        3 bars (12 h)             33          -1.17           26.4        875.0         6    1     3
+                        6 bars (1 day)            33          -0.83           37.1        642.0        12    1     1
+                        12 bars (2 days)          33          -0.44           53.0        455.0        12    0     1
+                        30 bars (5 days)          31           0.97           84.0        282.0        19    0     0
+                        12 bars, 3 ATR stop       33          -1.58           52.8        482.0         8    1     1
+gbpusd raw              1 bar (4 h)               34          -2.20           20.6       2214.0         1    0    20
+                        3 bars (12 h)             34          -2.00           37.7       1371.0         3    0     9
+                        6 bars (1 day)            34          -2.42           54.0        952.0         6    0     4
+                        12 bars (2 days)          34          -2.55           76.4        623.0         9    0     2
+                        30 bars (5 days)          34          -0.05          122.8        340.0        18    0     0
+                        12 bars, 3 ATR stop       34          -2.90           75.3        673.0         8    0     4
+       with daily trend 1 bar (4 h)               33          -2.11           20.2       1312.0         2    0    17
+                        3 bars (12 h)             33          -1.68           37.4        882.0         7    0     6
+                        6 bars (1 day)            33          -1.82           53.3        650.0        10    0     2
+                        12 bars (2 days)          32          -2.11           77.1        470.0        11    0     0
+                        30 bars (5 days)          31          -0.43          123.5        285.0        10    0     0
+                        12 bars, 3 ATR stop       32          -1.61           75.1        496.0         9    0     0
+
+Rows with at least 100 trades: 798; t > 2: 5; t < -2: 125
+
+Top 20 rows by t-statistic
+  pair                      entry          variant                exit  trades  win_%  avg_pips  t_stat  profit_factor  long_avg  short_avg years_positive  total_pips
+eurusd           29 Pitter patter              raw      6 bars (1 day)     693   56.0      5.96     3.3           1.40      3.54       8.48            9/9      4132.0
+eurusd           29 Pitter patter with daily trend      6 bars (1 day)     363   53.7      6.44     2.6           1.43      4.48       8.04            7/9      2337.0
+eurusd           29 Pitter patter with daily trend       3 bars (12 h)     392   53.1      4.04     2.4           1.41      5.13       3.13            6/9      1584.0
+eurusd           29 Pitter patter              raw       3 bars (12 h)     800   52.1      2.84     2.3           1.26      2.62       3.08            7/9      2274.0
+eurusd           29 Pitter patter with daily trend 12 bars, 3 ATR stop     321   54.2      8.78     2.2           1.38      7.07      10.20            6/9      2817.0
+eurusd    19 Exponentially better with daily trend      6 bars (1 day)     107   49.5      8.60     1.8           1.59     15.25       3.58            7/9       920.0
+eurusd           29 Pitter patter with daily trend    12 bars (2 days)     311   53.1      7.75     1.8           1.32      6.80       8.53            5/9      2411.0
+gbpusd   13 MA cross with a twist              raw       3 bars (12 h)     143   55.9      8.16     1.7           1.49      8.81       7.42            7/9      1167.0
+gbpusd   13 MA cross with a twist              raw      6 bars (1 day)     140   62.9     10.39     1.6           1.41      8.80      12.12            5/9      1454.0
+eurusd           29 Pitter patter              raw 12 bars, 3 ATR stop     542   52.4      4.85     1.6           1.19      2.40       7.46            6/9      2630.0
+gbpusd          32 Quick pullback with daily trend    30 bars (5 days)     202   52.0     17.39     1.5           1.34     18.71      16.09            8/9      3512.0
+gbpusd           18 Where you at?              raw    30 bars (5 days)     468   50.4     12.09     1.5           1.22      7.01      16.38            5/9      5660.0
+eurusd 33 Closing pattern only II with daily trend    30 bars (5 days)     150   56.0     14.28     1.5           1.37      8.38      20.18            7/9      2142.0
+eurusd 33 Closing pattern only II              raw    30 bars (5 days)     244   53.3     10.39     1.5           1.28     -4.85      26.13            6/9      2534.0
+eurusd       5 ATR based breakout              raw    30 bars (5 days)     441   50.8      7.34     1.4           1.19      8.01       6.66            6/9      3237.0
+gbpusd           18 Where you at?              raw 12 bars, 3 ATR stop    1226   49.8      4.28     1.4           1.12      3.24       5.27            6/9      5249.0
+gbpusd            15 Split week 2 with daily trend      6 bars (1 day)     244   54.5      7.45     1.4           1.31      0.11      14.22            8/9      1818.0
+gbpusd   13 MA cross with a twist              raw    30 bars (5 days)     118   53.4     20.87     1.4           1.38     43.93      -1.43            8/9      2462.0
+gbpusd            15 Split week 2 with daily trend       3 bars (12 h)     271   53.5      4.80     1.4           1.28      1.07       8.19            7/9      1300.0
+gbpusd          32 Quick pullback              raw    12 bars (2 days)     435   52.4      8.41     1.4           1.23      5.56      11.29            5/9      3656.0
+
+t > 1 on BOTH pairs with the same variant and exit: 1 of 396
+pair                                                eurusd  gbpusd
+entry            variant          exit                            
+29 Pitter patter with daily trend 30 bars (5 days)     1.2     1.4
+
+Daily trend with no entry rule (raw = always long)
+  pair                              entry          variant                exit  trades  win_%  avg_pips  t_stat  profit_factor  long_avg  short_avg years_positive  total_pips
+eurusd T Daily trend only (no entry rule)              raw         1 bar (4 h)    7252   45.6     -1.44    -5.8           0.81     -1.44        NaN            0/9    -10429.0
+eurusd T Daily trend only (no entry rule)              raw       3 bars (12 h)    3626   48.8     -1.26    -2.1           0.91     -1.26        NaN            2/9     -4564.0
+eurusd T Daily trend only (no entry rule)              raw      6 bars (1 day)    2072   48.2     -1.46    -1.3           0.93     -1.46        NaN            3/9     -3017.0
+eurusd T Daily trend only (no entry rule)              raw    12 bars (2 days)    1116   48.2     -1.25    -0.6           0.95     -1.25        NaN            3/9     -1393.0
+eurusd T Daily trend only (no entry rule)              raw    30 bars (5 days)     468   47.6     -2.63    -0.5           0.94     -2.63        NaN            3/9     -1230.0
+eurusd T Daily trend only (no entry rule)              raw 12 bars, 3 ATR stop    1222   47.8     -1.14    -0.6           0.96     -1.14        NaN            3/9     -1399.0
+eurusd T Daily trend only (no entry rule) with daily trend         1 bar (4 h)    3244   46.9     -1.86    -5.0           0.76     -1.86        NaN            0/9     -6041.0
+eurusd T Daily trend only (no entry rule) with daily trend       3 bars (12 h)    1630   48.3     -2.06    -2.3           0.85     -2.06        NaN            1/9     -3366.0
+eurusd T Daily trend only (no entry rule) with daily trend      6 bars (1 day)     940   47.0     -0.77    -0.5           0.96     -0.77        NaN            2/9      -728.0
+eurusd T Daily trend only (no entry rule) with daily trend    12 bars (2 days)     516   46.5     -2.80    -0.9           0.90     -2.80        NaN            2/9     -1443.0
+eurusd T Daily trend only (no entry rule) with daily trend    30 bars (5 days)     225   50.2     -0.32    -0.0           0.99     -0.32        NaN            3/9       -73.0
+eurusd T Daily trend only (no entry rule) with daily trend 12 bars, 3 ATR stop     560   48.9     -0.63    -0.2           0.98     -0.63        NaN            4/9      -351.0
+gbpusd T Daily trend only (no entry rule)              raw         1 bar (4 h)    7252   44.5     -2.44    -6.4           0.78     -2.44        NaN            0/9    -17672.0
+gbpusd T Daily trend only (no entry rule)              raw       3 bars (12 h)    3626   48.2     -2.40    -2.7           0.88     -2.40        NaN            1/9     -8714.0
+gbpusd T Daily trend only (no entry rule)              raw      6 bars (1 day)    2072   48.7     -2.23    -1.3           0.92     -2.23        NaN            4/9     -4622.0
+gbpusd T Daily trend only (no entry rule)              raw    12 bars (2 days)    1116   50.3     -2.36    -0.7           0.94     -2.36        NaN            4/9     -2635.0
+gbpusd T Daily trend only (no entry rule)              raw    30 bars (5 days)     468   47.9     -8.56    -1.1           0.87     -8.56        NaN            4/9     -4005.0
+gbpusd T Daily trend only (no entry rule)              raw 12 bars, 3 ATR stop    1235   48.7     -3.13    -1.1           0.92     -3.13        NaN            3/9     -3863.0
+gbpusd T Daily trend only (no entry rule) with daily trend         1 bar (4 h)    3555   46.6     -2.44    -4.3           0.78     -2.44        NaN            0/9     -8685.0
+gbpusd T Daily trend only (no entry rule) with daily trend       3 bars (12 h)    1788   48.8     -2.86    -2.3           0.85     -2.86        NaN            2/9     -5114.0
+gbpusd T Daily trend only (no entry rule) with daily trend      6 bars (1 day)    1026   50.2     -4.15    -1.6           0.86     -4.15        NaN            2/9     -4258.0
+gbpusd T Daily trend only (no entry rule) with daily trend    12 bars (2 days)     561   48.1     -3.69    -1.0           0.90     -3.69        NaN            4/9     -2069.0
+gbpusd T Daily trend only (no entry rule) with daily trend    30 bars (5 days)     244   49.6     -7.26    -0.7           0.89     -7.26        NaN            4/9     -1771.0
+gbpusd T Daily trend only (no entry rule) with daily trend 12 bars, 3 ATR stop     625   49.0     -2.11    -0.6           0.94     -2.11        NaN            6/9     -1316.0
+
+Entries with fewer than 100 trades in some runs: ['10 Enhanced day of week', '13 MA cross with a twist', '19 Exponentially better', '25 Classic Bollinger', '26 Classic Keltner', '27 Three amigos', '30 Pitter patter 2', '36 Big tail bars', '39 Second verse', '7 Intraday breakout', '8 Intraday breakout, expanding range', '9 Day of week']
