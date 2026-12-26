@@ -1,7 +1,7 @@
 # Forex entry and exit rules: what was tested
 
 Backtests of simple price-based trading rules on spot forex, 2016–2024, after real spreads and commission.
-**Result: nothing tested has an edge that survives a robustness check.**
+**Result: nothing worked on 28 forex pairs. On three US index CFDs, one rule (book Entry #5, an ATR breakout at the cash open) passed robustness checks and a one-off 2025–2026 holdout test, narrowly and mainly on NAS100.**
 
 - **Dashboard:** `docs/index.html` (served by GitHub Pages from the `docs/` folder). It lists every strategy, its parameters and pairs, and lets you filter all results.
 - **Rule summary:** `index.html` is a paraphrased summary of the entry and exit rules in Kevin J. Davey, *Entry and Exit Confessions of a Champion Trader*.
@@ -16,14 +16,16 @@ Backtests of simple price-based trading rules on spot forex, 2016–2024, after 
 | Exits and risk rules | ATR stop, trailing stop, break-even stop, stop for the day or week after losses | EURUSD, GBPUSD | 5-min |
 | Fades and mean reversion | Limit-order fades; z-score mean reversion as a 3-pair and a 28-pair portfolio | EURUSD, GBPUSD, EURGBP; then all 28 | 5-min, 1-hour, 4-hour |
 | Session events | Asian range break at the London open | all 28 | 5-min |
+| US index CFDs | Always-long benchmark, book entries, trend following, opening-range breakout, robustness and holdout for Entry #5 | US30, NAS100, SP500 | 1-min, 5-min, 1-hour, 4-hour |
 
-About 9,000 configurations with at least 100 trades: roughly 4,900 are significantly negative, 9 had a t-statistic above 2, and none of those held up when re-checked.
+The dashboard gives the exact counts of configurations, significant results and what survived re-checking.
 
 ## Method
 
 - Data: Dukascopy 1-minute bid and ask bars. Signals on bid bars; longs fill at the ask and exit at the bid.
 - Costs: spread from the data, 0.1 pip slippage per side, 7 USD per lot commission, 0.5 pip a night for multi-day holds on the 28-pair tests.
-- Default session: London–New York overlap. Data from 2025 onward was held out and never used.
+- Default session: London–New York overlap. Data from 2025 onward was held out. The index holdout was used once (Entry #5); the forex holdout was never used.
+- `ctrader/Entry5OpenBreakout.cs` is a cTrader cBot of Entry #5 for demo-account testing of fills. It has not been compiled or run.
 
 ## Reproduce
 

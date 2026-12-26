@@ -9,8 +9,16 @@ PAIRS = ["eurusd", "gbpusd"]
 PIP = 0.0001                          # default pip (pairs not quoted in JPY)
 
 
+# Index CFDs (Dukascopy names). "Pip" here is the unit results are reported in: 1 index point
+# for the Dow and Nasdaq 100, 0.1 point for the S&P 500. No commission; the cost is the spread.
+INDICES = {"usa30idxusd": 1.0, "usatechidxusd": 1.0, "usa500idxusd": 0.1}
+INDEX_NAMES = {"usa30idxusd": "US30", "usatechidxusd": "NAS100", "usa500idxusd": "SP500"}
+
+
 def pip(pair: str) -> float:
-    """Pip size: 0.01 for pairs quoted in yen, 0.0001 otherwise."""
+    """Pip size: 0.01 for pairs quoted in yen, 0.0001 otherwise; see INDICES for index CFDs."""
+    if pair.lower() in INDICES:
+        return INDICES[pair.lower()]
     return 0.01 if pair.lower().endswith("jpy") else 0.0001
 
 
@@ -20,12 +28,14 @@ _COMMISSION_BY_QUOTE = {"usd": 0.7, "gbp": 0.55, "chf": 0.65, "jpy": 0.85, "cad"
 
 
 def commission_pips(pair: str) -> float:
+    if pair.lower() in INDICES:
+        return 0.0
     return _COMMISSION_BY_QUOTE[pair.lower()[3:]]
 
 
 def all_pairs() -> list[str]:
-    """Every pair that has raw files for both sides."""
-    return sorted({f.name.split("-")[0] for f in RAW.glob("*-m1-bid-*.csv")} & {f.name.split("-")[0] for f in RAW.glob("*-m1-ask-*.csv")})
+    """Every forex pair that has raw files for both sides."""
+    return sorted({f.name.split("-")[0] for f in RAW.glob("*-m1-bid-*.csv")} & {f.name.split("-")[0] for f in RAW.glob("*-m1-ask-*.csv")} - set(INDICES))
 
 # Data split. Everything is developed on the research period. The holdout is
 # only for a final check of a finished strategy; load_bars() refuses to return

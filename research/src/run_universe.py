@@ -28,6 +28,8 @@ pd.set_option("display.width", 250)
 pd.set_option("display.max_rows", 400)
 NY, LDN = ZoneInfo("America/New_York"), ZoneInfo("Europe/London")
 E = bt.Exits
+SESSION = data.overlap_mask            # run_indices.py swaps in the US cash session
+IDX_FIN_LONG_BP, IDX_FIN_SHORT_BP = 1.25, 0.15   # assumed: (2 % rate + 2.5 % markup) / 360 and (2.5 % - 2 %) / 360
 
 
 def daily_trend(h1, idx, bar_minutes):
@@ -50,16 +52,28 @@ def pack(key, pair, tr, pip, financing=False, atr_pos=None):
     """Reduce one run to what the pooled summary needs."""
     if len(tr) < 2:
         return None
-    pips = tr["pips"] - (0.5 * nights(tr) if financing else 0.0)
+    if financing and pair in cfg.INDICES:     # index CFD financing in bp a night: longs pay rate + markup, shorts markup - rate
+        pips = tr["pips"] - nights(tr) * np.where(tr["side"] > 0, IDX_FIN_LONG_BP, IDX_FIN_SHORT_BP) * tr["entry"] / pip / 1e4
+    else:
+        pips = tr["pips"] - (0.5 * nights(tr) if financing else 0.0)
     bp = pips * pip / tr["entry"] * 1e4
+    lg = tr["side"].to_numpy() > 0
     d = bp.groupby(tr["exit_time"].dt.floor("D")).sum()
     out = {"key": key, "pair": pair, "n": len(bp), "sum_bp": bp.sum(), "wins": int((bp > 0).sum()),
-           "t": bp.mean() / (bp.std() / np.sqrt(len(bp))), "daily": d}
+           "t": bp.mean() / (bp.std() / np.sqrt(len(bp))), "daily": d,
+           "n_long": int(lg.sum()), "long_bp": bp[lg].sum(), "short_bp": bp[~lg].sum()}
     if atr_pos is not None:
         atr, pos = atr_pos
         r = pips * pip / atr[pos.reindex(tr["entry_time"]).to_numpy() - 1]
         out["sum_R"], out["worst_R"] = r.sum(), r.min()
     return out
+
+
+def en_pip(pair):
+    """The 'one pip' used inside two book entries: about 1 bp of price on an index."""
+    if pair in cfg.INDICES:
+        return float(data.load_h4(pair)["close"].median()) * 1e-4
+    return cfg.pip(pair)
 
 
 def apply_trend(spec, trend):
@@ -76,9 +90,9 @@ def apply_trend(spec, trend):
 # ---------------------------------------------------------------- workers (one pair each)
 def w_entries5(pair):
     pip, comm = cfg.pip(pair), cfg.commission_pips(pair)
-    en.PIP = pip
+    en.PIP = en_pip(pair)
     m5, h1 = data.load_bars(pair)
-    sess = data.overlap_mask(m5.index)
+    sess = SESSION(m5.index)
     x = en.Ctx(m5)
     trend = data.align_h1_to_m5(np.sign(ind.ema(h1["close"], 10) - ind.ema(h1["close"], 40)), m5.index)
     keep = sess | np.append(sess[1:], False)
@@ -98,7 +112,7 @@ def w_entries5(pair):
 
 def w_entries4h(pair):
     pip, comm = cfg.pip(pair), cfg.commission_pips(pair)
-    en.PIP = pip
+    en.PIP = en_pip(pair)
     b, h1 = data.load_bars(pair, minutes=240)
     x = en.Ctx(b, 240)
     trend = daily_trend(h1, b.index, 240)
@@ -208,12 +222,13 @@ def pool(results, names, has_R=False):
                     "pairs+": f"{sum(r['sum_bp'] > 0 for r in rs)}/{len(rs)}", "pairs_t>2": sum(r["t"] > 2 for r in rs),
                     "pairs_t<-2": sum(r["t"] < -2 for r in rs), "yrs+": f"{int((y > 0).sum())}/{len(y)}"})
         if has_R:
-            eq = d.cumsum()
             row.update({"R_per_year": round(sum(r["sum_R"] for r in rs) / 9, 1), "worst_R": round(min(r["worst_R"] for r in rs), 1)})
         rows.append(row)
         for r in rs:
             per_pair.append({**dict(zip(names, key)), "pair": r["pair"], "trades": r["n"], "avg_bp": round(r["sum_bp"] / r["n"], 2),
-                             "t": round(r["t"], 2), **({"R": round(r["sum_R"], 1)} if has_R else {})})
+                             "t": round(r["t"], 2), **({"R": round(r["sum_R"], 1)} if has_R else {}),
+                             "long_trades": r["n_long"], "long_avg_bp": round(r["long_bp"] / max(1, r["n_long"]), 2),
+                             "short_avg_bp": round(r["short_bp"] / max(1, r["n"] - r["n_long"]), 2)})
     return pd.DataFrame(rows), pd.DataFrame(per_pair)
 
 

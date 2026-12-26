@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Forex entry and exit rules: what was tested, and what held up</title>
+<title>Forex and index entry and exit rules: what was tested, and what held up</title>
 <meta name="description" content="Backtests of 41 published entry rules, trend following, mean reversion, limit-order fades and session breakouts on 28 currency pairs, 2016-2024, after costs.">
 <style>
 :root{color-scheme:light;--bg:#f6f6f4;--surface:#fff;--line:#e2e2de;--text:#191919;--muted:#666;--s1:#257de0;--s2:#f47230;--pos:#257de0;--neg:#dc3c3d;--mid:#efefef;--good:#0aac23;--crit:#dc3c3d;--band:rgba(37,125,224,.07)}
@@ -62,8 +62,8 @@ a{color:var(--s1)}
 <main>
 <div class="top">
   <div>
-    <h1>Forex entry and exit rules: what was tested, and what held up</h1>
-    <p class="lede">Simple price-based trading rules were backtested on up to 28 currency pairs over 2016&ndash;2024, with real spreads and commission. None produced an edge that survived an honest check.</p>
+    <h1>Forex and index entry and exit rules: what was tested, and what held up</h1>
+    <p class="lede">Simple price-based trading rules were backtested on 28 currency pairs and 3 US stock indices over 2016&ndash;2024, with real spreads and commission. Nothing worked on forex. One rule on the indices passed its robustness checks and a held-out test, narrowly.</p>
   </div>
   <button id="theme" aria-label="Switch between light and dark">Light / dark</button>
 </div>
@@ -95,12 +95,19 @@ a{color:var(--s1)}
 <div class="scroll"><table id="rows"></table></div>
 
 <h2>Results by currency pair</h2>
-<p>Average result per trade on each of the 28 pairs for five rule families. Blue is profit and red is loss; the shade is relative to the largest value in that column. Book entries are averaged over all entries and exits.</p>
+<p>Average result per trade on each of the 28 currency pairs for five rule families. Blue is profit and red is loss; the shade is relative to the largest value in that column. Book entries are averaged over all entries and exits.</p>
 <div class="legend"><span><i style="background:var(--pos)"></i>Profit after costs</span><span><i style="background:var(--neg)"></i>Loss after costs</span><span>bp = basis points of price per trade; R = total over 9 years in units of the 4-hour ATR</span></div>
 <div class="scroll" style="max-height:none"><table class="heat" id="heat"></table></div>
 
 <h2>Case studies: the results that looked good</h2>
 <div class="grid2">
+  <div class="card">
+    <h3>Entry #5 on US indices: research period and holdout</h3>
+    <p class="small muted">Stop orders one ATR above and below the last 5-minute close, first fill of the cash session, held to 16:00 New York. Found on 2016&ndash;2024, then run once on untouched 2025&ndash;2026 data. Average basis points per trade:</p>
+    <div class="legend"><span><i style="background:var(--s1)"></i>Research 2016&ndash;2024</span><span><i style="background:var(--s2)"></i>Holdout 2025&ndash;2026</span></div>
+    <div id="e5"></div>
+    <p class="small muted" id="e5note"></p>
+  </div>
   <div class="card">
     <h3>Entry #29 on EURUSD, 4-hour bars</h3>
     <p class="small muted">The one result with a t-statistic above 3 (average +5.96 pips over 693 trades, positive in 9 of 9 years). It held only when 4-hour bars started exactly on UTC boundaries.</p>
@@ -141,13 +148,14 @@ a{color:var(--s1)}
 <div class="rule"><b>Limit-order fades</b><span>Resting buy limits below and sell limits above the market: at SMA(20) &plusmn; k ATR, at k ATR from the last close, or at the 20-bar low and high. Fills simulated on 1-minute bid and ask bars.</span></div>
 <div class="rule"><b>Mean reversion</b><span>When a close is more than z standard deviations from its n-bar average, fade it at the next open. Hold a fixed number of bars or exit back at the average.</span></div>
 <div class="rule"><b>Asian range break</b><span>Take the high and low from 00:00 to 08:00 London time. From 08:00, buy a break of the high or sell a break of the low, one trade a day.</span></div>
+<div class="rule"><b>Opening-range breakout (indices)</b><span>Take the high and low of the first 15, 30 or 60 minutes after 09:30 New York. Buy a break of the high or sell a break of the low, one trade a day, closed at 16:00.</span></div>
 <div class="rule"><b>Risk rules</b><span>Fixed ATR stop, trailing ATR stop, move the stop to break-even after a favourable move, stop for the day after a losing first trade, stop for the week after two losing days.</span></div>
 </details>
 
 <h2>How the tests were run</h2>
 <div class="grid2">
-<div class="card"><h3>Data and period</h3><p class="small">1-minute bid and ask bars from Dukascopy, built into 5-minute, 15-minute, 1-hour and 4-hour bars. All results use 2016&ndash;2024. Data for 2025&ndash;2026 was held back as a final check and was never used, because nothing qualified for it.</p></div>
-<div class="card"><h3>Costs</h3><p class="small">Signals are read on bid bars. Longs buy at the ask and sell at the bid, so the real spread is paid. Commission is 7 USD per lot round trip (0.7 pip on USD-quoted pairs) and slippage 0.1 pip per side. Multi-day tests on 28 pairs also charge 0.5 pip a night.</p></div>
+<div class="card"><h3>Data and period</h3><p class="small">1-minute bid and ask bars from Dukascopy, built into 5-minute, 15-minute, 1-hour and 4-hour bars. All results use 2016&ndash;2024 unless marked. Data for 2025&ndash;2026 was held back as a final check. It was used once, for Entry #5 on the indices; the forex holdout was never used, because nothing qualified for it.</p></div>
+<div class="card"><h3>Costs</h3><p class="small">Signals are read on bid bars. Longs buy at the ask and sell at the bid, so the real spread is paid. Commission is 7 USD per lot round trip (0.7 pip on USD-quoted pairs) and slippage 0.1 pip per side. Multi-day tests on 28 pairs also charge 0.5 pip a night. Index CFDs pay the spread and slippage only, with no commission.</p></div>
 <div class="card"><h3>Session</h3><p class="small">Unless stated, trades are taken only in the London&ndash;New York overlap (08:00 New York to 17:00 London) and closed at its end. "All day" tests trade at any hour and hold overnight.</p></div>
 <div class="card"><h3>Reading the numbers</h3><p class="small">Results are averages per trade after costs: in pips for single pairs, in basis points of price (bp) when pairs are pooled, and in R (multiples of the ATR at entry) for the portfolio tests. Signals use only completed bars, so there is no look-ahead.</p></div>
 </div>
@@ -167,8 +175,8 @@ $('#theme').onclick=()=>{const r=document.documentElement,dark=r.dataset.theme?r
 
 // ---------- tiles
 const T=D.totals;
-$('#tiles').innerHTML=[[T.rows.toLocaleString('en-US'),'configurations with at least 100 trades'],['28','currency pairs, 5 bar sizes from 1 minute to 4 hours'],
- [T.signeg.toLocaleString('en-US'),'significantly negative after costs (t below −2)'],[T.sigpos,'with t above 2 before re-checking'],['0','that survived a robustness check']]
+$('#tiles').innerHTML=[[T.rows.toLocaleString('en-US'),'configurations with at least 100 trades'],['28 + 3','currency pairs and US indices, 5 bar sizes from 1 minute to 4 hours'],
+ [T.signeg.toLocaleString('en-US'),'significantly negative after costs (t below −2)'],[T.sigpos,'with t above 2 before re-checking'],['1','passed robustness checks and a holdout test, narrowly (Entry #5 on indices)']]
  .map(([b,s])=>`<div class="tile"><b>${b}</b><span>${s}</span></div>`).join('');
 
 // ---------- catalogue
@@ -275,6 +283,9 @@ function cases(){
   const X=D.extra;
   hbars($('#e29a'),X.e29_align.map(r=>({label:'Bars start: '+r[0],value:r[2],tip:`<b>${r[0]}</b><br>${r[2]>0?'+':''}${r[2]} pips per trade, ${r[1]} trades, positive in ${r[3]} years`})),{unit:'pips',ml:200});
   hbars($('#e29r'),X.e29_rule.map(r=>({label:r[0],value:r[2],tip:`<b>${esc(r[0])}</b><br>${r[2]>0?'+':''}${r[2]} pips per trade over ${r[1].toLocaleString('en-US')} trades`})),{unit:'pips',ml:230});
+  const e5=X.e5,ek=['All three','NAS100','SP500','US30'],ev=o=>[o.avg_bp,o.NAS100,o.SP500,o.US30];
+  grouped($('#e5'),ek,[{name:'Research 2016–2024',color:'var(--s1)',values:ev(e5.research)},{name:'Holdout 2025–2026',color:'var(--s2)',values:ev(e5.holdout)}],{suffix:' bp per trade',dec:0,tipdec:2});
+  $('#e5note').textContent=`Pooled t-statistic ${e5.research.t} in research (${e5.research.trades.toLocaleString('en-US')} trades) and ${e5.holdout.t} in the holdout (${e5.holdout.trades.toLocaleString('en-US')} trades). It needs a fill in the first minutes after 09:30, US30 no longer works, and the holdout alone is not statistically significant.`;
   const mr=D.heat.cols[4].values,orig=['eurusd','gbpusd','eurgbp'];
   hbars($('#mrpairs'),Object.entries(mr).sort((a,b)=>b[1]-a[1]).map(([p,v])=>({label:p.toUpperCase(),value:v,color:orig.includes(p)?'var(--s1)':'var(--s2)',tip:`<b>${p.toUpperCase()}</b> ${orig.includes(p)?'(found on this pair)':'(added afterwards)'}<br>${v>0?'+':''}${v.toFixed(1)} R over 2016–2024`})),{unit:'R',ml:70,dec:1});
   grouped($('#daily'),X.daily_hist.bins,[{name:'EURUSD',color:'var(--s1)',values:X.daily_hist.eurusd},{name:'GBPUSD',color:'var(--s2)',values:X.daily_hist.gbpusd}],{suffix:'% of days',wrap:true});

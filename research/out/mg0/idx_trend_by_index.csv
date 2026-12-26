@@ -1,0 +1,49 @@
+system,trail,index,trades,avg_bp,t,R,long_trades,long_avg_bp,short_avg_bp
+"1-hour breakout, 4-hour trend",trail 2 ATR,US30,1124,-1.22,-0.54,24.9,719,2.93,-8.59
+"1-hour breakout, 4-hour trend",trail 2 ATR,NAS100,1151,-2.09,-0.74,58.2,780,5.34,-17.7
+"1-hour breakout, 4-hour trend",trail 2 ATR,SP500,1126,-2.61,-1.1,4.2,764,2.37,-13.1
+"1-hour breakout, 4-hour trend",trail 3 ATR,US30,837,-4.19,-1.14,-66.0,510,4.6,-17.89
+"1-hour breakout, 4-hour trend",trail 3 ATR,NAS100,837,-1.87,-0.4,100.2,533,12.57,-27.18
+"1-hour breakout, 4-hour trend",trail 3 ATR,SP500,797,-2.9,-0.71,-58.8,506,6.01,-18.41
+"1-hour breakout, 4-hour trend",trail 5 ATR,US30,475,-5.0,-0.58,-31.0,269,9.46,-23.87
+"1-hour breakout, 4-hour trend",trail 5 ATR,NAS100,503,-10.64,-1.08,7.2,295,22.32,-57.39
+"1-hour breakout, 4-hour trend",trail 5 ATR,SP500,437,-8.02,-0.86,-63.8,249,9.71,-31.49
+"1-hour breakout, 4-hour trend",trail 8 ATR,US30,166,51.78,1.24,105.4,81,119.81,-13.05
+"1-hour breakout, 4-hour trend",trail 8 ATR,NAS100,257,-25.04,-1.09,-46.0,135,48.66,-106.6
+"1-hour breakout, 4-hour trend",trail 8 ATR,SP500,199,11.18,0.43,-17.7,103,56.67,-37.62
+"4-hour breakout, daily trend",trail 2 ATR,US30,282,1.43,0.16,36.6,205,14.47,-33.27
+"4-hour breakout, daily trend",trail 2 ATR,NAS100,316,-2.9,-0.31,13.7,249,11.0,-54.56
+"4-hour breakout, daily trend",trail 2 ATR,SP500,291,4.8,0.55,24.9,231,9.8,-14.45
+"4-hour breakout, daily trend",trail 3 ATR,US30,204,-5.47,-0.36,7.6,143,12.03,-46.5
+"4-hour breakout, daily trend",trail 3 ATR,NAS100,219,-2.06,-0.13,31.6,167,20.59,-74.8
+"4-hour breakout, daily trend",trail 3 ATR,SP500,199,6.02,0.39,44.3,150,20.34,-37.82
+"4-hour breakout, daily trend",trail 5 ATR,US30,124,-12.04,-0.4,-11.9,78,38.51,-97.75
+"4-hour breakout, daily trend",trail 5 ATR,NAS100,131,-32.22,-0.91,1.0,91,38.44,-192.96
+"4-hour breakout, daily trend",trail 5 ATR,SP500,117,-6.27,-0.22,-9.1,79,28.66,-78.87
+"4-hour breakout, daily trend",trail 8 ATR,US30,64,-18.24,-0.23,-22.9,35,113.32,-177.01
+"4-hour breakout, daily trend",trail 8 ATR,NAS100,71,-11.71,-0.15,4.5,44,148.7,-273.13
+"4-hour breakout, daily trend",trail 8 ATR,SP500,56,28.45,0.36,46.9,33,142.92,-135.8
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,US30,215,0.2,0.02,23.9,166,7.48,-24.49
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,NAS100,246,-8.39,-0.87,2.6,197,6.69,-69.0
+"4-hour breakout (55 bars), daily trend",trail 2 ATR,SP500,232,0.42,0.05,9.3,194,2.98,-12.61
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,US30,167,-11.87,-0.79,-27.0,128,-4.89,-34.78
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,NAS100,173,-9.01,-0.54,24.9,136,12.17,-86.86
+"4-hour breakout (55 bars), daily trend",trail 3 ATR,SP500,162,0.52,0.03,22.0,131,6.27,-23.75
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,US30,106,-15.27,-0.57,-37.4,75,1.41,-55.61
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,NAS100,113,-42.9,-1.2,-19.9,82,22.46,-215.79
+"4-hour breakout (55 bars), daily trend",trail 5 ATR,SP500,97,16.0,0.64,32.1,72,31.68,-29.18
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,US30,64,-25.32,-0.35,-50.5,40,43.03,-139.24
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,NAS100,64,24.88,0.31,22.0,40,194.01,-257.0
+"4-hour breakout (55 bars), daily trend",trail 8 ATR,SP500,49,100.51,1.28,88.7,32,171.28,-32.7
+"4-hour breakout, no trend filter",trail 2 ATR,US30,517,-1.74,-0.25,8.4,275,17.45,-23.54
+"4-hour breakout, no trend filter",trail 2 ATR,NAS100,534,-7.96,-1.01,-15.4,308,12.27,-35.53
+"4-hour breakout, no trend filter",trail 2 ATR,SP500,521,-7.18,-1.08,-69.2,297,3.99,-21.99
+"4-hour breakout, no trend filter",trail 3 ATR,US30,316,15.18,1.15,67.4,167,33.3,-5.14
+"4-hour breakout, no trend filter",trail 3 ATR,NAS100,355,-7.49,-0.5,-14.0,192,29.98,-51.63
+"4-hour breakout, no trend filter",trail 3 ATR,SP500,322,-0.43,-0.03,-27.3,169,27.16,-30.89
+"4-hour breakout, no trend filter",trail 5 ATR,US30,129,59.07,1.21,39.1,65,121.56,-4.4
+"4-hour breakout, no trend filter",trail 5 ATR,NAS100,171,-14.15,-0.37,-57.2,88,72.19,-105.69
+"4-hour breakout, no trend filter",trail 5 ATR,SP500,110,65.17,0.95,5.4,58,135.26,-13.02
+"4-hour breakout, no trend filter",trail 8 ATR,US30,48,135.34,1.31,44.7,24,300.23,-29.55
+"4-hour breakout, no trend filter",trail 8 ATR,NAS100,76,-32.94,-0.36,-27.5,38,174.44,-240.31
+"4-hour breakout, no trend filter",trail 8 ATR,SP500,57,-19.19,-0.18,-12.8,27,209.03,-224.59

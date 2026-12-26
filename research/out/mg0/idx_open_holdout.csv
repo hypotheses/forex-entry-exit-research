@@ -1,0 +1,4 @@
+rule,trades,win_%,avg_bp,t,yrs+,long_%,long_bp,short_bp,long_same_time,US30,NAS100,SP500
+Entry #5 as tested (primary),1476,51.5,3.64,1.02,2/2,55,3.61,3.69,0.01,-0.26,8.61,2.59
+"Entry #5, fill at close of trigger minute",1476,50.6,2.19,0.61,2/2,55,2.48,1.82,0.01,-2.79,7.37,1.98
+Simplified: direction of first minute,1471,50.9,2.43,0.67,2/2,50,3.16,1.69,0.12,1.99,5.89,-0.59

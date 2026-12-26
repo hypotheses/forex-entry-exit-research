@@ -185,6 +185,41 @@ add("asian", "Session events", "Asian range break at the London open",
     ALL28, "5-minute", csv("mg0/u_asian.csv"), unit="bp", session="London morning",
     verdict="All 72 versions negative. Yen pairs and GBPUSD lean slightly positive, not significantly.")
 
+# ------------------------------------------------------------------ US index CFDs
+IDX3 = "US30, NAS100, SP500"
+IDXC = "Spread from the data, 0.1 unit slippage a side, no commission; overnight holds charged 1.25 bp a night on longs and 0.15 bp on shorts (assumed)."
+add("idx_controls", "US index CFDs", "Index benchmark: always long or always short", "One trade a day over a fixed window, always the same side",
+    "Windows: cash session 09:30-16:00 New York, first hour, morning, afternoon, last hour, London morning, overnight. " + IDXC,
+    IDX3, "5-minute", csv("mg0/idx_controls.csv"), unit="bp", session="Fixed daily windows",
+    verdict="Indices rose in 2016-2024: always long earns 1-2 bp a day in the cash session, always short loses 3-6 bp.")
+add("idx_book5", "US index CFDs", "Book entries on indices, 5-minute bars", BOOK,
+    f"Raw and with {TREND_H1}. Exits: 12 bars, session end. " + IDXC, IDX3, "5-minute", csv("mg0/idx_entries5.csv"), unit="bp",
+    session="US cash session 09:30-16:00 New York", verdict="22 of 164 positive. Entry #5 held to session end stands out (t 2.5, all three indices).")
+add("idx_book4h", "US index CFDs", "Book entries on indices, 4-hour bars", BOOK,
+    "Raw and with daily EMA(10/40) trend. Holds of 6 and 30 bars. " + IDXC, IDX3, "4-hour", csv("mg0/idx_entries4h.csv"), unit="bp",
+    session="All day", verdict="Positive results come from the long side only; shorts lose 20-30 bp a trade.")
+add("idx_trend", "US index CFDs", "Trend following on indices",
+    "Close beyond the prior 20 (or 55) bars in the direction of the higher-timeframe trend; exit only on a trailing stop",
+    "Same four systems and trails of 2, 3, 5, 8 ATR as the 28-pair forex test. " + IDXC, IDX3, "1-hour, 4-hour", csv("mg0/idx_trend.csv"), unit="bp",
+    session="All day", verdict="No version positive on all three indices. Longs gain 24-29 bp a trade, which is the market's rise.")
+add("idx_orb", "US index CFDs", "Opening-range breakout",
+    "Buy a break of the opening range high, sell a break of the low; one trade a day, closed at 16:00",
+    "Range: first 15, 30, 60 minutes from 09:30. Stop none / mid-range / far side. Target none / 1 range. Filter none / daily trend / long only / narrow range / wide range. Entries until 14:00.",
+    IDX3, "5-minute", csv("mg0/idx_orb.csv"), unit="bp", session="US cash session",
+    verdict="Longer ranges are less bad; no version significant. Failed the robustness check.")
+add("idx_robust", "US index CFDs", "Robustness checks: Entry #5 and opening-range breakout",
+    "Both rules re-simulated on 1-minute bars with one change at a time",
+    "Fill assumption, extra cost, bar shift, bar size, ATR length and multiple, first entry time, range length and start, side.",
+    IDX3, "1-minute simulation", csv("mg0/idx_robust.csv"), unit="bp", session="US cash session",
+    verdict="Entry #5 holds under bar shifts, ATR settings and worse fills, but needs an entry in the first minutes after 09:30. The opening-range breakout does not hold.")
+add("idx_open", "US index CFDs", "Entry #5 simplified, and the holdout test",
+    "Entry #5 as tested; and a simplified form that follows the direction of the first k minutes after 09:30",
+    "Research rows are 2016-2024. Holdout rows are 2025-2026, run once with the rule and pass criteria fixed in advance.",
+    IDX3, "1-minute simulation", pd.concat([csv("mg0/idx_open_research.csv").assign(period="research 2016-2024"),
+                                            csv("mg0/idx_open_holdout.csv").assign(period="holdout 2025-2026")], ignore_index=True),
+    unit="bp", session="US cash session",
+    verdict="Holdout: +3.6 bp a trade, t 1.0; NAS100 +8.6, SP500 +2.6, US30 -0.3. Passed narrowly; carried by NAS100.")
+
 # ------------------------------------------------------------------ per-pair heatmap
 def by_pair(name, where=None):
     df = pd.read_csv(OUT / "mg0" / name)
@@ -218,6 +253,9 @@ extra = {
                    "eurusd": [4.3, 12.5, 17.3, 12.6, 11.6, 11.3, 9.3, 11.0, 7.4, 2.8],
                    "gbpusd": [6.9, 16.1, 15.6, 9.2, 9.4, 9.7, 7.3, 10.2, 10.0, 5.6]},
 }
+_e5 = lambda f: pd.read_csv(OUT / "mg0" / f).iloc[0]
+extra["e5"] = {k: {c: clean(float(_e5(f)[c])) for c in ("avg_bp", "t", "US30", "NAS100", "SP500", "trades")}
+               for k, f in (("research", "idx_open_research.csv"), ("holdout", "idx_open_holdout.csv"))}
 rules = json.loads((ROOT / "dashboard" / "entry_rules.json").read_text())
 notes = {"1": "Reverse-on-loss rule dropped.", "2": "Applied to every Friday bar.", "7": "Offset 1 pip; one entry a day.",
          "13": "Threshold 3 pips.", "14": "ATR ceiling inactive on forex.", "15": "ATR ceiling inactive on forex.",
@@ -226,10 +264,12 @@ notes = {"1": "Reverse-on-loss rule dropped.", "2": "Applied to every Friday bar
 for r in rules:
     r["note"] = notes.get(r["n"], "")
 
-total = sum(d["summary"]["n"] for d in D)
+RECHECKS = {"idx_robust", "idx_open"}          # re-tests of rules already counted: left out of the headline totals
+D0 = [d for d in D if d["id"] not in RECHECKS]
+total = sum(d["summary"]["n"] for d in D0)
 payload = {"datasets": D, "heat": {"pairs": pairs, "cols": heat_cols}, "extra": extra, "rules": rules,
-           "totals": {"rows": total, "sigpos": sum(d["summary"].get("sigpos", 0) for d in D),
-                      "signeg": sum(d["summary"].get("signeg", 0) for d in D), "datasets": len(D)}}
+           "totals": {"rows": total, "sigpos": sum(d["summary"].get("sigpos", 0) for d in D0),
+                      "signeg": sum(d["summary"].get("signeg", 0) for d in D0), "datasets": len(D)}}
 DOCS.mkdir(exist_ok=True)
 (DOCS / "data.js").write_text("window.DATA = " + json.dumps(payload, separators=(",", ":")) + ";\n")
 print(f"datasets {len(D)}, result rows {total}, t>2 {payload['totals']['sigpos']}, t<-2 {payload['totals']['signeg']}, "
