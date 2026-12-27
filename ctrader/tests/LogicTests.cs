@@ -431,7 +431,8 @@ namespace Entry5.Tests
             h.RunTo(Scenario.Utc(d2, 419));
             Assert.Single(h.Own);
             Assert.True(h.Count("WARN", "code=close_failed") >= 3);
-            Assert.True(h.CloseRequests < 1000, "close attempts: " + h.CloseRequests);    // about one a minute, not one a second
+            Assert.True(h.CloseRequests < 5000, "close attempts: " + h.CloseRequests);    // every 10 seconds at most once the session end is 5 minutes past
+            Assert.True(h.Count("WARN", "code=close_failed") < 40, "warnings: " + h.Count("WARN", "code=close_failed"));   // the warnings are rate-limited, not the retries
             Assert.Equal(h.Lines("WARN").Count(), h.Lines("WARN").Distinct().Count());     // no two WARN lines identical
             h.RunTo(Scenario.Utc(d2, 425));
             Assert.Empty(h.Own);                                       // closed as soon as the market is back
@@ -748,18 +749,23 @@ namespace Entry5.Tests
 
         // ------------------------------------------------------------------ data problems
         [Fact]
-        public void No_ATR_yet_at_the_open_skips_the_whole_day_once()
+        public void No_ATR_yet_at_the_open_is_a_warning_and_the_bot_trades_once_the_ATR_exists()
         {
+            // fault 7: a condition of one bar must not block the day (the backtest has NaN levels on those bars only)
             var sc = new Scenario();
-            sc.Flat(D, fromMinute: 540);                               // only six bars before 09:30
+            sc.Flat(D, fromMinute: 540);                               // only six bars before 09:30; the 15th completes at 10:15
             Up(sc, 700);
             var h = sc.Host();
             h.StartLogic();
-            h.RunToEnd();
-            Assert.Equal(1, h.Count("SKIP"));
-            Assert.Equal("no_atr", F(h.Lines("SKIP").Single(), "reason"));
-            Assert.Equal(0, h.Count("FILL"));                          // a day with a SKIP has no FILL
+            h.RunTo(U(614));
             Assert.Equal(0, h.StopOrdersPlaced);
+            h.RunTo(U(616));
+            Assert.Equal(2, h.Orders.Count);                           // first pair at the 10:15 bar
+            h.RunToEnd();
+            Assert.Equal(0, h.Count("SKIP"));
+            Assert.InRange(h.Count("WARN", "code=no_atr"), 1, 2);      // rate-limited, not one per bar
+            Assert.Equal(1, h.Count("FILL"));
+            Assert.Single(h.OwnHistory);
         }
 
         [Fact]
@@ -791,6 +797,345 @@ namespace Entry5.Tests
                 Assert.Matches(pat, l);
             }
             Assert.True(h.Count("WARN") >= 1 && h.Count("PLAN") >= 1 && h.Count("FILL") == 1 && h.Count("EXIT") == 1);
+        }
+    }
+
+    /// <summary>The faults found by the independent tester (numbering as in the fix list).</summary>
+    public class FaultFixTests
+    {
+        private static readonly DateTime D = new DateTime(2026, 12, 29);
+        private static DateTime U(int minute, int sec = 0) { return Scenario.Utc(D, minute, sec); }
+        private static string F(string line, string key) { var m = Regex.Match(line, @"\|" + key + @"=([^|]*)"); Assert.True(m.Success, key + " missing in " + line); return m.Groups[1].Value; }
+
+        private static SimHost Day(Action<Scenario> setup = null, Action<SimHost> cfg = null, E5Settings s = null, bool start = true)
+        {
+            var sc = new Scenario();
+            sc.Flat(D);
+            if (setup != null) setup(sc);
+            var h = sc.Host();
+            if (cfg != null) cfg(h);
+            h.RunTo(U(500));
+            if (start) h.StartLogic(s);
+            return h;
+        }
+        private static void Up(Scenario sc, int minute) { sc.Set(D, minute, 20000, 20010, 19999, 20008); }
+
+        // ---- 1. close retries
+        [Fact]
+        public void F1a_Close_rejected_for_eight_seconds_before_a_1600_market_close_is_retried_every_second_and_gets_out()
+        {
+            var h = Day(sc => Up(sc, 572), x =>
+            {
+                x.ScheduleReported = false;
+                x.FineTimerFromUtc = U(958); x.FineTimerToUtc = U(966);
+                x.CloseRejectedFromUtc = U(959, 50); x.CloseRejectedToUtc = U(959, 58);
+                x.ClosedFromUtc = U(960);                              // the broker stops trading the symbol at 16:00:00
+            });
+            h.RunTo(U(960));
+            Assert.Empty(h.Own);                                       // flat before the market shut
+            Assert.Equal("15:59:58", F(h.Lines("EXIT").Single(), "time"));
+            Assert.Equal(9, h.CloseRequests);                          // :50 ... :58, one a second
+            Assert.InRange(h.Count("WARN", "code=close_failed"), 1, 4);
+            Assert.Equal(h.Lines("WARN").Count(), h.Lines("WARN").Distinct().Count());
+        }
+
+        [Fact]
+        public void F1b_Close_rejected_until_160310_is_flat_within_a_second_of_it()
+        {
+            var h = Day(sc => Up(sc, 572), x =>
+            {
+                x.FineTimerFromUtc = U(958); x.FineTimerToUtc = U(970);
+                x.CloseRejectedFromUtc = U(959, 50); x.CloseRejectedToUtc = U(963, 10);
+            });
+            h.RunTo(U(963));
+            Assert.Single(h.Own);
+            h.RunTo(U(964));
+            Assert.Empty(h.Own);
+            Assert.Equal("16:03:10", F(h.Lines("EXIT").Single(), "time"));
+            Assert.Equal(202, h.CloseRequests);                        // every second from 15:59:50 to 16:03:10, plus once more on the 16:00 bar event
+            Assert.InRange(h.Count("WARN", "code=close_failed"), 3, 12);   // first three, then one per 30 seconds
+        }
+
+        [Fact]
+        public void F1c_Long_after_the_session_end_the_close_is_still_tried_every_ten_seconds()
+        {
+            var h = Day(sc => Up(sc, 572), x =>
+            {
+                x.FineTimerFromUtc = U(958); x.FineTimerToUtc = U(1000);
+                x.CloseRejectedFromUtc = U(959, 50); x.CloseRejectedToUtc = U(990);
+            });
+            h.RunTo(U(965));                                           // 16:05:00: end of the every-second phase
+            int fast = h.CloseRequests;
+            Assert.Equal(311, fast);                                   // 15:59:50 ... 16:04:59, plus once more on the 16:00 bar event
+            h.RunTo(U(975));
+            Assert.Equal(60, h.CloseRequests - fast);                  // then one per 10 seconds, never slower
+            h.RunTo(U(991));
+            Assert.Empty(h.Own);
+            Assert.True(h.Count("WARN", "code=close_failed") < 20);
+        }
+
+        [Fact]
+        public void F1d_A_close_failing_since_the_morning_is_tried_every_second_again_around_the_session_close()
+        {
+            var d2 = D.AddDays(1);
+            var sc = new Scenario();
+            sc.Flat(D); sc.Flat(d2);
+            var h = sc.Host();
+            h.RunTo(U(600));
+            h.MarketOrder(true, 0.1);                                  // yesterday's position, nobody watching
+            h.RunTo(Scenario.Utc(d2, 600));
+            h.FineTimerFromUtc = Scenario.Utc(d2, 958); h.FineTimerToUtc = Scenario.Utc(d2, 961);
+            h.CloseRejectedFromUtc = Scenario.Utc(d2, 600); h.CloseRejectedToUtc = Scenario.Utc(d2, 959, 55);
+            h.StartLogic();                                            // 10:00 the next day: the stale close is rejected all day
+            h.RunTo(Scenario.Utc(d2, 959));
+            Assert.Single(h.Own);
+            h.RunTo(Scenario.Utc(d2, 960));
+            Assert.Empty(h.Own);
+            Assert.Equal("15:59:55", F(h.Lines("EXIT").Single(), "time"));   // not the next 10-second slot
+        }
+
+        // ---- 2. cancel before logging; a failing Print or a failing cancel cannot keep the other side alive
+        [Fact]
+        public void F2a_On_a_fill_the_cancel_of_the_other_side_is_sent_before_anything_is_printed()
+        {
+            var h = Day(sc => Up(sc, 572), x => x.Journal = new System.Collections.Generic.List<string>());
+            h.RunTo(U(573));
+            int begin = h.Journal.IndexOf("event:opened:begin"), end = h.Journal.IndexOf("event:opened:end");
+            Assert.True(begin >= 0 && end > begin);
+            Assert.StartsWith("cancel:", h.Journal[begin + 1]);        // first request in the handler
+            Assert.Contains(h.Journal.Skip(begin).Take(end - begin), j => j.StartsWith("print:E5|FILL|"));
+            Assert.Empty(h.Orders);
+        }
+
+        [Fact]
+        public void F2b_Print_throws_on_the_FILL_line_the_other_side_is_still_cancelled_in_the_same_callback()
+        {
+            var h = Day(sc => Up(sc, 572), x => { x.Journal = new System.Collections.Generic.List<string>(); x.PrintThrowsOn = "E5|FILL|"; });
+            h.RunTo(U(573));
+            int begin = h.Journal.IndexOf("event:opened:begin"), end = h.Journal.IndexOf("event:opened:end");
+            Assert.Contains(h.Journal.Skip(begin).Take(end - begin), j => j.StartsWith("cancel:"));
+            Assert.Empty(h.Orders);
+            h.RunTo(U(1000));
+            Assert.Empty(h.Own);                                       // and the exit still happens
+            Assert.Single(h.OwnHistory);
+        }
+
+        [Fact]
+        public void F2c_Print_throws_on_every_line_the_bot_still_trades_and_exits()
+        {
+            var h = Day(sc => Up(sc, 572), x => x.PrintThrowsOn = "E5|");
+            h.RunTo(U(573));
+            Assert.Single(h.Own);
+            Assert.Empty(h.Orders);
+            h.RunTo(U(1000));
+            Assert.Empty(h.Own);
+            Assert.Single(h.OwnHistory);
+            Assert.Equal(2, h.StopOrdersPlaced);
+        }
+
+        [Fact]
+        public void F2d_Cancel_of_the_already_filled_order_fails_the_other_side_is_cancelled_all_the_same()
+        {
+            var h = Day(sc => Up(sc, 572), x => { x.FilledOrderStaysListed = true; x.CancelOfFilledOrderFails = true; });
+            h.RunTo(U(573));
+            Assert.Single(h.Own);
+            Assert.Empty(h.Orders);
+            Assert.True(h.Count("WARN", "code=cancel_failed") >= 1);
+            Assert.Equal(1, h.Count("FILL"));
+        }
+
+        [Fact]
+        public void F2e_Placing_the_sell_stop_throws_the_buy_stop_does_not_stay_alone()
+        {
+            var h = Day(sc => Up(sc, 572), x => x.ThrowOnSellStops = 1);
+            h.RunTo(U(571));
+            Assert.Empty(h.Orders);
+            Assert.Equal(1, h.Count("WARN", "code=order_rejected"));
+            h.RunTo(U(575));
+            Assert.Empty(h.Own);                                       // the 09:32 move found no lone buy stop
+            h.RunTo(U(576));
+            Assert.Equal(2, h.Orders.Count);                           // next bar: a normal pair
+        }
+
+        // ---- 3. the fill is measured against the plan its order belonged to
+        [Fact]
+        public void F3_Fill_event_arriving_after_the_next_bar_event_is_measured_against_its_own_plan()
+        {
+            // 10:00 pair 20004 / 19996 fills at 10:04. The 10:05 bar (last close 20030 after a jump) reaches the bot
+            // first, with the position not yet in the list, so a new pair goes in; then the fill event arrives.
+            var h = Day(sc => { sc.Set(D, 604, 20000, 20032, 19999, 20030); sc.Flat(D, 20030, 2, 605, 1020); }, x => { x.DelayFillEvents = true; x.Slippage = 0.4; });
+            h.RunTo(U(605));
+            Assert.Equal(0, h.Count("FILL"));
+            h.RunTo(U(606));
+            var plans = h.Lines("PLAN").ToList();
+            Assert.Equal("10:05:00", F(plans.Last(), "time"));         // the 10:05 pair was planned before the fill was known
+            Assert.NotEqual("20004.0", F(plans.Last(), "buy"));
+            var fill = h.Lines("FILL").Single();
+            Assert.Equal("10:04:20", F(fill, "time"));
+            Assert.Equal("stop", F(fill, "kind"));
+            Assert.Equal("20004.0", F(fill, "level"));
+            Assert.Equal("20004.0", F(fill, "ref"));
+            Assert.Equal("20004.4", F(fill, "fill"));
+            Assert.Equal("0.400", F(fill, "gap_pts"));
+            Assert.Single(h.Own);
+            Assert.Empty(h.Orders);                                    // the new pair is cancelled
+        }
+
+        [Fact]
+        public void F3b_A_position_no_plan_explains_is_logged_with_empty_level_and_ref()
+        {
+            var h = Day();
+            h.RunTo(U(700));
+            h.KillLogic();
+            h.StartLogic(new E5Settings { AllowLateStart = true });    // a fresh instance has no plans
+            h.MarketOrder(true, 0.1);                                  // e.g. an order sent by a second instance
+            var fill = h.Lines("FILL").Single();
+            Assert.Equal("", F(fill, "kind"));
+            Assert.Equal("", F(fill, "level"));
+            Assert.Equal("", F(fill, "ref"));
+            Assert.Equal("", F(fill, "gap_pts"));
+            Assert.Equal("", F(fill, "gap_bp"));
+        }
+
+        // ---- 4. both levels already through at the bar open
+        [Theory]
+        [InlineData(19995.5, 20005.0, false)]    // |buy - ask| = 1.0, |bid - sell| = 0.5: sell
+        [InlineData(19995.0, 20004.5, true)]     // 0.5 against 1.0: buy
+        [InlineData(19995.0, 20005.0, true)]     // tie: buy (<=), as run_idx_robust.sim
+        public void F4_Both_levels_through_at_the_open_the_nearer_level_wins_as_in_the_backtest(double bid, double ask, bool buy)
+        {
+            var h = Day(sc => sc.Rows[Scenario.Utc(D, 570)] = new M1 { T = Scenario.Utc(D, 570), BO = bid, BH = bid, BL = bid, BC = bid, AO = ask, AH = ask, AL = ask, AC = ask });
+            h.RunTo(U(571));
+            Assert.Equal(1, h.MarketOrdersSent);
+            Assert.Equal(0, h.StopOrdersPlaced);
+            Assert.Equal(buy, h.Own.Single().Buy);
+            var fill = h.Lines("FILL").Single();
+            Assert.Equal("market", F(fill, "kind"));
+            Assert.Equal(buy ? ask.ToString("F1") : bid.ToString("F1"), F(fill, "ref"));
+        }
+
+        [Fact]
+        public void F4b_Only_the_buy_level_through_at_the_open_is_still_a_market_buy()
+        {
+            var h = Day(sc => sc.Rows[Scenario.Utc(D, 570)] = new M1 { T = Scenario.Utc(D, 570), BO = 19997, BH = 19997, BL = 19997, BC = 19997, AO = 20005, AH = 20005, AL = 20005, AC = 20005 });
+            h.RunTo(U(571));
+            Assert.True(h.Own.Single().Buy);
+        }
+
+        // ---- 5. repeated bar event
+        [Fact]
+        public void F5_A_repeated_bar_event_does_nothing()
+        {
+            var h = Day(sc => Up(sc, 700), x => { x.DuplicateBarEvents = true; x.Journal = new System.Collections.Generic.List<string>(); });
+            h.RunTo(U(571));
+            Assert.Equal(2, h.StopOrdersPlaced);
+            Assert.Equal(1, h.Count("PLAN"));
+            int second = h.Journal.LastIndexOf("event:bar");
+            Assert.Equal(h.Journal.Count - 1, second);                 // nothing at all after the second event: no request, no line
+            h.RunTo(U(1000));
+            Assert.Equal(h.Count("PLAN"), h.Lines("PLAN").Distinct().Count());
+            Assert.Single(h.OwnHistory);
+        }
+
+        // ---- 6. last completed bar is not the one just before
+        [Fact]
+        public void F6_Bars_missing_before_the_open_orders_are_placed_from_the_last_bar_with_a_warning()
+        {
+            var h = Day(sc => sc.Remove(D, 550, 570));                 // 09:10 ... 09:25 missing: the last bar opened at 09:05
+            h.RunTo(U(571));
+            Assert.Equal(2, h.Orders.Count);
+            Assert.Equal(1, h.Count("WARN", "code=stale_bar"));
+            Assert.Contains("09:05", h.Lines("WARN").Single());
+            h.RunTo(U(1000));
+            Assert.Equal(1, h.Count("WARN", "code=stale_bar"));        // only for that bar
+            Assert.Equal(0, h.Count("SKIP"));
+        }
+
+        // ---- 7. conditions of one bar do not block the day
+        [Fact]
+        public void F7a_Zero_quote_at_one_bar_is_a_warning_and_the_next_bar_places_orders()
+        {
+            var h = Day(sc => Up(sc, 700), x => { x.ZeroQuoteFromUtc = U(570); x.ZeroQuoteToUtc = U(570, 30); });
+            h.RunTo(U(571));
+            Assert.Equal(0, h.StopOrdersPlaced);
+            Assert.Equal(1, h.Count("WARN", "code=bad_quote"));
+            h.RunTo(U(576));
+            Assert.Equal(2, h.Orders.Count);
+            h.RunTo(U(1000));
+            Assert.Equal(0, h.Count("SKIP"));
+            Assert.Single(h.OwnHistory);
+        }
+
+        [Fact]
+        public void F7b_Market_reported_closed_at_one_bar_is_a_warning_and_the_next_bar_places_orders()
+        {
+            var h = Day(sc => Up(sc, 700), x => { x.ReportClosedFromUtc = U(570); x.ReportClosedToUtc = U(570, 30); });
+            h.RunTo(U(571));
+            Assert.Equal(0, h.StopOrdersPlaced);
+            Assert.Equal(1, h.Count("WARN", "code=market_closed"));
+            h.RunTo(U(1000));
+            Assert.Equal(0, h.Count("SKIP"));
+            Assert.Single(h.OwnHistory);
+        }
+
+        [Fact]
+        public void F7c_Market_reported_closed_all_session_warns_at_most_once_in_30_minutes_and_never_trades()
+        {
+            var h = Day(sc => Up(sc, 700), x => { x.ReportClosedFromUtc = U(500); x.ReportClosedToUtc = U(1000); });
+            h.RunTo(U(1000));
+            Assert.Equal(0, h.StopOrdersPlaced);
+            Assert.InRange(h.Count("WARN", "code=market_closed"), 12, 14);
+        }
+
+        [Fact]
+        public void F7d_After_a_whole_day_SKIP_there_is_never_a_FILL_that_day()
+        {
+            // broker early close seen at 09:30 only; later bars would look normal again
+            var h = Day(sc => Up(sc, 700));
+            h.ClosedFromUtc = U(780);
+            h.RunTo(U(571));
+            h.ClosedFromUtc = null;
+            h.RunTo(U(1000));
+            Assert.Equal(1, h.Count("SKIP", "reason=half_day"));
+            Assert.Equal(0, h.Count("FILL"));
+            Assert.Equal(0, h.StopOrdersPlaced);
+        }
+
+        // ---- 8. late start after closing a stale position
+        [Fact]
+        public void F8_Restart_after_0930_that_closes_a_stale_position_is_still_a_late_start()
+        {
+            var d2 = D.AddDays(1);
+            var sc = new Scenario();
+            sc.Flat(D); sc.Flat(d2);
+            sc.Set(d2, 700, 20000, 20010, 19999, 20008);
+            var h = sc.Host();
+            h.RunTo(U(600));
+            h.MarketOrder(true, 0.1);                                  // yesterday's position, nobody watching
+            h.RunTo(Scenario.Utc(d2, 600));
+            h.StartLogic();                                            // 10:00 the next day
+            Assert.Empty(h.Own);
+            Assert.Equal("stale", F(h.Lines("EXIT").Single(), "reason"));
+            Assert.Equal(1, h.Count("WARN", "code=late_start"));
+            h.RunToEnd();
+            Assert.Single(h.OwnHistory);                               // no entry on the restart day
+            Assert.Equal(0, h.StopOrdersPlaced);
+        }
+
+        [Fact]
+        public void F8b_Same_restart_with_late_start_allowed_trades_that_day()
+        {
+            var d2 = D.AddDays(1);
+            var sc = new Scenario();
+            sc.Flat(D); sc.Flat(d2);
+            sc.Set(d2, 700, 20000, 20010, 19999, 20008);
+            var h = sc.Host();
+            h.RunTo(U(600));
+            h.MarketOrder(true, 0.1);
+            h.RunTo(Scenario.Utc(d2, 600));
+            h.StartLogic(new E5Settings { AllowLateStart = true });
+            h.RunToEnd();
+            Assert.Equal(2, h.OwnHistory.Count);
         }
     }
 }

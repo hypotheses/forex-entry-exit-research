@@ -55,6 +55,19 @@ namespace Entry5.Tests
         public DateTime? ClosedFromUtc, ClosedToUtc;  // the market is really closed in [from, to)
         public bool ScheduleReported = true;          // false: the broker's market-hours info is wrong (always open)
 
+        // ---- extra realism, all off by default (the parity replays do not use any of it)
+        public DateTime? FineTimerFromUtc, FineTimerToUtc;          // in [from, to): OnTimer every second instead of at :00 and :50
+        public DateTime? CloseRejectedFromUtc, CloseRejectedToUtc;  // in [from, to): every close request is rejected (timeout)
+        public bool DelayFillEvents;                  // a stop fill is not shown in the position list and its event arrives only after the next bar event
+        public bool FilledOrderStaysListed;           // the filled order is still in the pending list while the fill event is handled
+        public bool CancelOfFilledOrderFails;         // ... and cancelling that id fails
+        public int ThrowOnSellStops;                  // how many next sell-stop placements throw instead of returning an error
+        public bool DuplicateBarEvents;               // every bar event is delivered twice
+        public string PrintThrowsOn;                  // Print throws for lines containing this text
+        public DateTime? ZeroQuoteFromUtc, ZeroQuoteToUtc;          // in [from, to): bid and ask read 0
+        public DateTime? ReportClosedFromUtc, ReportClosedToUtc;    // in [from, to): the market is reported closed although it trades
+        public List<string> Journal;                  // if set: every request and every printed line, in order
+
         // ---- state
         public readonly List<string> Log = new List<string>();
         public readonly List<SimOrder> Orders = new List<SimOrder>();
@@ -74,6 +87,8 @@ namespace Entry5.Tests
         private DateTime _barOpen, _lastOpen;
         private double _bh, _bl, _bc, _lastClose, _prevClose = double.NaN, _atr = double.NaN, _lastAtr = double.NaN;
         private int _bars;
+        private readonly List<SimPosition> _hidden = new List<SimPosition>();
+        private readonly List<SimOrder> _ghosts = new List<SimOrder>();
 
         public SimHost(M1[] data)
         {
@@ -154,7 +169,19 @@ namespace Entry5.Tests
                     newBar = true;
                 }
             }
-            if (newBar && Logic != null && !Frozen && !Disconnected) Logic.OnBar();
+            if (newBar && Logic != null && !Frozen && !Disconnected)
+            {
+                Note("event:bar");
+                Logic.OnBar();
+                if (DuplicateBarEvents) { Note("event:bar"); Logic.OnBar(); }
+            }
+            if (newBar && _hidden.Count > 0)            // delayed fill events arrive after the bar event
+            {
+                var late = _hidden.ToList();
+                _hidden.Clear();
+                if (Logic != null && !Frozen && !Disconnected && ReportOpenedEvents)
+                    foreach (var p in late) { Note("event:opened:begin"); Logic.OnPositionOpened(ToE5(p)); Note("event:opened:end"); }
+            }
             if (Logic != null && !Frozen) Logic.OnTimer();
 
             if (has)
@@ -162,6 +189,17 @@ namespace Entry5.Tests
                 Match(r, m);
                 _bid = r.BC; _ask = r.AC;
                 _bh = Math.Max(_bh, r.BH); _bl = Math.Min(_bl, r.BL); _bc = r.BC;
+            }
+            _ghosts.Clear();
+            if (FineTimerFromUtc.HasValue && m >= FineTimerFromUtc.Value && (!FineTimerToUtc.HasValue || m < FineTimerToUtc.Value))
+            {
+                for (int sec = 1; sec < 60; sec++)
+                {
+                    Now = m.AddSeconds(sec);
+                    if (Logic != null && !Frozen) Logic.OnTimer();
+                }
+                if (ExpiryEnforced) Orders.RemoveAll(o => o.Expiry.HasValue && o.Expiry.Value <= m.AddMinutes(1));
+                return;
             }
             Now = m.AddSeconds(50);
             if (Logic != null && !Frozen) Logic.OnTimer();
@@ -204,8 +242,14 @@ namespace Entry5.Tests
                 Now = m.AddSeconds(20);
                 if (o.Buy) { _ask = px; _bid = px - spread; } else { _bid = px; _ask = px + spread; }
                 var opened = Open(o.Buy, vol, px, o.Label);
+                if (FilledOrderStaysListed) _ghosts.Add(o);
+                if (DelayFillEvents && opened != null && o.Label == OwnLabel) { _hidden.Add(opened); continue; }
+                if (!BothFillSameMinute && opened != null && o.Label == OwnLabel && Logic != null && !Frozen && !Disconnected && ReportOpenedEvents) Note("event:opened:begin");
                 if (!BothFillSameMinute && opened != null && o.Label == OwnLabel && Logic != null && !Frozen && !Disconnected && ReportOpenedEvents)
+                {
                     Logic.OnPositionOpened(ToE5(opened));
+                    Note("event:opened:end");
+                }
             }
             if (BothFillSameMinute && Logic != null && !Frozen && !Disconnected && ReportOpenedEvents)
                 foreach (var p in Own.Where(p => p.EntryTime == m.AddSeconds(20)).ToList())
@@ -255,8 +299,10 @@ namespace Entry5.Tests
         public double LastBarAtr { get { return _lastAtr; } }
         public bool IsFiveMinuteChart { get { return FiveMinute; } }
         public string TimeFrameName { get { return FiveMinute ? "Minute5" : "Minute15"; } }
-        public double Bid { get { return _bid; } }
-        public double Ask { get { return _ask; } }
+        private bool In(DateTime? from, DateTime? to) { return from.HasValue && Now >= from.Value && (!to.HasValue || Now < to.Value); }
+        private void Note(string what) { if (Journal != null) Journal.Add(what); }
+        public double Bid { get { return In(ZeroQuoteFromUtc, ZeroQuoteToUtc) ? 0 : _bid; } }
+        public double Ask { get { return In(ZeroQuoteFromUtc, ZeroQuoteToUtc) ? 0 : _ask; } }
         public double Spread { get { return _ask - _bid; } }
         public string SymbolName { get { return Symbol; } }
         public int Digits { get { return DigitsCfg; } }
@@ -266,22 +312,30 @@ namespace Entry5.Tests
         public bool IsLiveAccount { get { return Live; } }
         public bool IsNettingAccount { get { return Netting; } }
         public string AccountCurrency { get { return "USD"; } }
-        public bool MarketIsOpen { get { return !ScheduleReported || ReallyOpen(Now); } }
+        public bool MarketIsOpen { get { return !In(ReportClosedFromUtc, ReportClosedToUtc) && (!ScheduleReported || ReallyOpen(Now)); } }
         public TimeSpan TimeTillMarketClose
         {
             get
             {
+                if (In(ReportClosedFromUtc, ReportClosedToUtc)) return TimeSpan.Zero;
                 if (!ScheduleReported) return TimeSpan.FromDays(1);
                 if (!ReallyOpen(Now)) return TimeSpan.Zero;
                 return ClosedFromUtc.HasValue && Now < ClosedFromUtc.Value ? ClosedFromUtc.Value - Now : TimeSpan.FromDays(1);
             }
         }
-        public void Print(string line) { Log.Add(line); }
+        public void Print(string line)
+        {
+            if (PrintThrowsOn != null && line.Contains(PrintThrowsOn)) { Note("print-failed:" + line); throw new InvalidOperationException("log window gone"); }
+            Log.Add(line);
+            Note("print:" + line);
+        }
 
         private static E5Result Fail(string why) { return new E5Result { Ok = false, Error = why }; }
 
         public E5Result PlaceStopOrder(bool buy, double volume, double price, DateTime expiryUtc)
         {
+            Note("place:" + (buy ? "buy" : "sell"));
+            if (!buy && ThrowOnSellStops > 0) { ThrowOnSellStops--; throw new InvalidOperationException("platform error while placing"); }
             if (Disconnected) return Fail("Disconnected");
             if (!ReallyOpen(Now)) return Fail("MarketClosed");
             if (volume < VolMin - 1e-12) return Fail("BadVolume");
@@ -295,6 +349,7 @@ namespace Entry5.Tests
 
         public E5Result MarketOrder(bool buy, double volume)
         {
+            Note("market:" + (buy ? "buy" : "sell"));
             MarketOrdersSent++;
             if (Disconnected) return Fail("Disconnected");
             if (!ReallyOpen(Now)) return Fail("MarketClosed");
@@ -308,6 +363,8 @@ namespace Entry5.Tests
 
         public E5Result CancelPendingOrder(long orderId)
         {
+            Note("cancel:" + orderId);
+            if (CancelOfFilledOrderFails && _ghosts.Any(g => g.Id == orderId)) return Fail("EntityNotFound");
             if (Disconnected) return Fail("Disconnected");
             if (FailCancels > 0) { FailCancels--; return Fail("TechnicalError"); }
             Orders.RemoveAll(o => o.Id == orderId && o.Label == OwnLabel);
@@ -321,6 +378,7 @@ namespace Entry5.Tests
             var p = Positions.FirstOrDefault(x => x.Id == positionId && x.Label == OwnLabel);
             if (p == null) return Fail("position not found");
             if (!ReallyOpen(Now)) return Fail("MarketClosed");
+            if (In(CloseRejectedFromUtc, CloseRejectedToUtc)) return Fail("Timeout");
             if (FailCloses > 0) { FailCloses--; return Fail("TechnicalError"); }
             double px = p.Buy ? _bid - Slippage : _ask + Slippage;
             var t = Book(p, p.Vol, px);
@@ -331,13 +389,15 @@ namespace Entry5.Tests
         public IList<E5Position> OwnPositions()
         {
             var l = new List<E5Position>();
-            for (int i = 0; i < Positions.Count; i++) if (Positions[i].Label == OwnLabel) l.Add(ToE5(Positions[i]));
+            for (int i = 0; i < Positions.Count; i++) if (Positions[i].Label == OwnLabel && !_hidden.Contains(Positions[i])) l.Add(ToE5(Positions[i]));
             return l;
         }
 
         public IList<E5Order> OwnPendingOrders()
         {
             var l = new List<E5Order>();
+            for (int i = 0; i < _ghosts.Count; i++)      // filled, but still listed
+                l.Add(new E5Order { Id = _ghosts[i].Id, IsBuy = _ghosts[i].Buy, Volume = _ghosts[i].Vol, Price = _ghosts[i].Price, ExpiryUtc = _ghosts[i].Expiry });
             for (int i = 0; i < Orders.Count; i++)
                 if (Orders[i].Label == OwnLabel)
                     l.Add(new E5Order { Id = Orders[i].Id, IsBuy = Orders[i].Buy, Volume = Orders[i].Vol, Price = Orders[i].Price, ExpiryUtc = Orders[i].Expiry });

@@ -217,7 +217,8 @@ class Safety(unittest.TestCase):
         for code in critical:
             self.one([warn(d, code)], "no_critical_warn", d)
         other = ("order_rejected", "partial_fill", "orphan_order_cancelled", "wrong_timeframe", "late_start", "live_account",
-                 "bad_parameters", "volume_below_min", "broker_early_close", "foreign_position", "stale_bar", "calendar_out_of_range")
+                 "bad_parameters", "volume_below_min", "broker_early_close", "foreign_position", "stale_bar", "calendar_out_of_range",
+                 "no_atr", "bad_quote", "market_closed", "late_bar")
         r = rep([START % "NAS100"] + [warn(d, c) for c in other] + [warn(d, "order_rejected", detail="attempt 2")])
         self.assertTrue(r["all_pass"])
         self.assertEqual(r["overall"]["warnings_by_code"], dict({c: 1 for c in other}, order_rejected=2))
@@ -441,6 +442,47 @@ class Faults(unittest.TestCase):
             r = rep(TWO + [rec, x])
             self.assertEqual([c["id"] for c in r["checks"] if not c["pass"]], ["exit_by_1600"])
             self.assertIn("entry not in this log", check(r, "exit_by_1600")["offenders"][0]["detail"])
+
+    UNPLANNED = ("E5|FILL|v1|date=%s|time=%s|symbol=NAS100|side=BUY|kind=|level=|ref=|fill=20500.0|gap_pts=|gap_bp=|"
+                 "spread_pts=90.0|vol_units=0.1")
+
+    def test_unattributed_fill_is_checked_but_not_measured(self):
+        d = "2027-01-06"
+        r = rep(TWO + [plan(d), self.UNPLANNED % (d, "10:20:30"), exit_(d, ref=20600.0, px=20500.0, spread=80.0)])
+        self.assertTrue(r["all_pass"])
+        t = r["trades"][2]
+        self.assertEqual((t["kind"], t["level"], t["ref"], t["entry_gap_pts"], t["entry_gap_bp"], t["total_gap_bp"]), (None,) * 6)
+        self.assertEqual((t["fault"], t["entry_attributed"], t["exit_measured"], t["fill"], t["exit_time"]),
+                         (None, False, False, 20500.0, "15:59:01"))
+        self.assertTrue(all(x["entry_attributed"] for x in r["trades"][:2]))
+        for sec in (r["overall"], r["symbols"]["NAS100"]):
+            self.assertEqual((sec["trades"], sec["entries_unattributed"], sec["fault_trades"], sec["days_traded"]), (2, 1, 0, 3))
+            self.assertEqual((sec["entry_gap"]["all"]["n"], sec["exit_gap"]["n"], sec["spread_entry"]["n"], sec["ci95"]["n"]), (2, 2, 2, 2))
+            self.assertAlmostEqual(sec["cost"]["avg_fill_price"], 20000.0)
+        self.same_cost_as_two(r)
+        self.assertEqual(r["fault_trades"], [])
+        self.assertIn("1 trade with an entry the bot could not match to a plan", fr.format_report(r))
+        self.assertNotIn("could not match", fr.format_report(rep(TWO)))
+
+    def test_unattributed_fill_still_fails_the_safety_checks(self):
+        d = "2027-01-06"
+        r = rep(TWO + [self.UNPLANNED % (d, "10:20:30")])                       # no EXIT
+        self.assertEqual([c["id"] for c in r["checks"] if not c["pass"]], ["fill_has_exit"])
+        r = rep(TWO + [fill(d), self.UNPLANNED % (d, "10:20:30"), exit_(d), exit_(d, "15:59:02")])   # second fill of the day
+        self.assertEqual([c["id"] for c in r["checks"] if not c["pass"]], ["one_fill_per_day"])
+        self.assertEqual((r["overall"]["trades"], r["overall"]["fault_trades"], r["overall"]["entries_unattributed"]), (3, 1, 0))
+        r = rep(TWO + [skip(d, "half_day"), self.UNPLANNED % (d, "15:57:00"), exit_(d, "16:03:00")])
+        self.assertEqual([c["id"] for c in r["checks"] if not c["pass"]], ["exit_by_1600", "no_fill_on_skip_day", "no_fill_after_1555"])
+        self.same_cost_as_two(r)
+        # only unattributed trades: nothing to measure, nothing crashes
+        r = rep([self.UNPLANNED % (d, "10:20:30"), exit_(d)])
+        self.assertEqual((r["overall"]["trades"], r["overall"]["entries_unattributed"], r["overall"]["cost"]["real_bp"]), (0, 1, None))
+        self.assertIn("REAL COST", fr.format_report(r))
+
+    def test_old_skip_reasons_are_still_accepted(self):
+        r = rep([START % "NAS100", skip("2027-01-04", "no_atr"), skip("2027-01-05", "market_closed"), skip("2027-01-06", "volume_below_min")])
+        self.assertTrue(r["all_pass"])
+        self.assertEqual(r["overall"]["skipped_by_reason"], {"market_closed": 1, "no_atr": 1, "volume_below_min": 1})
 
     def test_fill_with_empty_kind_and_csv_columns(self):
         r = rep([START % "NAS100", plan("2027-01-04"), fill("2027-01-04", kind=""), exit_("2027-01-04")])

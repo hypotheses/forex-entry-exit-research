@@ -51,7 +51,7 @@ It is one file, `Entry5OpenBreakout.cs`, in three parts: `IEntry5Host` (what the
 - `PLAN`: orders for this bar: last close, ATR, buy and sell level, bid/ask at that moment, expiry time.
 - `FILL`: a position opened: level, reference price (`ref`), fill price, and the gap between them in points and bp.
 - `EXIT`: a position closed: why, bid/ask reference at the moment of sending, exit price, gap, net result.
-- `SKIP`: no trading today, and why (holiday, half day, already traded, volume too small, no ATR, market closed). Once a day.
+- `SKIP`: no trading today, and why (holiday, half day, already traded, volume too small). Once a day; no fill follows on that day.
 - `WARN`: something went wrong or needs a look; `code` says what, `detail` says more.
 
 ## What it does when things go wrong
@@ -60,10 +60,16 @@ It is one file, `Entry5OpenBreakout.cs`, in three parts: `IEntry5Host` (what the
 |---|---|
 | Bot or computer dies with orders resting | The orders expire at the server within 5 minutes. |
 | Bot dies with a position open | Nothing closes the position until the bot runs again. On restart it adopts the position (`recovered=position`) and closes it at 15:59:50; if it restarts after that, or on a later day (`reason=stale`), it closes it at once. Restart the bot, or close by hand. |
-| Restart during the day | Open position: adopted, no new trade. Trade already closed today (from the account history): no new trade. Neither, and it is after 09:30: no entry today (`late_start`). Leftover orders with the bot's label are cancelled. |
+| Restart during the day | Open position from today: adopted, no new trade. Trade already closed today (from the account history): no new trade. Neither, and it is after 09:30: no entry today (`late_start`), also when the restart found and closed a position from an earlier day. Leftover orders with the bot's label are cancelled. |
 | Connection lost | Resting orders expire at the server. A position opened meanwhile is picked up when the connection returns (its FILL is logged then). If the exit time passed, the position is closed as soon as the bot can. |
-| Order rejected | Logged (`order_rejected`). A lone stop is never left: if one of the pair fails the other is cancelled. The next bar tries again. |
-| Closing order rejected | Logged (`close_failed`), retried after 1, 2, 4 ... seconds, then once a minute, until it works. |
+| Order rejected | Logged (`order_rejected`). A lone stop is never left: if one of the pair is rejected, or the platform throws while placing it, the other is cancelled. The next bar tries again. |
+| Bid and ask both already through their levels when the bar opens (spread wider than two ATR) | Market order on the side whose level is nearer the price, buy on a tie, as the backtest decides. |
+| Closing order rejected | Retried every second, with no back-off, until at least 5 minutes after the session close; after that every 10 seconds for as long as the position exists. `close_failed` is logged for the first three attempts, then at most every 30 seconds, later hourly. |
+| No ATR yet, no quote, or the market reported closed at one bar | A WARN (`no_atr`, `bad_quote`, `market_closed`, at most one per 30 minutes) and no orders for that bar; the next bar tries again. |
+| Bars missing just before a bar (data gap) | Orders are placed from the last bar that exists, as the backtest does, with a WARN `stale_bar`. |
+| The same bar event arrives twice | The second one is ignored. |
+| The fill event arrives late (after the next bar's orders went in) | The new pair is cancelled at once; the FILL line is measured against the plan the filled order belonged to. |
+| The log window fails (Print throws) | Ignored; no action depends on a line being printed. |
 | Both stops fill (fast market) | Hedging account: the second position is closed at once (`both_filled`), the first is kept. Netting account: the second fill closes the first; no further trade that day. |
 | Partial fill | Logged (`partial_fill`); the rest of the order is cancelled; the exit closes whatever was filled. |
 | Fill at or after 15:55 | Should not happen (orders expire at 15:54:59). If it does, the position is closed at once (`late_fill`). |
@@ -122,6 +128,12 @@ needs the .NET 8 SDK and NuGet access (xunit and the cTrader.Automate package 1.
 bars and the ATR, matches stop orders, and can reject orders, fill partially, ignore expiry, lose events or
 the connection, and close the market. There is a test for each failure case in the table above, for the
 calendar (against known dates) and for New York time (against the system time-zone database, 2005-2030).
+
+A second suite, `ctrader/tests_independent` (`cd ctrader/tests_independent && dotnet test`), was written by a separate
+tester from the rule alone, before this version of the bot existed, with its own simulated broker (`FHost.cs`).
+Its 74 scenarios are listed in `tests_independent/SCENARIOS.md`: crashes and restarts, a frozen connection,
+rejected and late orders, daylight-saving weeks, weekends, and so on. It found seven faults in the first rebuild;
+all are fixed and all 125 of its tests pass. Run both suites after any change to the bot.
 
 Parity with the Python backtest on real prices is a separate test that is skipped unless the data is present:
 

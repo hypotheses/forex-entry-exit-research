@@ -38,6 +38,9 @@ What is measured and what is left out
   * An EXIT with reason stale or stop_requested was not the normal session close: the trade's entry gap
     and entry spread count, its exit gap and exit spread do not, and it is not in the confidence interval.
   * session and early_close exits are measured.
+  * A FILL the bot could not match to a plan has empty kind, level, ref, gap_pts and gap_bp. It is a trade
+    for every safety check, but with no reference price it has no entry gap, so it is left out of the
+    entry-gap statistics and of all the cost and confidence figures; it is counted as "entries_unattributed".
 
 WARN codes. "Critical" (the safety check fails, dates shown) = money was or could have been at risk:
     close_failed        a position stayed open past the moment the bot wanted it closed
@@ -51,7 +54,9 @@ WARN codes. "Critical" (the safety check fails, dates shown) = money was or coul
     order_rejected, partial_fill (position smaller than planned, rest cancelled), orphan_order_cancelled
     (a stray order was found and removed within a second; had it filled it would show as late_fill or
     both_filled), wrong_timeframe, late_start, live_account, bad_parameters, volume_below_min,
-    broker_early_close, foreign_position, stale_bar, calendar_out_of_range (all: no entries made).
+    broker_early_close, foreign_position, calendar_out_of_range (all: no entries made), and the
+    one-bar codes no_atr, bad_quote, market_closed, late_bar (no orders for that bar) and stale_bar (the
+    last completed bar is not the one just before this bar; orders are placed from it all the same).
   A code this tool does not know is counted and mentioned under Notes.
 
 Cost definition (basis points of price, 1 bp = 0.01 %)
@@ -87,7 +92,7 @@ CRITICAL_WARNS = ("close_failed", "both_filled", "late_fill", "position_left_ope
                   "closed_externally", "exception")
 OTHER_WARNS = ("order_rejected", "partial_fill", "orphan_order_cancelled", "wrong_timeframe", "late_start", "live_account",
                "bad_parameters", "volume_below_min", "broker_early_close", "foreign_position", "stale_bar",
-               "calendar_out_of_range")
+               "calendar_out_of_range", "no_atr", "bad_quote", "market_closed", "late_bar")
 FAULT_EXITS = ("both_filled", "late_fill")           # the trade is a fault: not in the cost measurement
 UNMEASURED_EXITS = ("stale", "stop_requested")       # not a normal close: exit gap and spread left out
 CHECKS = [("one_fill_per_day", "At most one FILL per day and symbol"),
@@ -100,7 +105,7 @@ CHECKS = [("one_fill_per_day", "At most one FILL per day and symbol"),
 TRADE_COLS = ["date", "symbol", "instrument", "side", "kind", "plan_time", "fill_time", "level", "ref", "fill",
               "entry_gap_pts", "entry_gap_bp", "entry_spread_pts", "entry_spread_bp", "vol_units",
               "exit_date", "exit_time", "exit_reason", "exit_ref", "exit", "exit_gap_pts", "exit_gap_bp",
-              "exit_spread_pts", "exit_spread_bp", "total_gap_bp", "net", "ccy", "fault", "exit_measured",
+              "exit_spread_pts", "exit_spread_bp", "total_gap_bp", "net", "ccy", "fault", "exit_measured", "entry_attributed",
               "plan_close", "plan_atr", "plan_buy", "plan_sell", "plan_bid", "plan_ask"]
 
 _NUM = re.compile(r"^[+-]?(\d+\.?\d*|\.\d+)([eE][+-]?\d+)?$")
@@ -320,7 +325,8 @@ def build_trades(events):
                 t["fault"] = "extra_fill"
             else:
                 good_day.add(f["date"])
-            t["exit_measured"] = (t["fault"] is None and t["exit_time"] is not None
+            t["entry_attributed"] = t["entry_gap_bp"] is not None
+            t["exit_measured"] = (t["fault"] is None and t["entry_attributed"] and t["exit_time"] is not None
                                   and t["exit_reason"] not in UNMEASURED_EXITS)
             if not t["exit_measured"]:
                 t["total_gap_bp"] = None
@@ -360,7 +366,8 @@ def _trade(sym, f, plan, x):
          "vol_units": num(ff.get("vol_units")),
          "exit_date": None, "exit_time": None, "exit_reason": None, "exit_ref": None, "exit": None,
          "exit_gap_pts": None, "exit_gap_bp": None, "exit_spread_pts": None, "exit_spread_bp": None,
-         "total_gap_bp": None, "net": None, "ccy": None, "fault": None, "exit_measured": False}
+         "total_gap_bp": None, "net": None, "ccy": None, "fault": None, "exit_measured": False,
+         "entry_attributed": False}
     if x:
         xs = _sign(xf.get("side"))
         xs = sg if xs is None else xs
@@ -394,7 +401,8 @@ def _assumed(trades, inst):
 
 def _section(syms, by, trades, assumed, inst, orphans):
     every = [t for t in trades if t["symbol"] in syms]
-    tr = [t for t in every if t["fault"] is None]          # the measured trades
+    sound = [t for t in every if t["fault"] is None]
+    tr = [t for t in sound if t["entry_attributed"]]       # the measured trades
     xr = [t for t in tr if t["exit_measured"]]             # ... whose exit is a normal close
     seen, traded, skipped, reasons, warns, crit = set(), set(), set(), {}, {}, {}
     exit_only = {x["symbol"] + " " + x["date"] for x in orphans if x["symbol"] in syms}
@@ -443,7 +451,8 @@ def _section(syms, by, trades, assumed, inst, orphans):
         "skipped_by_reason": {k: len(v) for k, v in sorted(reasons.items())},
         "warnings_by_code": dict(sorted(warns.items())),
         "critical_warnings_by_code": dict(sorted(crit.items())),
-        "trades": len(tr), "fault_trades": len(every) - len(tr), "exits_measured": len(xr),
+        "trades": len(tr), "fault_trades": len(every) - len(sound), "entries_unattributed": len(sound) - len(tr),
+        "exits_measured": len(xr),
         "exits_excluded": len([t for t in tr if t["exit_time"] is not None and not t["exit_measured"]]),
         "entry_gap": {"all": ent,
                       "stop": stats([t for t in tr if t["kind"] == "stop"], "entry_gap_pts", "entry_gap_bp"),
@@ -523,7 +532,8 @@ def report(events):
     """Events (from parse / parse_files) -> everything, as plain dicts. Same fields as the web page's E5Report.report."""
     trades, by, orphans = build_trades(events)
     syms = sorted(by)
-    assumed = {s: _assumed([t for t in trades if t["symbol"] == s and t["fault"] is None], instrument(s)) for s in syms}
+    assumed = {s: _assumed([t for t in trades if t["symbol"] == s and t["fault"] is None and t["entry_attributed"]],
+                           instrument(s)) for s in syms}
     checks = _checks(by, trades, orphans)
     notes = []
     for s in syms:
@@ -593,6 +603,9 @@ def format_section(title, sec, checks, only_symbol=None, faults=()):
         for t in faults:
             L.append("        %s %s: %s, FILL %s at %s, EXIT %s" % (t["date"], t["symbol"], t["fault"], t["side"] or "?", t["fill_time"],
                      (t["exit_time"] + " reason " + (t["exit_reason"] or "?")) if t["exit_time"] else "none"))
+    if sec["entries_unattributed"]:
+        L.append("  %d trade%s with an entry the bot could not match to a plan (no reference price) left out of every figure below;"
+                 " still counted in the safety checks" % (sec["entries_unattributed"], "" if sec["entries_unattributed"] == 1 else "s"))
     if sec["exits_excluded"]:
         L.append("  %d exit%s with reason stale / stop_requested left out of the exit gap, exit spread and confidence interval"
                  " (not a normal close); the entry is counted" % (sec["exits_excluded"], "" if sec["exits_excluded"] == 1 else "s"))

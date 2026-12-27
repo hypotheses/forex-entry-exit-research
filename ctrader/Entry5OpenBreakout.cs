@@ -273,7 +273,9 @@ namespace cAlgo.Robots
 
         private readonly IEntry5Host _h;
         private readonly E5Settings _s;
-        private Plan _plan;
+        private Plan _plan;                                               // the newest plan
+        private readonly List<Plan> _plans = new List<Plan>();            // the last few plans, oldest first
+        private DateTime _lastBarHandled = DateTime.MinValue;
         private DateTime _tradedDate = DateTime.MinValue;    // New York date on which this instance saw an entry
         private DateTime _noEntryDate = DateTime.MinValue;   // New York date with entries blocked (late start)
         private string _disabled;                            // reason entries are switched off for good, or null
@@ -282,7 +284,9 @@ namespace cAlgo.Robots
         private readonly HashSet<long> _fault = new HashSet<long>();      // filled outside the entry window
         private readonly HashSet<long> _tracked = new HashSet<long>();    // positions seen open on the last check
         private readonly Dictionary<long, int> _closeFails = new Dictionary<long, int>();
-        private readonly Dictionary<long, DateTime> _closeRetryAt = new Dictionary<long, DateTime>();
+        private readonly Dictionary<long, DateTime> _closeFirstFail = new Dictionary<long, DateTime>();
+        private readonly Dictionary<long, DateTime> _closeLastTry = new Dictionary<long, DateTime>();
+        private readonly Dictionary<long, DateTime> _closeLastWarn = new Dictionary<long, DateTime>();
         private readonly HashSet<string> _skips = new HashSet<string>();
         private readonly Dictionary<string, DateTime> _warned = new Dictionary<string, DateTime>();
 
@@ -320,6 +324,7 @@ namespace cAlgo.Robots
             var orphans = _h.OwnPendingOrders();
             var pos = _h.OwnPositions();
             string recovered = "none";
+            bool todaysTrade = _h.OwnClosedTrades(ny.Date).Count > 0;
             if (pos.Count > 0)
             {
                 recovered = "position";
@@ -329,12 +334,13 @@ namespace cAlgo.Robots
                     _tracked.Add(p.Id);
                     var d = E5Calendar.ToNewYork(p.EntryTimeUtc).Date;
                     if (d > _tradedDate) _tradedDate = d;
+                    if (d == ny.Date) todaysTrade = true;
                 }
             }
-            else if (_h.OwnClosedTrades(ny.Date).Count > 0)
+            else if (todaysTrade)
                 recovered = "traded";
 
-            _h.Print("E5|START|v1|symbol=" + _h.SymbolName + "|tf=" + _h.TimeFrameName + "|qty=" + Num(_s.Quantity)
+            Log(() => "E5|START|v1|symbol=" + _h.SymbolName + "|tf=" + _h.TimeFrameName + "|qty=" + Num(_s.Quantity)
                 + "|vol_units=" + Num(vol) + "|atr_len=" + _s.AtrLength.ToString(Inv) + "|atr_mult=" + Num(_s.AtrMultiple)
                 + "|open=" + _s.OpenMinute.ToString(Inv) + "|close=" + _s.CloseMinute.ToString(Inv)
                 + "|account=" + (_h.IsLiveAccount ? "live" : "demo") + "|netting=" + (_h.IsNettingAccount ? "true" : "false")
@@ -353,8 +359,10 @@ namespace cAlgo.Robots
             if (vol < _h.VolumeMin || vol <= 0)
                 Warn("volume_below_min", "quantity " + Num(_s.Quantity) + " gives " + Num(vol) + " units; minimum is " + Num(_h.VolumeMin));
 
+            // Late start: after the open with no trade of today's on the books (a stale position from an earlier day
+            // does not count), the bot cannot know what the earlier bars would have done.
             int sec = (int)ny.TimeOfDay.TotalSeconds;
-            if (recovered == "none" && DayKindOf(ny.Date) == E5DayKind.Normal && sec >= _s.OpenMinute * 60 && sec < _s.CloseMinute * 60)
+            if (!todaysTrade && DayKindOf(ny.Date) == E5DayKind.Normal && sec >= _s.OpenMinute * 60 && sec < _s.CloseMinute * 60)
             {
                 if (_s.AllowLateStart)
                     Warn("late_start", "started at " + ny.ToString("HH:mm:ss", Inv) + " after the session open; entries allowed by parameter");
@@ -378,6 +386,8 @@ namespace cAlgo.Robots
         {
             var now = _h.UtcNow;
             var barOpen = _h.BarOpenTimeUtc;
+            if (barOpen == _lastBarHandled) return;       // a repeated event for a bar already handled does nothing
+            _lastBarHandled = barOpen;
 
             // Orders of the bar before should have expired at the server. Cancel whatever is left anyway.
             foreach (var o in _h.OwnPendingOrders())
@@ -400,9 +410,10 @@ namespace cAlgo.Robots
 
             // Server-side expiry one second before the bar ends: the last pair (15:50 bar) is gone before 15:55:00.
             var expiry = barOpen.AddMinutes(BarMinutes).AddSeconds(-1);
+            string barName = bny.ToString("HH:mm", Inv);
             if (bm % BarMinutes != 0 || now < barOpen.AddSeconds(-1) || now > expiry.AddSeconds(-3))
             {
-                Warn("stale_bar", "bar " + bny.ToString("HH:mm", Inv) + " reported at " + E5Calendar.ToNewYork(now).ToString("HH:mm:ss", Inv) + "; no orders for it");
+                Warn("late_bar", "bar " + barName + " reported at " + E5Calendar.ToNewYork(now).ToString("HH:mm:ss", Inv) + "; no orders for it");
                 return;
             }
 
@@ -421,11 +432,13 @@ namespace cAlgo.Robots
                 return;
             }
 
-            // Holidays and half days: own calendar first, then the broker's schedule as a second guard.
+            // Whole-day decisions (SKIP; no entry for the rest of the day): own calendar first, then the broker's
+            // schedule as a second guard, then the volume.
             var kind = DayKindOf(day);
             if (kind == E5DayKind.Holiday) { Skip(day, "holiday"); return; }
             if (kind == E5DayKind.HalfDay) { Skip(day, "half_day"); return; }
-            if (!_h.MarketIsOpen) { Skip(day, "market_closed"); return; }
+            // Conditions of this bar only (WARN; the next bar tries again, as the backtest does).
+            if (!_h.MarketIsOpen) { Warn("market_closed", "broker reports the market closed at a bar open; no orders this bar"); return; }
             var sessionCloseUtc = barOpen.AddMinutes(_s.CloseMinute - bm);
             var ttc = _h.TimeTillMarketClose;
             if (now + ttc < sessionCloseUtc.AddSeconds(-1))
@@ -434,6 +447,8 @@ namespace cAlgo.Robots
                     Warn("broker_early_close", "broker says the market closes in " + ((int)ttc.TotalMinutes).ToString(Inv) + " min, before the session end");
                 return;
             }
+            double vol = ComputeVolume();
+            if (vol < _h.VolumeMin || vol <= 0) { Skip(day, "volume_below_min"); return; }
             if (_h.IsNettingAccount && _h.ForeignPositionsOnSymbol() > 0)
             {
                 Warn("foreign_position", "netting account with another position on this symbol; an entry would merge with it; no orders");
@@ -441,53 +456,79 @@ namespace cAlgo.Robots
             }
 
             double atr = _h.LastBarAtr, close = _h.LastBarClose;
-            if (double.IsNaN(atr) || double.IsInfinity(atr) || atr <= 0 || double.IsNaN(close) || close <= 0
-                || _h.LastBarOpenTimeUtc >= barOpen)
-            {
-                Skip(day, "no_atr");
-                return;
-            }
-            double vol = ComputeVolume();
-            if (vol < _h.VolumeMin || vol <= 0) { Skip(day, "volume_below_min"); return; }
-
+            var lastOpen = _h.LastBarOpenTimeUtc;
+            int dg = _h.Digits;
             // Buy level rounded up and sell level rounded down to the price grid: for prices on the grid
             // "ask >= level" is then true exactly when it is true for the unrounded level.
-            int dg = _h.Digits;
             double buy = RoundUp(close + _s.AtrMultiple * atr, dg), sell = RoundDown(close - _s.AtrMultiple * atr, dg);
+            if (double.IsNaN(atr) || double.IsInfinity(atr) || atr <= 0 || double.IsNaN(close) || close <= 0 || lastOpen >= barOpen || !(buy > sell))
+            {
+                Warn("no_atr", "no usable ATR or close for the last completed bar; no orders this bar");
+                return;
+            }
             double bid = _h.Bid, ask = _h.Ask;
-            if (double.IsNaN(bid) || double.IsNaN(ask) || bid <= 0 || ask <= 0 || !(buy > sell)) { Skip(day, "no_atr"); return; }
+            if (double.IsNaN(bid) || double.IsNaN(ask) || bid <= 0 || ask <= 0 || ask < bid)
+            {
+                Warn("bad_quote", "bid or ask missing, zero or crossed at a bar open; no orders this bar");
+                return;
+            }
+            if (lastOpen != barOpen.AddMinutes(-BarMinutes))
+                Warn("stale_bar", "last completed bar opened at " + E5Calendar.ToNewYork(lastOpen).ToString("yyyy-MM-dd HH:mm", Inv)
+                    + ", not just before the " + barName + " bar; orders placed from it, as the backtest does", true);
 
             var nyNow = E5Calendar.ToNewYork(now);
-            _plan = new Plan { Day = day, SentUtc = now, ExpiryUtc = expiry, Buy = buy, Sell = sell, Volume = vol };
-            _h.Print("E5|PLAN|v1|date=" + D(nyNow) + "|time=" + T(nyNow) + "|symbol=" + _h.SymbolName + "|close=" + Px(close) + "|atr=" + Pts(atr)
+            var plan = new Plan { Day = day, SentUtc = now, ExpiryUtc = expiry, Buy = buy, Sell = sell, Volume = vol };
+            _plan = plan;
+            _plans.Add(plan);
+            if (_plans.Count > 8) _plans.RemoveAt(0);
+            Log(() => "E5|PLAN|v1|date=" + D(nyNow) + "|time=" + T(nyNow) + "|symbol=" + _h.SymbolName + "|close=" + Px(close) + "|atr=" + Pts(atr)
                 + "|buy=" + Px(buy) + "|sell=" + Px(sell) + "|bid=" + Px(bid) + "|ask=" + Px(ask)
                 + "|expiry=" + T(E5Calendar.ToNewYork(expiry)));
 
-            if (ask >= buy) { SendMarket(true, vol, ask, day); return; }
-            if (bid <= sell) { SendMarket(false, vol, bid, day); return; }
+            try
+            {
+                bool buyThrough = ask >= buy, sellThrough = bid <= sell;
+                if (buyThrough && sellThrough)
+                {
+                    // Both levels already passed at the open (spread wider than two ATR): the level nearer the open,
+                    // buy on a tie, exactly as run_idx_robust.sim decides.
+                    if (Math.Abs(buy - ask) <= Math.Abs(bid - sell)) SendMarket(plan, true, vol, ask, day);
+                    else SendMarket(plan, false, vol, bid, day);
+                    return;
+                }
+                if (buyThrough) { SendMarket(plan, true, vol, ask, day); return; }
+                if (sellThrough) { SendMarket(plan, false, vol, bid, day); return; }
 
-            var r1 = _h.PlaceStopOrder(true, vol, buy, expiry);
-            if (r1 == null || !r1.Ok)
-            {
-                _plan.Aborted = true;
-                Warn("order_rejected", "buy stop " + Px(buy) + ": " + Err(r1) + "; no orders this bar");
-                CancelAllOwn("after a rejected order");
-                return;
+                var r1 = _h.PlaceStopOrder(true, vol, buy, expiry);
+                if (r1 == null || !r1.Ok)
+                {
+                    plan.Aborted = true;
+                    Warn("order_rejected", "buy stop " + Px(buy) + ": " + Err(r1) + "; no orders this bar");
+                    CancelAllOwn("after a rejected order");
+                    return;
+                }
+                var r2 = _h.PlaceStopOrder(false, vol, sell, expiry);
+                if (r2 == null || !r2.Ok)
+                {
+                    plan.Aborted = true;      // never leave a one-sided bracket
+                    Warn("order_rejected", "sell stop " + Px(sell) + ": " + Err(r2) + "; buy stop cancelled");
+                    CancelAllOwn("after a rejected order");
+                }
             }
-            var r2 = _h.PlaceStopOrder(false, vol, sell, expiry);
-            if (r2 == null || !r2.Ok)
+            catch (Exception ex)
             {
-                _plan.Aborted = true;      // never leave a one-sided bracket
-                Warn("order_rejected", "sell stop " + Px(sell) + ": " + Err(r2) + "; buy stop cancelled");
-                CancelAllOwn("after a rejected order");
+                // The platform threw instead of returning an error: a lone stop must not stay.
+                plan.Aborted = true;
+                CancelAllOwn("after a failed placement");
+                Warn("order_rejected", "placing orders for the " + barName + " bar threw " + ex.GetType().Name + ": " + ex.Message + "; own orders cancelled", true);
             }
         }
 
-        private void SendMarket(bool isBuy, double vol, double refPrice, DateTime day)
+        private void SendMarket(Plan plan, bool isBuy, double vol, double refPrice, DateTime day)
         {
-            _plan.MarketSent = true;
-            _plan.MarketIsBuy = isBuy;
-            _plan.MarketRef = refPrice;
+            plan.MarketSent = true;
+            plan.MarketIsBuy = isBuy;
+            plan.MarketRef = refPrice;
             var r = _h.MarketOrder(isBuy, vol);
             if (r == null || !r.Ok)
             {
@@ -496,56 +537,61 @@ namespace cAlgo.Robots
                 return;
             }
             _tradedDate = day;
-            if (r.Position != null) RegisterFill(r.Position);
+            if (r.Position != null) RegisterFill(r.Position, plan);
         }
 
         // ---------------------------------------------------------------- a position of ours exists
-        private void RegisterFill(E5Position p)
+        /// <summary>The plan a fill belongs to: the newest plan sent at or before the entry time, if the fill fits it.
+        /// Never a plan sent after the entry. Null if the fill cannot be attributed.</summary>
+        private Plan PlanFor(E5Position p)
+        {
+            for (int i = _plans.Count - 1; i >= 0; i--)
+            {
+                var pl = _plans[i];
+                if (pl.SentUtc > p.EntryTimeUtc) continue;
+                if (pl.MarketSent)
+                    return !pl.MarketUsed && pl.MarketIsBuy == p.IsBuy && p.EntryTimeUtc <= pl.SentUtc.AddSeconds(60) ? pl : null;
+                return !pl.Aborted && p.EntryTimeUtc <= pl.ExpiryUtc.AddSeconds(2) ? pl : null;
+            }
+            return null;
+        }
+
+        private void RegisterFill(E5Position p, Plan known = null)
         {
             if (!_seen.Add(p.Id)) return;
             _tracked.Add(p.Id);
+            // The action first: one trade a day, so the other side goes now. Logging comes after and cannot prevent it.
+            CancelAllOwn("one trade a day: other side removed");
+
             var eNy = E5Calendar.ToNewYork(p.EntryTimeUtc);
             if (eNy.Date > _tradedDate) _tradedDate = eNy.Date;
-
-            string kind = "", level = "", refS = "", gapPts = "", gapBp = "";
-            double refPrice = double.NaN;
-            var pl = _plan;
-            if (pl != null && pl.Day == eNy.Date)
-            {
-                if (pl.MarketSent && !pl.MarketUsed && pl.MarketIsBuy == p.IsBuy)
-                {
-                    pl.MarketUsed = true;
-                    kind = "market";
-                    level = Px(p.IsBuy ? pl.Buy : pl.Sell);
-                    refPrice = pl.MarketRef;
-                }
-                else if (!pl.MarketSent && p.EntryTimeUtc >= pl.SentUtc.AddSeconds(-5) && p.EntryTimeUtc <= pl.ExpiryUtc.AddSeconds(30))
-                {
-                    kind = "stop";
-                    refPrice = p.IsBuy ? pl.Buy : pl.Sell;
-                    level = Px(refPrice);
-                }
-            }
-            if (!double.IsNaN(refPrice))
-            {
-                double gap = p.IsBuy ? p.EntryPrice - refPrice : refPrice - p.EntryPrice;
-                refS = Px(refPrice);
-                gapPts = Pts(gap);
-                gapBp = (gap / p.EntryPrice * 1e4).ToString("0.00", Inv);
-            }
-            _h.Print("E5|FILL|v1|date=" + D(eNy) + "|time=" + T(eNy) + "|symbol=" + _h.SymbolName + "|side=" + (p.IsBuy ? "BUY" : "SELL")
-                + "|kind=" + kind + "|level=" + level + "|ref=" + refS + "|fill=" + Px(p.EntryPrice) + "|gap_pts=" + gapPts
-                + "|gap_bp=" + gapBp + "|spread_pts=" + Px(_h.Spread) + "|vol_units=" + Num(p.Volume));
-
             int entrySec = (int)eNy.TimeOfDay.TotalSeconds;
-            if (entrySec >= (_s.CloseMinute - LastEntryGapMinutes) * 60 || entrySec < _s.OpenMinute * 60)
+            bool outside = entrySec >= (_s.CloseMinute - LastEntryGapMinutes) * 60 || entrySec < _s.OpenMinute * 60;
+            if (outside) _fault.Add(p.Id);     // a fill outside the entry window breaks the rule: get out at once
+
+            var pl = known ?? PlanFor(p);
+            if (pl != null && pl.MarketSent) pl.MarketUsed = true;
+            Log(() =>
             {
-                _fault.Add(p.Id);     // a fill outside the entry window breaks the rule: get out at once
+                string kind = "", level = "", refS = "", gapPts = "", gapBp = "";
+                if (pl != null)
+                {
+                    kind = pl.MarketSent ? "market" : "stop";
+                    double lv = p.IsBuy ? pl.Buy : pl.Sell, refPrice = pl.MarketSent ? pl.MarketRef : lv;
+                    double gap = p.IsBuy ? p.EntryPrice - refPrice : refPrice - p.EntryPrice;
+                    level = Px(lv);
+                    refS = Px(refPrice);
+                    gapPts = Pts(gap);
+                    gapBp = (gap / p.EntryPrice * 1e4).ToString("0.00", Inv);
+                }
+                return "E5|FILL|v1|date=" + D(eNy) + "|time=" + T(eNy) + "|symbol=" + _h.SymbolName + "|side=" + (p.IsBuy ? "BUY" : "SELL")
+                    + "|kind=" + kind + "|level=" + level + "|ref=" + refS + "|fill=" + Px(p.EntryPrice) + "|gap_pts=" + gapPts
+                    + "|gap_bp=" + gapBp + "|spread_pts=" + Px(_h.Spread) + "|vol_units=" + Num(p.Volume);
+            });
+            if (outside)
                 Warn("late_fill", "position " + p.Id.ToString(Inv) + " filled at " + T(eNy) + ", outside the entry window; closing it", true);
-            }
-            if (pl != null && pl.Day == eNy.Date && p.Volume < pl.Volume - 1e-9)
+            if (pl != null && p.Volume < pl.Volume - 1e-9)
                 Warn("partial_fill", "filled " + Num(p.Volume) + " of " + Num(pl.Volume) + " units; the rest is cancelled");
-            CancelAllOwn("one trade a day: other side removed");   // one-cancels-other
         }
 
         // ---------------------------------------------------------------- every second
@@ -627,31 +673,56 @@ namespace cAlgo.Robots
 
         private void TryClose(E5Position p, string reason, DateTime now, DateTime ny)
         {
-            DateTime retryAt;
-            if (_closeRetryAt.TryGetValue(p.Id, out retryAt) && now < retryAt) return;
+            // After a failure: again on every timer tick (no back-off) for 5 minutes, and at least until 5 minutes
+            // after the session close when the failure was near it; after that every 10 seconds, never slower.
+            DateTime first, last;
+            bool failedBefore = _closeFirstFail.TryGetValue(p.Id, out first);
+            bool fast = true, warnOften = true;
+            if (failedBefore)
+            {
+                var fastUntil = first.AddMinutes(5);
+                var closeUtc = E5Calendar.ToUtc(E5Calendar.ToNewYork(first).Date.AddMinutes(_s.CloseMinute));
+                if (first >= closeUtc.AddMinutes(-15) && first <= closeUtc.AddMinutes(5) && closeUtc.AddMinutes(5) > fastUntil) fastUntil = closeUtc.AddMinutes(5);
+                fast = now < fastUntil;
+                warnOften = fast;
+                // A close that has been failing for longer still gets every tick around today's session close.
+                var closeToday = E5Calendar.ToUtc(ny.Date.AddMinutes(_s.CloseMinute));
+                if (now >= closeToday.AddMinutes(-15) && now < closeToday.AddMinutes(5)) fast = true;
+                if (!fast && _closeLastTry.TryGetValue(p.Id, out last) && (now - last).TotalSeconds < 10) return;
+            }
+            _closeLastTry[p.Id] = now;
             double refPrice = p.IsBuy ? _h.Bid : _h.Ask, spread = _h.Spread;
-            var r = _h.ClosePosition(p.Id);
+            E5Result r = null;
+            string thrown = null;
+            try { r = _h.ClosePosition(p.Id); }
+            catch (Exception ex) { thrown = ex.GetType().Name + ": " + ex.Message; }
             if (r != null && r.Ok)
             {
                 _closedByUs.Add(p.Id);
                 _closeFails.Remove(p.Id);
-                _closeRetryAt.Remove(p.Id);
+                _closeFirstFail.Remove(p.Id);
+                _closeLastTry.Remove(p.Id);
+                _closeLastWarn.Remove(p.Id);
                 double gap = p.IsBuy ? refPrice - r.Price : r.Price - refPrice;
-                _h.Print("E5|EXIT|v1|date=" + D(ny) + "|time=" + T(ny) + "|symbol=" + _h.SymbolName + "|side=" + (p.IsBuy ? "BUY" : "SELL")
+                Log(() => "E5|EXIT|v1|date=" + D(ny) + "|time=" + T(ny) + "|symbol=" + _h.SymbolName + "|side=" + (p.IsBuy ? "BUY" : "SELL")
                     + "|reason=" + reason + "|entry=" + Px(p.EntryPrice) + "|ref=" + Px(refPrice) + "|exit=" + Px(r.Price)
                     + "|gap_pts=" + Pts(gap) + "|gap_bp=" + (gap / r.Price * 1e4).ToString("0.00", Inv) + "|spread_pts=" + Px(spread)
                     + "|net=" + r.NetProfit.ToString("0.00", Inv) + "|ccy=" + _h.AccountCurrency);
                 return;
             }
-            // Failed: try again after 1, 2, 4 ... 60 seconds, for as long as the position exists.
             int n;
             _closeFails.TryGetValue(p.Id, out n);
             n++;
             _closeFails[p.Id] = n;
-            _closeRetryAt[p.Id] = now.AddSeconds(Math.Min(60, Math.Pow(2, Math.Min(n - 1, 6))));
-            if (n <= 6 || n % 30 == 0)
-                Warn("close_failed", "position " + p.Id.ToString(Inv) + " reason " + reason + " attempt " + n.ToString(Inv) + ": " + Err(r)
-                    + "; market " + (_h.MarketIsOpen ? "open" : "closed") + "; will retry", true);
+            if (!failedBefore) _closeFirstFail[p.Id] = now;
+            // The retries are not slowed down; the warnings are: the first three, then one per 30 seconds, later one per hour.
+            DateTime lastWarn;
+            if (n <= 3 || !_closeLastWarn.TryGetValue(p.Id, out lastWarn) || (now - lastWarn).TotalSeconds >= (warnOften ? 30 : 3600))
+            {
+                _closeLastWarn[p.Id] = now;
+                Warn("close_failed", "position " + p.Id.ToString(Inv) + " reason " + reason + " attempt " + n.ToString(Inv) + ": " + (thrown ?? Err(r))
+                    + "; will retry", true);
+            }
         }
 
         // ---------------------------------------------------------------- stop
@@ -669,7 +740,7 @@ namespace cAlgo.Robots
                     Warn("position_left_open", "bot stopped with position " + p.Id.ToString(Inv) + " open and closing on stop is off; nothing will close it at the session end", true);
                     continue;
                 }
-                _closeRetryAt.Remove(p.Id);
+                _closeFirstFail.Remove(p.Id);
                 TryClose(p, "stop_requested", now, ny);
                 if (!_closedByUs.Contains(p.Id))
                     Warn("position_left_open", "bot stopped and position " + p.Id.ToString(Inv) + " could not be closed; close it by hand", true);
@@ -695,35 +766,58 @@ namespace cAlgo.Robots
 
         private void CancelAllOwn(string why)
         {
-            foreach (var o in _h.OwnPendingOrders()) CancelOrder(o, null, why);
+            IList<E5Order> orders;
+            try { orders = _h.OwnPendingOrders(); }
+            catch (Exception ex) { Warn("cancel_failed", "could not list own orders (" + why + "): " + ex.GetType().Name + ": " + ex.Message, true); return; }
+            for (int i = 0; i < orders.Count; i++) CancelOrder(orders[i], null, why);
         }
 
+        // Never throws: one order that cannot be cancelled must not keep the others alive.
         private void CancelOrder(E5Order o, string warnCode, string detail)
         {
-            var r = _h.CancelPendingOrder(o.Id);
-            string what = (o.IsBuy ? "buy" : "sell") + " stop " + Px(o.Price) + " id " + o.Id.ToString(Inv);
-            if (r == null || !r.Ok) Warn("cancel_failed", what + ": " + Err(r), true);
+            E5Result r = null;
+            string thrown = null;
+            try { r = _h.CancelPendingOrder(o.Id); }
+            catch (Exception ex) { thrown = ex.GetType().Name + ": " + ex.Message; }
+            string what = (o.IsBuy ? "buy" : "sell") + " stop id " + o.Id.ToString(Inv);
+            if (r == null || !r.Ok) Warn("cancel_failed", what + ": " + (thrown ?? Err(r)), true);
             else if (warnCode != null) Warn(warnCode, what + ": " + detail, true);
         }
 
+        /// <summary>A whole-day decision, printed once per day and reason. After any SKIP other than "already traded"
+        /// there is no entry on that day at all, so the log never shows such a SKIP and a later FILL.</summary>
         private bool Skip(DateTime day, string reason)
         {
-            if (!_skips.Add(day.ToString("yyyyMMdd", Inv) + reason)) return false;    // once a day per reason
-            var ny = E5Calendar.ToNewYork(_h.UtcNow);
-            _h.Print("E5|SKIP|v1|date=" + D(ny) + "|time=" + T(ny) + "|symbol=" + _h.SymbolName + "|reason=" + reason);
-            // A day with a SKIP (other than "already traded") is not traded at all, so the log never shows both.
+            if (!_skips.Add(day.ToString("yyyyMMdd", Inv) + reason)) return false;
             if (reason != "already_traded") _noEntryDate = day;
+            Log(() =>
+            {
+                var ny = E5Calendar.ToNewYork(_h.UtcNow);
+                return "E5|SKIP|v1|date=" + D(ny) + "|time=" + T(ny) + "|symbol=" + _h.SymbolName + "|reason=" + reason;
+            });
             return true;
         }
 
+        // Never throws. Unless "always", an identical warning is printed at most once in 30 minutes.
         private void Warn(string code, string detail, bool always = false)
         {
-            var now = _h.UtcNow;
-            DateTime last;
-            if (!always && _warned.TryGetValue(code + detail, out last) && (now - last).TotalMinutes < 30) return;
-            _warned[code + detail] = now;
-            var ny = E5Calendar.ToNewYork(now);
-            _h.Print("E5|WARN|v1|date=" + D(ny) + "|time=" + T(ny) + "|symbol=" + _h.SymbolName + "|code=" + code + "|detail=" + (detail ?? "").Replace('|', '/').Replace('\n', ' ').Replace('\r', ' '));
+            try
+            {
+                var now = _h.UtcNow;
+                DateTime last;
+                if (!always && _warned.TryGetValue(code + detail, out last) && (now - last).TotalMinutes < 30) return;
+                _warned[code + detail] = now;
+                var ny = E5Calendar.ToNewYork(now);
+                _h.Print("E5|WARN|v1|date=" + D(ny) + "|time=" + T(ny) + "|symbol=" + _h.SymbolName + "|code=" + code + "|detail=" + (detail ?? "").Replace('|', '/').Replace('\n', ' ').Replace('\r', ' '));
+            }
+            catch (Exception) { }
+        }
+
+        // Printing must never stop an action or throw out of a handler.
+        private void Log(Func<string> line)
+        {
+            try { _h.Print(line()); }
+            catch (Exception) { }
         }
 
         private static string Err(E5Result r) { return r == null ? "no result" : (string.IsNullOrEmpty(r.Error) ? "failed" : r.Error); }
