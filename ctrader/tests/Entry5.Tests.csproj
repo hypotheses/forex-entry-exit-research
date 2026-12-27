@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <RootNamespace>Entry5.Tests</RootNamespace>
+    <!-- cTrader.Automate would otherwise try to package this project as a cBot (.algo) -->
+    <AlgoPublish>false</AlgoPublish>
+    <AlgoBuild>false</AlgoBuild>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- the cBot source is compiled into the tests by link, not copied -->
+    <Compile Include="../Entry5OpenBreakout.cs" Link="Entry5OpenBreakout.cs" />
+    <PackageReference Include="cTrader.Automate" Version="1.0.21" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
+    <PackageReference Include="xunit" Version="2.6.6" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.5.6" />
+  </ItemGroup>
+</Project>
